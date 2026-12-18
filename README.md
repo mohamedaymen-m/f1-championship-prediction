@@ -15,6 +15,12 @@ Two models, two questions:
 a race-by-race explorer of all 114 test races. It is `index.html` at the site root, served by
 GitHub Pages. From a local clone, double-click the file.
 
+The page reads in **English or French**. It opens in the language of the visitor's browser and
+a button switches it, with the choice remembered. Decimal separators follow the language, so
+the same measurement reads `0.9521` in English and `0,9521` in French. A floating contents
+button lists the sections and scrolls to the one picked; its entries are read from the headings
+the page actually rendered, so a section added or renamed carries over on its own.
+
 ---
 
 ## What these numbers say about Formula 1
@@ -260,10 +266,19 @@ seed.** Without pairing, a configuration that degrades the model would have been
 |---|---|
 | `verifie_fuites.py` | a feature that looks at the result of a race still to come (19 features, 3 mid-season cut-offs) |
 | `verifie_chiffres.py` | a published number that no longer matches the output files |
-| `verifie_dashboard.py` | a page that fails to run, lost accents, an empty chart, sideways scrolling on a phone, content that never becomes visible |
+| `verifie_dashboard.py` | a page that fails to run, lost accents, an empty chart, sideways scrolling on a phone, content that never becomes visible, French text left in the English version |
 | `verifie_palette.py` | colours a colour-blind reader cannot tell apart, contrast too low |
 
 They run under pytest (`pytest tests/`) and as standalone scripts.
+
+Both languages are checked. `verifie_dashboard.py` renders the page twice, once with
+`--lang=fr-FR` and once with `--lang=en-US`, and requires each run to produce nine filled
+charts, the race explorer, thirteen sections and the matching `<html lang>`. The English run
+additionally rejects any French word or any accented letter outside an explicit list of proper
+nouns (Sao Paulo, Montreal, Portimao). That second test is what caught five occurrences of
+`saisons` sitting untranslated inside two chart tooltips, which carried no accent and so passed
+the accent test unnoticed. `verifie_chiffres.py` likewise sweeps both rendered pages for the
+banned rhetorical figures, in French and in English.
 
 `verifie_dashboard.py` also renders the page inside a 320, 390 and 414 pixel frame and
 requires `scrollWidth` to equal `clientWidth`. The five tables used to drag the whole page

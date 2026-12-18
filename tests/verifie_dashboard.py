@@ -53,7 +53,13 @@ def trouve_navigateur():
     return None
 
 
-def verifie_rendu(chemin):
+def verifie_rendu(chemin, locale="fr-FR"):
+    """Rend la page et controle ce qu'un visiteur verrait vraiment.
+
+    `locale` choisit la langue : la page lit navigator.language, donc --lang
+    suffit a obtenir l'une ou l'autre version. Les deux sont publiees, les deux
+    se controlent.
+    """
     nav = trouve_navigateur()
     if not nav:
         print("  AUCUN navigateur trouve : le rendu n'a pas pu etre verifie.")
@@ -62,6 +68,7 @@ def verifie_rendu(chemin):
     with tempfile.TemporaryDirectory() as tmp:
         sortie = subprocess.run(
             [nav, "--headless=new", "--disable-gpu", "--no-sandbox",
+             f"--lang={locale}",
              "--virtual-time-budget=6000", f"--user-data-dir={tmp}",
              "--dump-dom", chemin.resolve().as_uri()],
             capture_output=True, text=True, timeout=180, encoding="utf-8", errors="replace")
@@ -106,8 +113,63 @@ def verifie_rendu(chemin):
     if not re.search(r'<body[^>]*\sdata-rendu="\d{4}-\d{2}-\d{2}"', dom):
         raise SystemExit("ECHEC : la marque de fin manque, le script s'est arrete avant la fin.")
     marque = re.search(r'data-rendu="([^"]+)"', dom).group(1)
-    print(f"  marque de fin : {marque}, {dom.count('<section>')} sections rendues")
+    # Les sections portent un id depuis le sommaire flottant, donc "<section>"
+    # exact n'en trouvait plus aucune et le controle affichait 0 sans broncher.
+    # Le compte est desormais exige, pas seulement affiche.
+    app = re.search(r'<div id="app">(.*)', dom, re.S)
+    sections = len(re.findall(r"<section[ >]", app.group(1))) if app else 0
+    print(f"  marque de fin : {marque}, {sections} sections rendues")
+    if sections < 10:
+        raise SystemExit(f"ECHEC : {sections} sections rendues, moins de 10 attendues.")
+
+    # La langue demandee est-elle bien celle qui s'affiche ?
+    attendu = locale.split("-")[0]
+    obtenu = re.search(r'<html[^>]*\slang="([a-z]+)"', dom)
+    obtenu = obtenu.group(1) if obtenu else "?"
+    print(f"  langue demandee {attendu}, langue affichee {obtenu}")
+    if obtenu != attendu:
+        raise SystemExit(f"ECHEC : page rendue en {obtenu} pour un navigateur en {attendu}.")
+
+    if attendu == "en":
+        verifie_anglais(dom)
     return True
+
+
+# Noms propres qui gardent leur accent en anglais. Ils viennent des donnees de
+# course, pas d'un texte a traduire. La liste est explicite pour qu'un nom
+# nouveau fasse echouer le controle au lieu de passer inapercu.
+NOMS_PROPRES = ("Sao Paulo", "S\u00e3o Paulo", "Montr\u00e9al", "Portim\u00e3o")
+
+# Mots outils du francais. Aucun n'apparait dans un nom propre, donc en trouver
+# un cote anglais signale un texte reste a traduire.
+MOTS_FR = (r"\b(?:le|la|les|des|une|dans|pour|avec|cette|qui|que|sur|est|sont|ont|"
+           r"plus|moins|saison|saisons|course|courses|pilote|pilotes|grille|"
+           r"mod\u00e8le|trouv\u00e9s|pr\u00e9cision|moyenne|\u00e9curie|contre|selon|apr\u00e8s|avant)\b")
+
+
+def verifie_anglais(dom):
+    """La version anglaise contient-elle encore du francais ?
+
+    Deux mesures, parce qu'aucune ne suffit seule. Les accents attrapent un
+    libelle oublie ; ils signalent aussi Sao Paulo, qui est juste. Les mots
+    outils ne peuvent pas apparaitre dans un nom propre, donc ils portent le
+    sens, et ils laissent passer un mot sans accent.
+    """
+    corps = re.sub(r"<style.*?</style>", " ", dom, flags=re.S)
+    texte = re.sub(r"<[^>]+>", " ", corps)
+    for nom in NOMS_PROPRES:
+        texte = texte.replace(nom, " ")
+    restes = re.findall(r"[\u00e0-\u00ff\u00c0-\u00dd]", texte)
+    mots = re.findall(MOTS_FR, texte)
+    print(f"  version anglaise : {len(restes)} accent(s) hors noms propres, "
+          f"{len(mots)} mot(s) francais")
+    if restes or mots:
+        for m in re.finditer(r"[\u00e0-\u00ff\u00c0-\u00dd]", texte):
+            print("   >", repr(texte[max(0, m.start() - 60):m.start() + 40]))
+            break
+        if mots:
+            print("   > mots :", sorted(set(mots))[:12])
+        raise SystemExit("ECHEC : du texte francais subsiste dans la version anglaise.")
 
 
 SONDE_MOBILE = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
@@ -257,10 +319,18 @@ def main():
     if accents < 100:
         raise SystemExit("ECHEC : les accents ont disparu du gabarit.")
 
-    print("\n3. Rendu dans un navigateur")
+    print("\n3. Rendu dans un navigateur, version francaise")
     # Sans navigateur, le rendu n'est pas verifie : annoncer "tout est bon" serait
     # une fausse assurance, le defaut que ce fichier existe precisement pour eviter.
-    if not verifie_rendu(CIBLE):
+    if not verifie_rendu(CIBLE, "fr-FR"):
+        print("\nNON VERIFIE : aucun navigateur. Le rendu n'a pas ete controle.")
+        return 2
+
+    # La page est publiee en deux langues, donc elle se controle en deux langues.
+    # Sans ce second passage, la moitie de ce qu'un visiteur peut voir ne serait
+    # jamais rendue par aucun controle.
+    print("\n3bis. Rendu dans un navigateur, version anglaise")
+    if not verifie_rendu(CIBLE, "en-US"):
         print("\nNON VERIFIE : aucun navigateur. Le rendu n'a pas ete controle.")
         return 2
 

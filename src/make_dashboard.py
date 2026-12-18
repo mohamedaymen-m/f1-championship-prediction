@@ -318,6 +318,42 @@ tr.here td{font-weight:700}
 }
 ul{max-width:74ch;padding-left:20px}
 li{margin-bottom:11px}
+/* ---------------------------------------------------- sommaire flottant */
+.sob{position:fixed;right:18px;bottom:18px;z-index:42;width:48px;height:48px;
+  border-radius:50%;border:1px solid var(--line);background:var(--raised);
+  color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0;
+  box-shadow:0 10px 30px rgba(0,0,0,.5);transition:background .15s,transform .15s}
+.sob:hover{background:var(--surface);transform:translateY(-2px)}
+.lgb{position:fixed;right:76px;bottom:18px;z-index:42;height:48px;min-width:48px;
+  padding:0 15px;border-radius:24px;border:1px solid var(--line);background:var(--raised);
+  color:var(--ink);cursor:pointer;font:900 13px/1 inherit;letter-spacing:.08em;
+  box-shadow:0 10px 30px rgba(0,0,0,.5);transition:background .15s,transform .15s}
+.lgb:hover{background:var(--surface);transform:translateY(-2px)}
+.sob span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;
+  position:relative;transition:transform .18s,background .18s}
+.sob span::before,.sob span::after{content:"";position:absolute;left:0;width:18px;height:2px;
+  background:currentColor;border-radius:2px;transition:transform .18s}
+.sob span::before{top:-6px}
+.sob span::after{top:6px}
+.sob[aria-expanded="true"] span{background:transparent}
+.sob[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.sob[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+.som{position:fixed;right:18px;bottom:76px;z-index:41;width:306px;
+  max-height:min(62vh,520px);overflow-y:auto;background:var(--raised);
+  border:1px solid var(--line);border-radius:14px;padding:8px;
+  box-shadow:0 18px 50px rgba(0,0,0,.55);
+  opacity:0;visibility:hidden;transform:translateY(8px);
+  transition:opacity .16s,transform .16s,visibility .16s}
+.som.on{opacity:1;visibility:visible;transform:none}
+.som h3{margin:4px 10px 8px;font-size:11px;letter-spacing:.2em;color:var(--ink2);
+  text-transform:uppercase;font-weight:900}
+.som a{display:flex;gap:10px;align-items:baseline;padding:8px 10px;border-radius:9px;
+  color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.35}
+.som a:hover,.som a:focus-visible{background:var(--surface);outline:none}
+.som a b{color:var(--red);font-size:11px;font-weight:900;min-width:17px;flex:none}
+.som a.ici{background:var(--surface);box-shadow:inset 2px 0 0 var(--red)}
+@media(max-width:420px){.som{left:18px;right:18px;width:auto}}
+
 .tip{position:fixed;pointer-events:none;background:var(--raised);color:var(--ink);
   border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13px;
   box-shadow:0 10px 34px rgba(0,0,0,.45);opacity:0;transition:opacity .11s;z-index:30;
@@ -403,16 +439,22 @@ code{background:var(--raised);border:1px solid var(--line);border-radius:5px;
     </g>
   </svg>
   <div class="wrap" style="position:relative">
-    <div class="kicker">Saisons 2018 à 2025 &middot; XGBoost</div>
-    <h1>Prédiction du<br><em>champion</em> de Formule 1</h1>
-    <p class="lede">Ce que le modèle fait, ce qu'il ne fait pas, et jusqu'où il serait possible
-    d'aller. Chaque chiffre de cette page sort d'une exécution du code.</p>
+    <div class="kicker" id="kicker"></div>
+    <h1 id="h1"></h1>
+    <p class="lede" id="lede"></p>
     <div class="tiles" id="tiles"></div>
   </div>
 </div>
 <div class="flag"></div>
 
 <div class="wrap"><div id="app"></div></div>
+
+<nav class="som" id="som" aria-labelledby="somT" hidden>
+  <h3 id="somT"></h3>
+  <div id="somL"></div>
+</nav>
+<button class="lgb" id="lgb"></button>
+<button class="sob" id="sob" aria-expanded="false" aria-controls="som"><span></span></button>
 <div class="tip" id="tip"></div>
 
 <script type="application/json" id="donnees">__DONNEES__</script>
@@ -420,20 +462,170 @@ code{background:var(--raised);border:1px solid var(--line);border-radius:5px;
 const D = JSON.parse(document.getElementById("donnees").textContent);
 const tip = document.getElementById("tip");
 const SVG = "http://www.w3.org/2000/svg";
-const pct = (v, d = 0) => (v * 100).toFixed(d).replace(".", ",") + " %";
-const n3 = v => v.toFixed(3).replace(".", ",");
-const n4 = v => v.toFixed(4).replace(".", ",");
-const n1 = v => v.toFixed(1).replace(".", ",");
-const milliers = v => String(v).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f");
+
+/* ------------------------------------------------------------------ langue
+   La page existe en francais et en anglais. La langue d'ouverture est celle du
+   navigateur du visiteur, et son choix explicite la remplace ensuite. Le
+   separateur decimal suit la langue : 0,9521 en francais, 0.9521 en anglais.
+   localStorage leve une exception dans certains contextes locaux : on ne laisse
+   jamais ca casser la page. */
+/* Les libelles courts des graphiques, de l'explorateur et de l'en-tete. Les
+   textes longs des sections vivent dans sectionsFR() et sectionsEN(). */
+const DICT = {
+  fr: {
+    sommaire: "Sommaire", sommaire_ouvrir: "Ouvrir le sommaire",
+    langue_bouton: "EN", langue_titre: "Read this page in English",
+    kicker: "Saisons 2018 à 2025 &middot; XGBoost",
+    titre: "Prédiction du<br><em>champion</em> de Formule 1",
+    lede: "Ce que le modèle fait, ce qu'il ne fait pas, et jusqu'où il serait possible " +
+          "d'aller. Chaque chiffre de cette page sort d'une exécution du code.",
+    g_auc: "AUC du modèle, de la grille de départ et de l'oracle, par saison",
+    g_vars: "Part de chaque variable dans la décision du modèle",
+    g_appr: "AUC sur l'entraînement et sur le test, par saison",
+    g_courbe: "AUC sur 2025 selon le nombre de saisons apprises",
+    g_traj: "Probabilité donnée au vrai champion, par saison et par moment",
+    g_cplx: "AUC et précision moyenne de chaque référence, saisons 2021 à 2024",
+    g_fonte: "Écart de précision moyenne entre la régression logistique et XGBoost",
+    l_grille: "grille", l_grille_seule: "grille de départ seule",
+    l_oracle: "oracle qui connaît la hiérarchie réelle de la saison",
+    l_modele: "le modèle",
+    l_test: "sur la saison testée, ce qui compte",
+    l_train: "sur les saisons apprises par cœur",
+    ax_saisons: "nombre de saisons données au modèle pour apprendre",
+    ax_cplx_g: "AUC (classer tout le monde)",
+    ax_cplx_d: "Précision moyenne (le haut du classement)",
+    ax_fonte: "saison testée, et nombre de saisons disponibles pour apprendre",
+    m0: "avant la saison", m6: "après 6 courses", m12: "après 12 courses",
+    m18: "après 18 courses",
+    m0c: "avant la saison", m6c: "après 6", m12c: "après 12", m18c: "après 18",
+    log_devant: "la régression logistique est devant de ",
+    xgb_devant: "XGBoost est devant de ",
+    de_precision: " de précision moyenne",
+    ex_choisir: "Choisir le Grand Prix", ex_manche: "Manche ",
+    ex_designait: "Le modèle désignait <b>", ex_podium: "Le podium a été <b>",
+    ex_introuvable: "Podium introuvable dans les données. ",
+    ex_trouves: "trouvés", ex_parti: "Parti ", ex_stands: "depuis les stands",
+    tb_ecart_graines: "écart-type entre graines ", tb_precision: "précision moyenne ",
+    tb_podiums: " podiums trouvés sur ", tb_surprises: " des podiums sont partis au-delà de P5",
+    tb_casse: " du top 3 de la grille a abandonné",
+    tb_oracle: "Il ne bat même pas la grille du samedi.",
+    tb_annonce: "Le modèle annonce <b>", tb_a: "</b> à ",
+    tb_champion: "Champion réel : <b>", tb_bonsens: "Réponse de bon sens : ",
+    tb_proba_vrai: "Probabilité donnée au vrai champion : ",
+    tb_graines: "Même favori sur ", tb_graines2: " graines sur 5",
+    ex_aria: "Probabilité de podium prédite pour chacun des ",
+    ex_aria2: " pilotes engagés", ex_axe: "CHANCE DE PODIUM VUE PAR LE MODÈLE",
+    ex_abandon: "a abandonné", ex_arrive: "arrivé ", ex_pour: " pour ",
+    ex_point: " point", ex_apres: "Après les qualifications : <b>",
+    ex_avant: "Avant le week-end : ", ex_change: "Ce que le samedi a changé : ",
+    ex_saison: "Choisir la saison", ex_couru: "Couru à ", ex_arrivee: "ARRIVÉE",
+    ax_contre: "contre la grille", ax_grille_2025: "grille de départ seule",
+    ax_egalite: "égalité", tb_part: " de la décision du modèle",
+    tb_connue: "Connue : ", tb_shap: "Valeur SHAP moyenne ",
+    tb_shap2: " selon la graine)", tb_ecart_et: "Écart entraînement moins test : ",
+    tb_apprises: " saisons apprises (", tb_lignes: " lignes)",
+    tb_arbres: " arbres retenus sur 300 possibles", lb_ecart: "écart ",
+    lb_apprises: " saisons apprises",
+    doc_titre: "Prédiction du champion de Formule 1 : résultats",
+    tb_depuis: " (depuis ", tb_lignes_tr: " lignes d'entraînement",
+    tb_auc2025: "AUC sur 2025 : ", tb_graine: " selon la graine)",
+    tb_saison: "saison ", tb_apprises2: " saisons apprises"
+  },
+  en: {
+    sommaire: "Contents", sommaire_ouvrir: "Open the contents",
+    langue_bouton: "FR", langue_titre: "Lire cette page en français",
+    kicker: "Seasons 2018 to 2025 &middot; XGBoost",
+    titre: "Formula 1<br><em>championship</em> prediction",
+    lede: "What the model does, what it does not do, and how far it could go. Every number " +
+          "on this page comes out of a run of the code.",
+    g_auc: "AUC of the model, the starting grid and the oracle, by season",
+    g_vars: "Share of each feature in the model's decision",
+    g_appr: "AUC on training and on test, by season",
+    g_courbe: "AUC on 2025 by number of seasons learned",
+    g_traj: "Probability given to the true champion, by season and by moment",
+    g_cplx: "AUC and average precision of each benchmark, seasons 2021 to 2024",
+    g_fonte: "Average-precision margin between the logistic regression and XGBoost",
+    l_grille: "grid", l_grille_seule: "starting grid alone",
+    l_oracle: "oracle that knows the real hierarchy of the season",
+    l_modele: "the model",
+    l_test: "on the test season, which is what counts",
+    l_train: "on the seasons learned by heart",
+    ax_saisons: "seasons given to the model to learn from",
+    ax_cplx_g: "AUC (ranking the whole field)",
+    ax_cplx_d: "Average precision (the sharp end)",
+    ax_fonte: "test season, and seasons available to learn from",
+    m0: "before the season", m6: "after 6 races", m12: "after 12 races",
+    m18: "after 18 races",
+    m0c: "before", m6c: "after 6", m12c: "after 12", m18c: "after 18",
+    log_devant: "the logistic regression leads by ",
+    xgb_devant: "XGBoost leads by ",
+    de_precision: " of average precision",
+    ex_choisir: "Pick the Grand Prix", ex_manche: "Round ",
+    ex_designait: "The model picked <b>", ex_podium: "The podium was <b>",
+    ex_introuvable: "Podium missing from the data. ",
+    ex_trouves: "found", ex_parti: "Started ", ex_stands: "from the pit lane",
+    tb_ecart_graines: "standard deviation across seeds ", tb_precision: "average precision ",
+    tb_podiums: " podiums found out of ", tb_surprises: " of podiums came from outside the top 5",
+    tb_casse: " of the grid's top 3 retired",
+    tb_oracle: "It fails to beat even the Saturday grid.",
+    tb_annonce: "The model calls <b>", tb_a: "</b> at ",
+    tb_champion: "Actual champion: <b>", tb_bonsens: "Common-sense answer: ",
+    tb_proba_vrai: "Probability given to the true champion: ",
+    tb_graines: "Same favourite on ", tb_graines2: " seeds out of 5",
+    ex_aria: "Predicted podium probability for each of the ",
+    ex_aria2: " drivers entered", ex_axe: "PODIUM CHANCE AS THE MODEL SEES IT",
+    ex_abandon: "retired", ex_arrive: "finished P", ex_pour: " for ",
+    ex_point: " point", ex_apres: "After qualifying: <b>",
+    ex_avant: "Before the weekend: ", ex_change: "What Saturday changed: ",
+    ex_saison: "Pick the season", ex_couru: "Held at ", ex_arrivee: "FINISH",
+    ax_contre: "vs the grid", ax_grille_2025: "starting grid alone",
+    ax_egalite: "level", tb_part: " of the model's decision",
+    tb_connue: "Known: ", tb_shap: "Mean SHAP value ",
+    tb_shap2: " across seeds)", tb_ecart_et: "Train minus test gap: ",
+    tb_apprises: " seasons learned (", tb_lignes: " rows)",
+    tb_arbres: " trees kept out of 300 allowed", lb_ecart: "gap ",
+    lb_apprises: " seasons learned",
+    doc_titre: "Formula 1 championship prediction: results",
+    tb_depuis: " (from ", tb_lignes_tr: " training rows",
+    tb_auc2025: "AUC on 2025: ", tb_graine: " across seeds)",
+    tb_saison: "season ", tb_apprises2: " seasons learned"
+  }
+};
+
+function langueMemorisee() {
+  try { return localStorage.getItem("f1lang"); } catch (e) { return null; }
+}
+function memoriseLangue(v) {
+  try { localStorage.setItem("f1lang", v); } catch (e) { /* sans effet */ }
+}
+let LANG = (langueMemorisee()
+            || (navigator.language || "en")).slice(0, 2).toLowerCase() === "fr" ? "fr" : "en";
+const T = c => (DICT[LANG] && DICT[LANG][c] !== undefined) ? DICT[LANG][c] : c;
+const dec = s => LANG === "fr" ? s : s.replace(",", ".");
+
+const pct = (v, d = 0) => dec((v * 100).toFixed(d).replace(".", ",")) + (LANG === "fr" ? " %" : "%");
+const n3 = v => dec(v.toFixed(3).replace(".", ","));
+const n4 = v => dec(v.toFixed(4).replace(".", ","));
+const n1 = v => dec(v.toFixed(1).replace(".", ","));
+// Francais : espace fine insecable. Anglais : virgule des milliers.
+const milliers = v => String(v).replace(/\B(?=(\d{3})+(?!\d))/g,
+                                       LANG === "fr" ? "\u202f" : ",");
 // Le nombre de saisons etait ecrit a la main : "sept" pour 2018-2025, qui en fait
 // huit, et le README disait "eight". Il se calcule desormais depuis les donnees.
-const MOTS_F = ["zéro", "une", "deux", "trois", "quatre", "cinq", "six", "sept",
-                "huit", "neuf", "dix", "onze", "douze"];
-const motF = v => MOTS_F[v] || String(v);
-const n2 = v => v.toFixed(2).replace(".", ",");
-const sgn = (v, d = 4) => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(d).replace(".", ",");
+const MOTS = {
+  fr: ["zéro", "une", "deux", "trois", "quatre", "cinq", "six", "sept",
+       "huit", "neuf", "dix", "onze", "douze"],
+  en: ["zero", "one", "two", "three", "four", "five", "six", "seven",
+       "eight", "nine", "ten", "eleven", "twelve"]
+};
+const motF = v => MOTS[LANG][v] || String(v);
+const n2 = v => dec(v.toFixed(2).replace(".", ","));
+const sgn = (v, d = 4) =>
+  (v >= 0 ? "+" : "\u2212") + dec(Math.abs(v).toFixed(d).replace(".", ","));
 // Afficher 100 % serait promettre une certitude que la simulation n'a pas.
-const proba = v => v >= 0.9995 ? "> 99,9 %" : (v * 100).toFixed(1).replace(".", ",") + " %";
+const proba = v => v >= 0.9995
+  ? (LANG === "fr" ? "> 99,9 %" : "> 99.9%")
+  : dec((v * 100).toFixed(1).replace(".", ",")) + (LANG === "fr" ? " %" : "%");
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const mk = (p, t, a = {}) => {
   const e = document.createElementNS(SVG, t);
@@ -479,26 +671,41 @@ if (!doux) {
 
 /* -------------------------------------------------- tuiles animees */
 const t = D.titre, p = D.pooled;
-document.getElementById("tiles").innerHTML = [
-  ["AUC podium 2025", n4(D.test_2025.modele),
-    `la grille de départ seule fait ${n4(D.test_2025.grille)}`],
-  ["Gain contre la grille", sgn(p.gap_mean),
-    `sur ${p.races} courses, intervalle à 95 % de ${sgn(p.interval[0])} à ` +
-    `${sgn(p.interval[1])}, ` + (p.excludes_zero ? "<b>il exclut zéro</b>" : "il contient zéro")],
-  ["Champion trouvé", `${t.modele}/${t.cas}`,
-    `le simple bon sens en trouve ${t.naif}, un oracle ${t.oracle}`],
-  ["Brier sur le titre", n3(t.brier_modele),
-    `bon sens ${n3(t.brier_naif)}, plafond ${n3(t.brier_oracle)} (bas = mieux)`],
-].map(([k, v, n], i) =>
-  `<div class="tile rv" data-k="${i}"><div class="k">${k}</div>
-   <div class="v">${v}</div><div class="n">${n}</div></div>`).join("");
-document.querySelectorAll(".tile.rv").forEach((e, i) => anim(e, i));
+function rendreTuiles() {
+  const tuiles = LANG === "fr" ? [
+    ["AUC podium 2025", n4(D.test_2025.modele),
+      `la grille de départ seule fait ${n4(D.test_2025.grille)}`],
+    ["Gain contre la grille", sgn(p.gap_mean),
+      `sur ${p.races} courses, intervalle à 95 % de ${sgn(p.interval[0])} à ` +
+      `${sgn(p.interval[1])}, ` +
+      (p.excludes_zero ? "<b>il exclut zéro</b>" : "il contient zéro")],
+    ["Champion trouvé", `${t.modele}/${t.cas}`,
+      `le simple bon sens en trouve ${t.naif}, un oracle ${t.oracle}`],
+    ["Brier sur le titre", n3(t.brier_modele),
+      `bon sens ${n3(t.brier_naif)}, plafond ${n3(t.brier_oracle)} (bas = mieux)`],
+  ] : [
+    ["2025 podium AUC", n4(D.test_2025.modele),
+      `the starting grid alone reaches ${n4(D.test_2025.grille)}`],
+    ["Gain over the grid", sgn(p.gap_mean),
+      `over ${p.races} races, 95% interval from ${sgn(p.interval[0])} to ` +
+      `${sgn(p.interval[1])}, ` +
+      (p.excludes_zero ? "<b>it excludes zero</b>" : "it contains zero")],
+    ["Champion called", `${t.modele}/${t.cas}`,
+      `plain common sense gets ${t.naif}, an oracle ${t.oracle}`],
+    ["Brier on the title", n3(t.brier_modele),
+      `common sense ${n3(t.brier_naif)}, ceiling ${n3(t.brier_oracle)} (lower is better)`],
+  ];
+  document.getElementById("tiles").innerHTML = tuiles.map(([k, v, n], i) =>
+    `<div class="tile rv" data-k="${i}"><div class="k">${k}</div>
+     <div class="v">${v}</div><div class="n">${n}</div></div>`).join("");
+  document.querySelectorAll(".tile.rv").forEach((e, i) => anim(e, i));
+}
 
 /* ======================================================= 1. PODIUM */
 function chartPodium(host) {
   const W = 980, rowH = 62, padL = 62, padR = 168, H = D.podium.length * rowH + 54;
   const svg = mk(host, "svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
-    "aria-label": "AUC du modèle, de la grille de départ et de l'oracle, par saison" });
+    "aria-label": T("g_auc") });
   // Bornes choisies pour la lisibilite, mais ELARGIES si une donnee sort du cadre :
   // une borne figee a deja coupe un point quand les chiffres ont bouge.
   const vs = D.podium.flatMap(s => [s.modele, s.grille, s.oracle]);
@@ -516,27 +723,27 @@ function chartPodium(host) {
       "font-weight": 700 }).textContent = r.saison;
     anim(tracer(mk(svg, "line", { x1: x(r.grille), x2: x(r.modele), y1: y, y2: y,
       stroke: css("--axis"), "stroke-width": 3, "stroke-linecap": "round" })), i);
-    [["grille", r.grille, css("--s2"), "grille de départ seule"],
-     ["oracle", r.oracle, css("--ink2"), "oracle qui connaît la hiérarchie réelle de la saison"],
-     ["modele", r.modele, css("--s1"), "le modèle"]
+    [["grille", r.grille, css("--s2"), T("l_grille_seule")],
+     ["oracle", r.oracle, css("--ink2"), T("l_oracle")],
+     ["modele", r.modele, css("--s1"), T("l_modele")]
     ].forEach(([k, v, col, nom], j) => {
       const c = mk(svg, "circle", { cx: x(v), cy: y, r: k === "oracle" ? 5 : 8,
         fill: k === "oracle" ? css("--surface") : col,
         stroke: k === "oracle" ? col : css("--surface"), "stroke-width": 2.5, class: "cell pop" });
       anim(c, i * 3 + j);
       hover(c, `<b>${r.saison}, ${nom}</b><br>AUC ${n4(v)}` +
-        (k === "modele" ? `<br>écart-type entre graines ${n4(r.ecart_type_graines)}` +
-          `<br>précision moyenne ${n3(r.precision_moyenne)}` +
-          `<br>${r.podiums} podiums trouvés sur ${r.podiums_total}` : "") +
-        (k === "grille" ? `<br>${pct(r.surprises)} des podiums sont partis au-delà de P5` +
-          `<br>${pct(r.casse)} du top 3 de la grille a abandonné` : "") +
-        (k === "oracle" ? "<br>Il ne bat même pas la grille du samedi." : ""));
+        (k === "modele" ? `<br>${T("tb_ecart_graines")}${n4(r.ecart_type_graines)}` +
+          `<br>${T("tb_precision")}${n3(r.precision_moyenne)}` +
+          `<br>${r.podiums}${T("tb_podiums")}${r.podiums_total}` : "") +
+        (k === "grille" ? `<br>${pct(r.surprises)}${T("tb_surprises")}` +
+          `<br>${pct(r.casse)}${T("tb_casse")}` : "") +
+        (k === "oracle" ? `<br>${T("tb_oracle")}` : ""));
     });
     const g = anim(mk(svg, "g", { class: "rv" }), i);
     mk(g, "text", { x: x(r.modele) + 16, y: y + 5, fill: css("--s1"), "font-size": 14,
       "font-weight": 700 }).textContent = sgn(r.modele - r.grille);
     mk(g, "text", { x: x(r.modele) + 74, y: y + 5, fill: css("--ink2"),
-      "font-size": 12 }).textContent = "contre la grille";
+      "font-size": 12 }).textContent = T("ax_contre");
   });
 }
 
@@ -545,14 +752,14 @@ function chartVars(host) {
   const vs = D.variables, W = 980, rowH = 42, padL = 232, padR = 112;
   const H = vs.length * rowH + 18;
   const svg = mk(host, "svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
-    "aria-label": "Part de chaque variable dans la décision du modèle" });
+    "aria-label": T("g_vars") });
   const max = Math.max(...vs.map(v => v.part));
   const lg = W - padL - padR;
   vs.forEach((v, i) => {
     const y = 9 + i * rowH, sam = v.connue.includes("samedi");
     const col = sam ? css("--s2") : css("--s1");
     mk(svg, "text", { x: padL - 14, y: y + 21, "text-anchor": "end", fill: css("--ink"),
-      "font-size": 14, "font-weight": sam ? 700 : 400 }).textContent = v.nom;
+      "font-size": 14, "font-weight": sam ? 700 : 400 }).textContent = LIB(v.nom);
     mk(svg, "rect", { x: padL, y: y + 7, width: lg, height: 19, rx: 5,
       fill: css("--grid"), opacity: .55 });
     const b = mk(svg, "rect", { x: padL, y: y + 7, width: Math.max(v.part / max * lg, 2),
@@ -561,9 +768,9 @@ function chartVars(host) {
     const lab = anim(mk(svg, "text", { x: padL + v.part / max * lg + 12, y: y + 22,
       fill: col, "font-size": 14, "font-weight": 700, class: "rv" }), i);
     lab.textContent = pct(v.part, 1);
-    hover(b, `<b>${v.nom}</b><br>${pct(v.part, 1)} de la décision du modèle` +
-      `<br>Connue : ${v.connue}` +
-      `<br>Valeur SHAP moyenne ${v.shap.toFixed(4)} (± ${v.ecart_type.toFixed(4)} selon la graine)`);
+    hover(b, `<b>${LIB(v.nom)}</b><br>${pct(v.part, 1)}${T("tb_part")}` +
+      `<br>${T("tb_connue")}${LIB(v.connue)}` +
+      `<br>${T("tb_shap")}${v.shap.toFixed(4)} (&plusmn; ${v.ecart_type.toFixed(4)}${T("tb_shap2")}`);
   });
 }
 
@@ -572,7 +779,7 @@ function chartAppr(host) {
   const a = D.apprentissage, W = 980, rowH = 60, padL = 60, padR = 196;
   const H = a.length * rowH + 52;
   const svg = mk(host, "svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
-    "aria-label": "AUC sur l'entraînement et sur le test, par saison" });
+    "aria-label": T("g_appr") });
   // Bornes choisies pour la lisibilite, mais ELARGIES si une donnee sort du cadre :
   // une borne figee a deja coupe un point quand les chiffres ont bouge.
   const vs = a.flatMap(r => [r.test, r.entrainement]);
@@ -590,21 +797,21 @@ function chartAppr(host) {
       "font-weight": 700 }).textContent = r.saison;
     anim(tracer(mk(svg, "line", { x1: x(r.test), x2: x(r.entrainement), y1: y, y2: y,
       stroke: css("--bad"), "stroke-width": 3, "stroke-linecap": "round", opacity: .55 })), i);
-    [[r.test, css("--s1"), "sur la saison testée, ce qui compte"],
-     [r.entrainement, css("--bad"), "sur les saisons apprises par cœur"]
+    [[r.test, css("--s1"), T("l_test")],
+     [r.entrainement, css("--bad"), T("l_train")]
     ].forEach(([v, col, nom], j) => {
       const c = anim(mk(svg, "circle", { cx: x(v), cy: y, r: 8, fill: col,
         stroke: css("--surface"), "stroke-width": 2.5, class: "cell pop" }), i * 2 + j);
       hover(c, `<b>${r.saison}, ${nom}</b><br>AUC ${n4(v)}` +
-        `<br>Écart entraînement moins test : ${sgn(r.ecart)}` +
-        `<br>${r.saisons_apprises} saisons apprises (${r.lignes_apprises} lignes)` +
-        `<br>${n1(r.arbres)} arbres retenus sur 300 possibles`);
+        `<br>${T("tb_ecart_et")}${sgn(r.ecart)}` +
+        `<br>${r.saisons_apprises}${T("tb_apprises")}${r.lignes_apprises}${T("tb_lignes")}` +
+        `<br>${n1(r.arbres)}${T("tb_arbres")}`);
     });
     const g = anim(mk(svg, "g", { class: "rv" }), i);
     mk(g, "text", { x: x(r.entrainement) + 16, y: y + 1, fill: css("--bad"), "font-size": 13.5,
-      "font-weight": 700 }).textContent = "écart " + sgn(r.ecart);
+      "font-weight": 700 }).textContent = T("lb_ecart") + sgn(r.ecart);
     mk(g, "text", { x: x(r.entrainement) + 16, y: y + 17, fill: css("--ink2"),
-      "font-size": 11.5 }).textContent = `${r.saisons_apprises} saisons apprises`;
+      "font-size": 11.5 }).textContent = r.saisons_apprises + T("lb_apprises");
   });
 }
 
@@ -612,7 +819,7 @@ function chartCourbe(host) {
   const c = [...D.courbe].sort((a, b) => a.saisons - b.saisons);
   const W = 980, H = 352, padL = 64, padB = 90, padT = 24, padR = 36;
   const svg = mk(host, "svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
-    "aria-label": "AUC sur 2025 selon le nombre de saisons apprises" });
+    "aria-label": T("g_courbe") });
   // Bornes choisies pour la lisibilite, mais ELARGIES si une donnee sort du cadre :
   // une borne figee a deja coupe un point quand les chiffres ont bouge.
   const vs = c.map(r => r.auc_2025).concat(D.grille_2025);
@@ -631,7 +838,7 @@ function chartCourbe(host) {
     "stroke-width": 2, "stroke-dasharray": "7 5" });
   mk(svg, "text", { x: W - padR, y: gy - 10, "text-anchor": "end", fill: css("--s2"),
     "font-size": 12.5, "font-weight": 700 })
-    .textContent = `grille de départ seule (${n4(D.grille_2025)})`;
+    .textContent = `${T("ax_grille_2025")} (${n4(D.grille_2025)})`;
   anim(tracer(mk(svg, "polyline", { points: c.map((r, i) => `${x(i)},${y(r.auc_2025)}`).join(" "),
     fill: "none", stroke: css("--s1"), "stroke-width": 3, "stroke-linejoin": "round" })), 0);
   const base = H - padB;
@@ -640,9 +847,9 @@ function chartCourbe(host) {
       stroke: css("--grid"), "stroke-width": 1 });
     const o = anim(mk(svg, "circle", { cx: x(i), cy: y(r.auc_2025), r: 7, fill: css("--s1"),
       stroke: css("--surface"), "stroke-width": 2.5, class: "cell pop" }), i + 1);
-    hover(o, `<b>${r.saisons} saison${r.saisons > 1 ? "s" : ""} apprise${r.saisons > 1 ? "s" : ""}</b>` +
-      ` (depuis ${r.depuis})<br>${r.lignes} lignes d'entraînement` +
-      `<br>AUC sur 2025 : ${n4(r.auc_2025)} (± ${n4(r.ecart_type)} selon la graine)`);
+    hover(o, `<b>${r.saisons}${T("tb_apprises2")}</b>` +
+      `${T("tb_depuis")}${r.depuis})<br>${r.lignes}${T("tb_lignes_tr")}` +
+      `<br>${T("tb_auc2025")}${n4(r.auc_2025)} (&plusmn; ${n4(r.ecart_type)}${T("tb_graine")}`);
     mk(svg, "text", { x: x(i), y: base + 30, "text-anchor": "middle", fill: css("--ink"),
       "font-size": 14, "font-weight": 700 }).textContent = r.saisons;
     mk(svg, "text", { x: x(i), y: base + 48, "text-anchor": "middle", fill: css("--ink2"),
@@ -650,13 +857,13 @@ function chartCourbe(host) {
   });
   mk(svg, "text", { x: (padL + W - padR) / 2, y: H - 6, "text-anchor": "middle",
     fill: css("--ink2"), "font-size": 12.5 })
-    .textContent = "nombre de saisons données au modèle pour apprendre";
+    .textContent = T("ax_saisons");
 }
 
 /* ============================================ 4. LES 20 CAS DU TITRE */
 function chartCas(host) {
   const moments = [0, 6, 12, 18];
-  const noms = ["avant la saison", "après 6 courses", "après 12 courses", "après 18 courses"];
+  const noms = [T("m0"), T("m6"), T("m12"), T("m18")];
   const saisons = [...new Set(D.cas.map(c => c.saison))].sort((a, b) => b - a);
   const W = 980, cw = 212, ch = 68, padL = 54, H = saisons.length * ch + 40;
   const svg = mk(host, "svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
@@ -680,11 +887,11 @@ function chartCas(host) {
         "font-size": 17, "font-weight": 900, "font-style": "italic" }).textContent = c.predit;
       mk(g, "text", { x: X + (cw - 12) / 2, y: y + 47, "text-anchor": "middle", fill: "#fff",
         "font-size": 12.5, opacity: .9 }).textContent = proba(c.proba);
-      hover(g, `<b>${s}, ${noms[j]}</b><br>Le modèle annonce <b>${c.predit}</b> à ${proba(c.proba)}` +
-        `<br>Champion réel : <b>${c.champion}</b>` +
-        `<br>Réponse de bon sens : ${c.naif}` +
-        `<br>Probabilité donnée au vrai champion : ${proba(c.proba_champion)}` +
-        `<br>Même favori sur ${c.accord_graines} graines sur 5`);
+      hover(g, `<b>${s}, ${noms[j]}</b><br>${T("tb_annonce")}${c.predit}${T("tb_a")}` +
+        `${proba(c.proba)}<br>${T("tb_champion")}${c.champion}</b>` +
+        `<br>${T("tb_bonsens")}${c.naif}` +
+        `<br>${T("tb_proba_vrai")}${proba(c.proba_champion)}` +
+        `<br>${T("tb_graines")}${c.accord_graines}${T("tb_graines2")}`);
     });
   });
 }
@@ -695,7 +902,7 @@ function chartTraj(host) {
   const cols = ["--s1", "--s2", "--s3", "--s4", "--s5"];
   const W = 980, H = 348, padL = 60, padB = 54, padT = 20, padR = 132;
   const svg = mk(host, "svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
-    "aria-label": "Probabilité donnée au vrai champion, par saison et par moment" });
+    "aria-label": T("g_traj") });
   const x = m => padL + m / 18 * (W - padL - padR);
   const y = v => padT + (1 - v) * (H - padT - padB);
   [0, .25, .5, .75, 1].forEach(v => {
@@ -704,7 +911,7 @@ function chartTraj(host) {
     mk(svg, "text", { x: padL - 12, y: y(v) + 4, "text-anchor": "end", fill: css("--ink2"),
       "font-size": 12 }).textContent = pct(v);
   });
-  ["avant la saison", "après 6", "après 12", "après 18"].forEach((n, i) =>
+  [T("m0c"), T("m6c"), T("m12c"), T("m18c")].forEach((n, i) =>
     mk(svg, "text", { x: x([0, 6, 12, 18][i]), y: H - padB + 28, "text-anchor": "middle",
       fill: css("--ink2"), "font-size": 12.5 }).textContent = n);
   const fins = [];
@@ -740,7 +947,7 @@ function chartComplexite(host) {
   const r = D.references.resume;
   const W = 980, rowH = 46, padT = 44, H = r.length * rowH + padT + 18;
   const svg = mk(host, "svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
-    "aria-label": "AUC et précision moyenne de chaque référence, saisons 2021 à 2024" });
+    "aria-label": T("g_cplx") });
   const lab = 268;
   // Deux panneaux cote a cote : jamais deux echelles sur le meme graphique.
   // Memes bornes qu'avant, mais elargies si une reference sort du cadre.
@@ -751,9 +958,9 @@ function chartComplexite(host) {
   const [loA, hiA] = bornes("auc", 0.9075, 0.9375);
   const [loP, hiP] = bornes("precision_moyenne", 0.635, 0.715);
   const pans = [
-    { t: "AUC (classer tout le monde)", k: "auc", x0: lab, x1: lab + 300,
+    { t: T("ax_cplx_g"), k: "auc", x0: lab, x1: lab + 300,
       lo: loA, hi: hiA },
-    { t: "Précision moyenne (le haut du classement)", k: "precision_moyenne",
+    { t: T("ax_cplx_d"), k: "precision_moyenne",
       x0: lab + 380, x1: W - 44, lo: loP, hi: hiP },
   ];
   const teinte = n => n.startsWith("logistique") ? css("--s3")
@@ -772,7 +979,7 @@ function chartComplexite(host) {
       const c = anim(mk(svg, "circle", { cx: x(v[pa.k]), cy: y, r: 7, fill: col,
         stroke: css("--surface"), "stroke-width": 2.5, class: "cell pop" }), i);
       const e = D.references.ecarts[v.variante];
-      hover(c, `<b>${v.variante}</b><br>AUC ${n4(v.auc)}` +
+      hover(c, `<b>${LIB(v.variante)}</b><br>AUC ${n4(v.auc)}` +
         `<br>précision moyenne ${n4(v.precision_moyenne)}` +
         `<br>${v.podiums} podiums trouvés sur 258` +
         (e ? `<br><br>écart contre XGBoost, 86 courses rééchantillonnées :` +
@@ -788,8 +995,9 @@ function chartComplexite(host) {
     const t2 = mk(svg, "text", { x: lab - 18, y: y + 4, "text-anchor": "end",
       fill: gras ? css("--ink") : css("--ink2"), "font-size": 13.5,
       "font-weight": gras ? 700 : 400 });
-    t2.textContent = v.variante.length > 34 ? v.variante.slice(0, 32) + "…" : v.variante;
-    if (v.variante.length > 34) hover(t2, v.variante);
+    const nomRef = LIB(v.variante);
+    t2.textContent = nomRef.length > 34 ? nomRef.slice(0, 32) + "\u2026" : nomRef;
+    if (nomRef.length > 34) hover(t2, nomRef);
   });
 }
 
@@ -804,7 +1012,7 @@ function chartFonte(host) {
   }));
   const W = 980, H = 320, padL = 76, padB = 74, padT = 22, padR = 44;
   const svg = mk(host, "svg", { viewBox: `0 0 ${W} ${H}`, role: "img",
-    "aria-label": "Écart de précision moyenne entre la régression logistique et XGBoost" });
+    "aria-label": T("g_fonte") });
   // Bornes calculees sur les donnees : une borne figee finit par couper un point
   // des que les chiffres bougent, ce qui est arrive une fois.
   const lo = Math.floor((Math.min(...pts.map(q => q.d)) - 0.012) * 100) / 100;
@@ -820,7 +1028,7 @@ function chartFonte(host) {
   mk(svg, "line", { x1: padL, x2: W - padR, y1: y(0), y2: y(0), stroke: css("--ink2"),
     "stroke-width": 2 });
   mk(svg, "text", { x: W - padR, y: y(0) - 10, "text-anchor": "end", fill: css("--ink2"),
-    "font-size": 12.5, "font-weight": 700 }).textContent = "égalité";
+    "font-size": 12.5, "font-weight": 700 }).textContent = T("ax_egalite");
   anim(tracer(mk(svg, "polyline", { points: pts.map((r, i) => `${x(i)},${y(r.d)}`).join(" "),
     fill: "none", stroke: css("--s3"), "stroke-width": 3, "stroke-linejoin": "round" })), 0);
   const base = H - padB;
@@ -828,23 +1036,23 @@ function chartFonte(host) {
     const c = anim(mk(svg, "circle", { cx: x(i), cy: y(r.d), r: 7,
       fill: r.d > 0 ? css("--s3") : css("--s1"), stroke: css("--surface"),
       "stroke-width": 2.5, class: "cell pop" }), i + 1);
-    hover(c, `<b>saison ${r.an}, ${r.apprises} saisons apprises</b><br>` +
-      (r.d > 0 ? "la régression logistique est devant de " : "XGBoost est devant de ") +
-      n4(Math.abs(r.d)) + " de précision moyenne");
+    hover(c, `<b>${T("tb_saison")}${r.an}, ${r.apprises}${T("tb_apprises2")}</b><br>` +
+      (r.d > 0 ? T("log_devant") : T("xgb_devant")) +
+      n4(Math.abs(r.d)) + T("de_precision"));
     mk(svg, "text", { x: x(i), y: base + 30, "text-anchor": "middle", fill: css("--ink"),
       "font-size": 14, "font-weight": 700 }).textContent = r.an;
     mk(svg, "text", { x: x(i), y: base + 48, "text-anchor": "middle", fill: css("--ink2"),
-      "font-size": 11.5 }).textContent = r.apprises + " saisons apprises";
+      "font-size": 11.5 }).textContent = r.apprises + T("tb_apprises2");
   });
   mk(svg, "text", { x: (padL + W - padR) / 2, y: H - 6, "text-anchor": "middle",
     fill: css("--ink2"), "font-size": 12.5 })
-    .textContent = "saison testée, et nombre de saisons disponibles pour apprendre";
+    .textContent = T("ax_fonte");
 }
 
 /* ================================ 7. TITRE CONSTRUCTEURS */
 function chartCons(host) {
   const moments = [0, 6, 12, 18];
-  const noms = ["avant la saison", "après 6 courses", "après 12 courses", "après 18 courses"];
+  const noms = [T("m0"), T("m6"), T("m12"), T("m18")];
   const cas = D.constructeurs.cas;
   const saisons = [...new Set(cas.map(c => c.saison))].sort((a, b) => b - a);
   const W = 980, cw = 212, ch = 68, padL = 54, H = saisons.length * ch + 40;
@@ -869,11 +1077,11 @@ function chartCons(host) {
         "font-size": 15, "font-weight": 900, "font-style": "italic" }).textContent = c.predit;
       mk(g, "text", { x: X + (cw - 12) / 2, y: y + 47, "text-anchor": "middle", fill: "#fff",
         "font-size": 12.5, opacity: .9 }).textContent = proba(c.proba);
-      hover(g, `<b>${s}, ${noms[j]}</b><br>Le modèle annonce <b>${c.predit}</b> à ` +
-        `${proba(c.proba)}<br>Champion réel : <b>${c.champion}</b>` +
-        `<br>Réponse de bon sens : ${c.naif}` +
-        `<br>Probabilité donnée au vrai champion : ${proba(c.proba_champion)}` +
-        `<br>Même favori sur ${c.accord_graines} graines sur 5`);
+      hover(g, `<b>${s}, ${noms[j]}</b><br>${T("tb_annonce")}${c.predit}${T("tb_a")}` +
+        `${proba(c.proba)}<br>${T("tb_champion")}${c.champion}</b>` +
+        `<br>${T("tb_bonsens")}${c.naif}` +
+        `<br>${T("tb_proba_vrai")}${proba(c.proba_champion)}` +
+        `<br>${T("tb_graines")}${c.accord_graines}${T("tb_graines2")}`);
     });
   });
 }
@@ -907,7 +1115,7 @@ function explorateur() {
   prec.type = "button"; prec.textContent = "\u2039";
   prec.setAttribute("aria-label", "Course précédente");
   const sel = document.createElement("select");
-  sel.setAttribute("aria-label", "Choisir le Grand Prix");
+  sel.setAttribute("aria-label", T("ex_choisir"));
   const suiv = document.createElement("button");
   suiv.type = "button"; suiv.textContent = "\u203a";
   suiv.setAttribute("aria-label", "Course suivante");
@@ -929,7 +1137,7 @@ function explorateur() {
     if (idx > cs.length - 1) idx = cs.length - 1;
     sel.innerHTML = cs.map((c, i) =>
       '<option value="' + i + '"' + (i === idx ? " selected" : "") +
-      ">Manche " + c.r + " : " + c.nom + "</option>").join("");
+      ">" + T("ex_manche") + c.r + " : " + c.nom + "</option>").join("");
     prec.disabled = idx === 0;
     suiv.disabled = idx === cs.length - 1;
     dessine(cs[idx]);
@@ -942,27 +1150,27 @@ function explorateur() {
                     .sort((a, b) => a[5] - b[5]).map(d => d[0]);
     const bons = top3.filter(x => reel.includes(x)).length;
     verdict.innerHTML =
-      "<p>Le modèle désignait <b>" + top3.join(", ") + "</b>. " +
-      (reel.length ? "Le podium a été <b>" + reel.join(", ") + "</b>. "
-                   : "Podium introuvable dans les données. ") +
-      "Couru à " + c.circuit + ".</p>" +
-      '<div class="score">' + bons + "/3<small>trouvés</small></div>";
+      "<p>" + T("ex_designait") + top3.join(", ") + "</b>. " +
+      (reel.length ? T("ex_podium") + reel.join(", ") + "</b>. "
+                   : T("ex_introuvable")) +
+      T("ex_couru") + c.circuit + ".</p>" +
+      '<div class="score">' + bons + "/3<small>" + T("ex_trouves") + "</small></div>";
 
     toile.innerHTML = "";
     const W = 980, rowH = 29, padL = 236, padR = 90;
     const H = n * rowH + 34, lg = W - padL - padR;
     const svg = mk(toile, "svg", { viewBox: "0 0 " + W + " " + H, role: "img",
-      "aria-label": "Probabilité de podium prédite pour chacun des " + n +
+      "aria-label": T("ex_aria") + n +
                     " pilotes, " + c.nom + " " + an });
     const max = Math.max(...pil.flatMap(d => [d[3], d[4]]), 0.15);
 
     mk(svg, "text", { x: 14, y: 14, fill: css("--ink2"), "font-size": 10.5,
-      "font-weight": 700, "letter-spacing": "0.12em" }).textContent = "ARRIVÉE";
+      "font-weight": 700, "letter-spacing": "0.12em" }).textContent = T("ex_arrivee");
     mk(svg, "text", { x: 74, y: 14, fill: css("--ink2"), "font-size": 10.5,
       "font-weight": 700, "letter-spacing": "0.12em" }).textContent = "PILOTE";
     mk(svg, "text", { x: padL, y: 14, fill: css("--ink2"), "font-size": 10.5,
       "font-weight": 700, "letter-spacing": "0.12em" })
-      .textContent = "CHANCE DE PODIUM VUE PAR LE MODÈLE";
+      .textContent = T("ex_axe");
 
     pil.forEach((d, i) => {
       const [code, ecurie, grille, pa, pv, pos, pts] = d;
@@ -996,12 +1204,15 @@ function explorateur() {
 
       hover(b,
         "<b>" + code + "</b>, " + ecurie +
-        "<br>Parti " + (grille === null ? "depuis les stands" : grille + "e") +
-        ", " + (pos === null ? "a abandonné" : "arrivé " + pos + "e") +
-        " pour " + n1(pts).replace(",0", "") + " point" + (pts > 1 ? "s" : "") +
-        "<br>Après les qualifications : <b>" + pct(pa, 1) + "</b>" +
-        "<br>Avant le week-end : " + pct(pv, 1) +
-        "<br>Ce que le samedi a changé : " + sgn(pa - pv, 3));
+        "<br>" + T("ex_parti") +
+        (grille === null ? T("ex_stands") : (LANG === "fr" ? grille + "e" : "P" + grille)) +
+        ", " + (pos === null ? T("ex_abandon")
+                : T("ex_arrive") + pos + (LANG === "fr" ? "e" : "")) +
+        T("ex_pour") + n1(pts).replace(LANG === "fr" ? ",0" : ".0", "") +
+        T("ex_point") + (pts > 1 ? "s" : "") +
+        "<br>" + T("ex_apres") + pct(pa, 1) + "</b>" +
+        "<br>" + T("ex_avant") + pct(pv, 1) +
+        "<br>" + T("ex_change") + sgn(pa - pv, 3));
     });
 
     if (n > 3) mk(svg, "line", { x1: 8, x2: W - 8, y1: 22 + 3 * rowH - 3,
@@ -1045,7 +1256,7 @@ const monoR = (D.leviers.sur_publie_reglage || []).find(r => r.verdict_auc !== "
 const monoC = (D.leviers.sur_publie_confirmation || []).find(r => r.verdict_auc !== "reference") || {};
 const n0 = v => String(Math.round(v));
 
-document.getElementById("app").innerHTML = `
+function sectionsFR() { return `
 <section>
   <div class="num">CE QUE CES CHIFFRES DISENT</div>
   <h2>La Formule 1 se joue le samedi</h2>
@@ -1268,7 +1479,7 @@ document.getElementById("app").innerHTML = `
       if (r.variante === "reference")
         return `<tr><td><b>référence (le modèle actuel)</b></td><td class="r"><b>${n4(r.auc)}</b></td>
           <td class="r">·</td><td class="r"><b>${n2(r.mae)}</b></td><td>·</td></tr>`;
-      return `<tr><td>${r.variante}</td><td class="r">${n4(r.auc)}</td>
+      return `<tr><td>${LIB(r.variante)}</td><td class="r">${n4(r.auc)}</td>
         <td class="r">${sgn(r.auc_ecart)} ± ${n4(r.auc_marge)}</td>
         <td class="r">${sgn(r.mae_ecart, 2)}</td>
         <td><span class="tag ${cls}">${r.verdict}</span></td></tr>`;
@@ -1613,19 +1824,702 @@ document.getElementById("app").innerHTML = `
     laquelle rien n'a jamais été réglé est 2026, gardée pour un test final unique.</li>
   </ul>
 </section>
-`;
+`; }
 
-chartPodium(document.getElementById("c1"));
-chartVars(document.getElementById("c2"));
-chartAppr(document.getElementById("c3"));
-chartCourbe(document.getElementById("c4"));
-chartCas(document.getElementById("c5"));
-chartTraj(document.getElementById("c6"));
-chartComplexite(document.getElementById("c7"));
-chartFonte(document.getElementById("c8"));
-chartCons(document.getElementById("c9"));
-explorateur();
-document.querySelectorAll(".chart.rv").forEach(e => anim(e, 0));
+/* Les libelles des tableaux viennent des fichiers de sortie, ecrits en francais
+   par les scripts Python. Les traduire ici garde une source unique cote donnees.
+   Un libelle inconnu ressort tel quel, et verifie_dashboard.py le signale. */
+const LIBELLES = {
+  "référence (valeurs absolues)": "reference (absolute values)",
+  "rangs dans la course (en remplacement)": "ranks within the race (replacing)",
+  "rangs dans la course (en plus)": "ranks within the race (added on top)",
+  "XGBRanker groupé par course": "XGBRanker grouped by race",
+  "contraintes de monotonie": "monotonic constraints",
+  "rangs + monotonie": "ranks + monotonicity",
+  "era_flag vers annees_depuis_reset": "era_flag to years_since_reset",
+  "ELO écurie débridé (K>=48)": "team Elo left unclamped (K>=48)",
+  "débutants à 1420": "rookies start at 1420",
+  "débutants à 1460": "rookies start at 1460",
+  "abandons : mémoire 3 courses": "retirements: 3-race window",
+  "abandons : mémoire 10 courses": "retirements: 10-race window",
+  "abandons : oubli progressif (2)": "retirements: exponential decay (2)",
+  "abandons : oubli progressif (5)": "retirements: exponential decay (5)",
+  "abandons : oubli progressif (10)": "retirements: exponential decay (10)",
+  "circuit : SANS difficulté à doubler": "circuit: WITHOUT overtaking difficulty",
+  "circuit : + historique du pilote": "circuit: + driver history at that track",
+  "Place sur la grille": "Grid position",
+  "Rang aux points cette saison": "Points rank this season",
+  "Rang d'ELO de l'écurie": "Team Elo rank",
+  "Écart à la pole": "Gap to pole",
+  "Rang d'ELO du pilote": "Driver Elo rank",
+  "Places gagnées récemment": "Places gained recently",
+  "Expérience du pilote": "Driver experience",
+  "Difficulté à doubler du circuit": "Overtaking difficulty of the circuit",
+  "Numéro de la course": "Race number",
+  "Taux d'abandon récent": "Recent retirement rate",
+  "Ère 2022+": "2022+ era",
+  "dimanche soir de la course précédente": "Sunday evening of the previous race",
+  "samedi, après les qualifications": "Saturday, after qualifying",
+  "un an à l'avance (calendrier)": "a year ahead (the calendar)",
+  "grille seule": "grid alone",
+  "XGBoost normalisé par course": "XGBoost normalised per race",
+  "logistique 11 variables": "logistic, 11 features",
+  "logistique 11 variables (+ année de validation)": "logistic, 11 features (+ validation year)",
+  "logistique 3 variables": "logistic, 3 features",
+  "pire": "worse",
+  "mieux": "better",
+  "dans le bruit": "within noise"
+};
+const LIB = s => (LANG === "fr" || LIBELLES[s] === undefined) ? s : LIBELLES[s];
+
+function sectionsEN() { return `
+<section>
+  <div class="num">WHAT THESE NUMBERS SAY</div>
+  <h2>Formula 1 is decided on Saturday</h2>
+  <p>${motF(D.data.seasons).replace(/^./, c => c.toUpperCase())} seasons, ${milliers(D.data.rows)} driver-race entries, and a model
+  trained on the past that gets the same question every Saturday night: who finishes on the
+  podium tomorrow?</p>
+  <p>It answers better than the starting grid does. Across ${p.races} races it leads by
+  ${sgn(p.gap_mean)} of AUC, with a confidence interval running from ${sgn(p.interval[0])} to
+  ${sgn(p.interval[1])} that excludes zero. That is roughly ${foisLeBruit} times the
+  seed-to-seed noise. On average precision, which only looks at the sharp end, the margin is
+  much the same: ${n4(D.test_2025.precision)} against ${n4(D.test_2025.precision_grille)} in
+  2025.</p>
+  <p>In answering, the model also says three things about the sport itself.</p>
+  <p><b>Races are won on Saturday.</b> ${pct(D.part_samedi, 1)} of the decision rides on the two
+  qualifying features, grid position and gap to pole. In 2025 the grid on its own already calls
+  the podium at ${n4(D.test_2025.grille)}.</p>
+  <p><b>The car counts for ${n1(vpart("elo_team_rk") / vpart("elo_driver_rk"))} times what the
+  driver does.</b> Team Elo rank carries ${pct(vpart("elo_team_rk"), 1)} of the decision, driver
+  Elo rank ${pct(vpart("elo_driver_rk"), 1)}. The feature built to isolate raw talent, the
+  team-mate duel in identical machinery, cost ${sgn(coeq.ap_ecart)} of average precision the day
+  it was tested.</p>
+  <p><b>The championship is settled before it is raced.</b> An oracle that already knows how the
+  season turns out picks the champion ${t.oracle} times out of ${t.cas}. Simply reading who
+  leads the standings picks ${t.naif}. ${ecartOracle === 1 ? "A single case separates"
+  : ecartOracle + " cases separate"} common sense from knowing the future. That is why the title
+  forecast lands on the same name as common sense in ${t.meme_nom} cases out of ${t.cas}, and
+  ${k.meme_nom_que_le_naif} out of ${k.cas} among the constructors.</p>
+  <p>One last number ties the other three together. That same oracle, the one that already knows
+  how the season turns out, tops out at ${n4(oracleMax)} of AUC on the podium. The
+  Saturday-night model reaches ${n4(D.test_2025.modele)}. <b>Knowing who is fast counts for less
+  than knowing where they start</b>: in one line, that is what these ${motF(D.data.seasons)}
+  seasons say about Formula 1.</p>
+  <p>The rest of this page works through those findings, the ideas tried in search of more, and
+  the limits that stay.</p>
+</section>
+
+<section>
+  <div class="num">EXPLORE</div>
+  <h2>Every race, one by one</h2>
+  <p>Everything else on this page is an average. You cannot check an average, and you cannot
+  feel one. So here is the opposite: pick a season and a Grand Prix, and see what the model said
+  before the race was run. All ${Object.values(D.courses).flat().length} races of the five test
+  seasons are here, misses and all.</p>
+  <p>The model talking here has never seen the season on screen: to score 2023 it learned on
+  2018 through 2021 and stopped on 2022. That is the rule of this project, and it holds for this
+  screen too.</p>
+  <div class="chart rv" id="w0">
+    <h3>What the model called, and what actually happened</h3>
+    <p class="what"><b>What this screen shows.</b> One row per driver, sorted by the podium
+    chance the model gave them. On the left, where they really finished. The blue bar is the
+    probability once qualifying is in, on Saturday night. The grey tick is that same probability
+    worked out <i>before the weekend</i>, by a model with no grid position and no gap to pole.
+    The distance between bar and tick is exactly what qualifying taught the model about that
+    driver, that weekend.</p>
+    <div class="legend">
+      <span><i style="background:var(--s1)"></i>After qualifying, the published model</span>
+      <span><i style="background:var(--ink2);width:4px;border-radius:2px"></i>Before the weekend, no qualifying</span>
+      <span><i style="background:var(--red)"></i>Actually finished on the podium</span>
+    </div>
+    <div class="expl" id="expl"></div>
+    ${bloc("Where to look",
+      "The dotted line splits the three drivers the model picks from the rest of the field. " +
+      "Count the red dots above it: that is the score shown on the right. Then look at the grey " +
+      "ticks. A tick well to the left of its bar means the model doubted that driver before " +
+      "qualifying and changed its mind on Saturday. A tick to the right of the bar means the " +
+      "reverse: qualifying pushed that driver down.")}
+    ${bloc("What to make of it",
+      "This screen is here to be picked apart. Try the 2021 Hungarian Grand Prix, won by " +
+      "Esteban Ocon from eighth on the grid, or Sao Paulo 2024, won by Max Verstappen from " +
+      "seventeenth: the model stood no chance, and it claims otherwise nowhere. Races like " +
+      "these are why, depending on the season, " + pct(surpMin) + " to " + pct(surpMax) +
+      " of podiums go to a driver starting outside the top five, and why even an oracle that " +
+      "knew the final standings would do little better.")}
+  </div>
+</section>
+
+<section>
+  <div class="num">01</div>
+  <h2>The podium against the starting grid</h2>
+  <div class="chart rv" id="w1">
+    <h3>AUC by season: the model, the grid, and an oracle that cheats</h3>
+    <p class="what"><b>What this chart shows.</b> One line per season. AUC measures the ability
+    to <i>rank</i>: 0.5 is a coin toss, 1.0 is perfect. Three markers sit on each line: the grid
+    on its own, the model, and an oracle handed the average finishing position each driver will
+    end up with across the whole season. That oracle is impossible in real life; it is here only
+    to show where the ceiling sits.</p>
+    <div class="legend">
+      <span><i style="background:var(--s2)"></i>Starting grid alone, the mark to beat</span>
+      <span><i style="background:var(--s1)"></i>The model</span>
+      <span><i style="background:transparent;border:2px solid var(--ink2)"></i>Oracle that cheats</span>
+    </div>
+    <div id="c1"></div>
+    ${bloc("Where to look",
+      "Follow the small hollow circle, the oracle. On every line it sits to the left of the " +
+      "orange dot, or level with it. Put plainly, a model handed the real pecking order of the " +
+      "entire season would still fall short of the plain Saturday grid. The blue dot of the " +
+      "model sits clearly to the right of both.")}
+    ${bloc("What to make of it",
+      `The model's gain of ${sgn(p.gap_mean)} is a hard one to come by: knowing the final ` +
+      "standings will not buy it. Whether it is real is the next question. On the 2025 season " +
+      `alone the confidence interval runs from ${sgn(D.test_2025.ic[0])} to ` +
+      `${sgn(D.test_2025.ic[1])} and still contains zero: twenty-four races are too few to ` +
+      `measure a margin this size. Pool the ${p.races} races of the five seasons and it ` +
+      "excludes zero. One caveat holds: 2021 to 2024 were used to choose the features, so the " +
+      "pooled figure is partly in-sample. " +
+      (exclutZero(ecGrille.precision_moyenne)
+        ? "Worth noting: the grid also loses on average precision, by " +
+          sgn(-ecGrille.precision_moyenne[0]) + " over 2021-2024, interval from " +
+          sgn(-ecGrille.precision_moyenne[2]) + " to " + sgn(-ecGrille.precision_moyenne[1]) +
+          ", which excludes zero as well."
+        : "On average precision the margin against the grid still contains zero: the claim on " +
+          "this page covers AUC alone and should be left there."))}
+  </div>
+</section>
+
+<section>
+  <div class="num">02</div>
+  <h2>What the model leans on</h2>
+  <p>Each bar is the share of the decision carried by one feature, measured with SHAP, averaged
+  over five seeds, on the 2025 season. It answers the obvious question:
+  &ldquo;what is it actually looking at?&rdquo;</p>
+  <div class="chart rv" id="w2">
+    <h3>Share of each feature in the decision</h3>
+    <p class="what"><b>What this chart shows.</b> The longer the bar, the harder the model leans
+    on that feature. Colour says when the information lands: orange for what only arrives on
+    Saturday, after qualifying, blue for what is already on hand by the Sunday night of the
+    previous race.</p>
+    <div class="legend">
+      <span><i style="background:var(--s2)"></i>Known on Saturday, after qualifying</span>
+      <span><i style="background:var(--s1)"></i>Known before the weekend</span>
+    </div>
+    <div id="c2"></div>
+    ${bloc("Where to look",
+      "The two orange bars. Between them they carry " +
+      `<b>${pct(D.part_samedi, 1)}</b> of the decision, and grid position alone accounts for ` +
+      `<b>${pct(D.variables[0].part, 1)}</b>. Everything else, the Elo ranks, experience, ` +
+      `retirements, shares out the remaining ${pct(1 - D.part_samedi, 1)}.`)}
+    ${bloc("What to make of it",
+      "This model is first of all a sharpened starting grid, and that explains the rest of the " +
+      "page. The title forecast has to drop those two features, since the grid of a race six " +
+      "months away is unknown to everyone. It gives up half of what makes the model work. The " +
+      "limit follows from the nature of the problem: a starting grid six months ahead is " +
+      "unknowable to anyone.")}
+  </div>
+</section>
+
+<section>
+  <div class="num">03</div>
+  <h2>Does it learn too much, or too little?</h2>
+  <p>A model can fail in two opposite ways. It can <b>overfit</b>, memorising the training
+  seasons and then falling apart on a new one. It can also <b>underfit</b>, stay too simple and
+  miss what was there to see. Two measurements settle it.</p>
+
+  <div class="chart rv" id="w3">
+    <h3>The gap between what it knows by heart and what it really achieves</h3>
+    <p class="what"><b>What this chart shows.</b> For each test season, two dots: on the right
+    in red its score on the seasons it learned, on the left in blue its score on the new season.
+    The red bar between them is the gap. A huge gap means it is reciting from memory.</p>
+    <div class="legend">
+      <span><i style="background:var(--bad)"></i>On the seasons it learned</span>
+      <span><i style="background:var(--s1)"></i>On the new season, which is what counts</span>
+    </div>
+    <div id="c3"></div>
+    ${bloc("Where to look",
+      "How long the red bars are, reading top to bottom. They shrink steadily: " +
+      `${sgn(ap[0].ecart)} in ${ap[0].saison}, when the model had just ` +
+      `${ap[0].saisons_apprises} seasons to learn from, against ${sgn(apN.ecart)} in ` +
+      `${apN.saison} with ${apN.saisons_apprises} seasons.`)}
+    ${bloc("What to make of it",
+      "It overfits mildly, and less and less as it gets more to chew on. Early stopping does " +
+      `its job: of the 300 trees it is allowed, it keeps ${n1(apN.arbres)}, so it halts well ` +
+      "before it has time to memorise noise. Nothing here calls for a simpler model.")}
+  </div>
+
+  <div class="chart rv" id="w4">
+    <h3>Is it short of data?</h3>
+    <p class="what"><b>What this chart shows.</b> The test is always 2025, with more and more
+    seasons to learn from, one through six. A curve still climbing on the right would mean more
+    years are worth collecting. A flat one means the model has already drawn everything these
+    features can give.</p>
+    <div id="c4"></div>
+    ${bloc("Where to look",
+      "How high the blue curve sits as it travels right. It barely moves: with one season " +
+      `learned the model reaches ${n4(cb[0].auc_2025)}, and with ` +
+      `${cb[cb.length - 1].saisons} seasons it reaches ${n4(cb[cb.length - 1].auc_2025)}. ` +
+      `From its lowest point to its highest, the whole curve fits inside ` +
+      `${n4(Math.max(...cb.map(c => c.auc_2025)) - Math.min(...cb.map(c => c.auc_2025)))} ` +
+      "of AUC. The dotted orange line further down marks what the starting grid gives on its " +
+      "own.")}
+    ${bloc("What to make of it",
+      "Adding seasons buys almost nothing. The model already sits at the ceiling of what these " +
+      "features allow, and collecting 2014 through 2017 would be wasted effort. What it lacks " +
+      "is better features. The next section shows everything tried on that front.")}
+  </div>
+</section>
+
+<section>
+  <div class="num">04</div>
+  <h2>What was tried, and what survived</h2>
+  <p>Each feature idea is tested on the 2021 to 2024 seasons, matched against the reference seed
+  by seed. Skip that precaution and a margin of 0.001 of AUC is indistinguishable from chance.
+  The rule was fixed in advance: keep only what improves.</p>
+  <p>Out of ${testees.length} ideas, <b>one came through</b>: the overtaking difficulty of the
+  circuit, meaning the average distance between grid and finish at earlier editions of that
+  Grand Prix. It now belongs to the reference, and the first row of the table shows what
+  dropping it costs. The other ${testees.length - 1} rows are the ideas that were rejected,
+  ${pires} of them measurably harmful.</p>
+  <div class="chart rv">
+    <table><thead><tr><th>Variant tested</th><th class="r">podium AUC</th>
+      <th class="r">margin &plusmn; error</th><th class="r">points error (title)</th>
+      <th>verdict</th></tr></thead><tbody>
+    ${D.experiences.map(r => {
+      const cls = r.verdict === "pire" ? "pire" : (r.verdict === "mieux" ? "ok" : "bruit");
+      if (r.variante === "reference")
+        return `<tr><td><b>reference (the current model)</b></td><td class="r"><b>${n4(r.auc)}</b></td>
+          <td class="r">&middot;</td><td class="r"><b>${n2(r.mae)}</b></td><td>&middot;</td></tr>`;
+      return `<tr><td>${LIB(r.variante)}</td><td class="r">${n4(r.auc)}</td>
+        <td class="r">${sgn(r.auc_ecart)} &plusmn; ${n4(r.auc_marge)}</td>
+        <td class="r">${sgn(r.mae_ecart, 2)}</td>
+        <td><span class="tag ${cls}">${LIB(r.verdict)}</span></td></tr>`;
+    }).join("")}
+    </tbody></table>
+    ${bloc("Where to look",
+      "The verdict column. &ldquo;Worse&rdquo; means the negative effect clears the margin of " +
+      "error, so the variant genuinely damages the model. That covers " +
+      `${pires} of them. &ldquo;Within noise&rdquo; means the margin is smaller than the error, ` +
+      "so nothing can be concluded either way.")}
+    ${bloc("What to make of it",
+      "The most promising idea was the car's qualifying pace, " +
+      "<code>team_pace_quali</code>, meant to capture the raw speed of each car over the last " +
+      "five races. It comes out measurably bad, title forecast included, which is the very " +
+      "place it was built to help: team Elo and the points already scored most likely say the " +
+      "same thing, and it piles noise on top. The one that worked is far humbler: knowing that " +
+      "at Monaco you cannot pass and at Spa you can. " +
+      ((() => {
+        const r = testees.find(x => x.variante.startsWith("circuit : SANS"));
+        return r && r.verdict !== "pire"
+          ? "A caveat has appeared since, and it stands here in plain sight: dropping the " +
+            "feature used to cost something measurable before the Elo strengths became ranks, " +
+            `and it now costs ${sgn(r.ap_ecart)} &plusmn; ${n4(r.ap_marge)} of average ` +
+            "precision, a margin that has fallen back inside the error bars. The ranks have " +
+            "probably soaked up part of what it brought. It stays in the model, with no fresh " +
+            "look at 2025 to rescue it. "
+          : "Its effect concentrates at the sharp end, where ranking is hardest. ";
+      })()) +
+      "A negative result measured properly beats an untested hunch, and " +
+      `${testees.length - 1} negative results make for an honest selection.`)}
+  </div>
+</section>
+
+<section>
+  <div class="num">05</div>
+  <h2>Does XGBoost earn its complexity?</h2>
+  <p>A stock interview question, and the number beats the opinion. XGBoost, its 300 trees and
+  its ${D.variables.length} features, goes up against a logistic regression, a plain straight
+  line, trained exactly the same way. Then against a logistic regression cut down to <b>three
+  features</b>: grid position, gap to pole, and points already scored.</p>
+  <div class="chart rv" id="w7">
+    <h3>Two measures, two opposite verdicts</h3>
+    <p class="what"><b>What this chart shows.</b> The same six models, measured on the 2021 to
+    2024 seasons. On the left AUC, which scores the ability to rank the whole field. On the
+    right average precision, which only looks at the sharp end, where podiums are decided. The
+    dotted blue line marks XGBoost in each panel.</p>
+    <div class="legend">
+      <span><i style="background:var(--s1)"></i>XGBoost</span>
+      <span><i style="background:var(--s3)"></i>Logistic regression</span>
+      <span><i style="background:var(--s2)"></i>Starting grid alone</span>
+    </div>
+    <div id="c7"></div>
+    ${bloc("Where to look",
+      "Compare where the green dots sit from one panel to the other. On the left, on AUC, they " +
+      "fall to the left of the blue line: XGBoost leads. On the right, on average precision, " +
+      "they all cross over. The simplest of the six, the three-feature model, travels furthest " +
+      "right.")}
+    ${bloc("What to make of it", (() => {
+      const aucNet = exclutZero(ecL3.auc), apNet = exclutZero(ecL3.precision_moyenne);
+      let txt = `Across these four seasons XGBoost leads the three-feature line on AUC by `
+        + `${sgn(-ecL3.auc[0])}, and that margin runs from ${sgn(-ecL3.auc[2])} to `
+        + `${sgn(-ecL3.auc[1])}: `
+        + (aucNet ? "it <b>clears the error bars</b>. " : "it contains zero. ");
+      txt += `On average precision, which only looks at the sharp end, the margin is `
+        + `${sgn(ecL3.precision_moyenne[0], 3)} in favour of the line, running from `
+        + `${sgn(ecL3.precision_moyenne[1], 3)} to ${sgn(ecL3.precision_moyenne[2], 3)}: `
+        + (apNet ? "it clears the error bars too. " : "it contains zero, so the two models are "
+          + "level on that measure. ");
+      txt += aucNet && !apNet
+        ? "This verdict flipped partway through the project, and the reason is what matters. "
+          + "While the Elo strengths and the points scored were still absolute values, three "
+          + "hundred trees and a three-feature line were indistinguishable: the AUC lead stayed "
+          + "inside the error bars and the line won clearly on average precision. Once those "
+          + "three features became ranks within the race, the AUC lead cleared the error bars "
+          + "and the deficit on average precision vanished. The next chart shows where that "
+          + "deficit came from."
+        : "Across the tuning seasons, little separates a three-feature line from three hundred "
+          + "trees. For a model of this size that is an uncomfortable result, and the next "
+          + "chart explains why it is worth digging further.";
+      return txt;
+    })())}
+  </div>
+
+  <div class="chart rv" id="w8">
+    <h3>The simple model's edge fades once the data arrives</h3>
+    <p class="what"><b>What this chart shows.</b> That same average-precision margin, season by
+    season, ordered by how much training data was on hand. Above the line, the logistic
+    regression leads. Below it, XGBoost does.</p>
+    <div id="c8"></div>
+    ${bloc("Where to look",
+      "The slope. The curve starts well above the line and crosses it. In 2021, with two " +
+      "seasons learned, the logistic regression leads XGBoost by " +
+      n1(fonte[0].d * 100) + " hundredths. In 2025, with six seasons, XGBoost is ahead by " +
+      n1(-fonte[fonte.length - 1].d * 100) + " hundredths.")}
+    ${bloc("What to make of it",
+      "XGBoost earns its complexity once it is fed, and the seasons used to tune the model are " +
+      "exactly the ones where it was hungriest. On the first two the logistic regression " +
+      "leads; from the fourth onwards the order flips and the gap widens. The next section " +
+      "runs into the same mechanism four times over: whatever simplifies the model helps while " +
+      "data is scarce. One caveat: five seasons make five points, the slope is clear and it " +
+      "cannot be tested.")}
+  </div>
+</section>
+
+<section>
+  <div class="num">06</div>
+  <h2>How far can the score be pushed?</h2>
+  <p>The ${testees.length} ideas in section 04 all concerned the <i>choice</i> of features. Two
+  families were left untouched: the <i>form</i> of the model, and the <i>representation</i> of
+  the problem. The table below covers the second, ${D.leviers.reglage.length - 1} ideas measured
+  seed by seed; the first comes just after. Same rule both times: improve on 2021-2024, then
+  confirm on 2025, which fed into no choice.</p>
+  <div class="chart rv">
+    <table><thead><tr><th>Lever</th>
+      <th class="r">AUC 2021-2024</th><th class="r">precision 2021-2024</th>
+      <th class="r">AUC 2025</th><th class="r">precision 2025</th>
+      <th>verdict</th></tr></thead><tbody>
+    ${D.leviers.reglage.map(r => {
+      const c = D.leviers.confirmation.find(x => x.nom === r.nom) || {};
+      if (r.verdict_auc === "reference")
+        return `<tr><td><b>${LIB(r.nom)}</b></td><td class="r"><b>${n4(r.auc)}</b></td>
+          <td class="r"><b>${n4(r.ap)}</b></td><td class="r"><b>${n4(c.auc)}</b></td>
+          <td class="r"><b>${n4(c.ap)}</b></td><td>&middot;</td></tr>`;
+      const garde = r.retenu === true;
+      const cel = (d, m, v) => {
+        const net = v === "MIEUX" || v === "PIRE";
+        return `<td class="r ${v === "MIEUX" ? "ok" : (v === "PIRE" ? "pire" : "")}">`
+          + (net ? "<b>" : "") + `${sgn(d)} &plusmn; ${n4(m)}` + (net ? "</b>" : "") + "</td>";
+      };
+      return `<tr><td>${LIB(r.nom)}</td>`
+        + cel(r.d_auc, r.marge_auc, r.verdict_auc) + cel(r.d_ap, r.marge_ap, r.verdict_ap)
+        + cel(c.d_auc, c.marge_auc, c.verdict_auc) + cel(c.d_ap, c.marge_ap, c.verdict_ap)
+        + `<td><span class="tag ${garde ? "ok" : "pire"}">${garde ? "kept" : "rejected"}</span></td></tr>`;
+    }).join("")}
+    </tbody></table>
+    ${bloc("Where to look",
+      "The last two columns. A lever that wins on 2021-2024 and turns neutral on 2025 was tuned " +
+      "on the seasons where the model was short of data, and stops earning its place once the " +
+      "model is fed. <b>Watch the last row</b>, green four times and rejected all the same. " +
+      "This table measures everything against the <i>old</i> model: the combination wins there " +
+      "because the ranks win. The only question that counts is whether monotonicity adds " +
+      "anything <i>on top of the ranks</i>, and that gets measured against the model that was " +
+      `kept. Answer: ${sgn(monoR.d_ap)} &plusmn; ${n4(monoR.marge_ap)} of precision on ` +
+      `2021-2024, then ${sgn(monoC.d_ap)} &plusmn; ${n4(monoC.marge_ap)} on 2025. The margin ` +
+      "flips sign and clears the error bars, the wrong way round.")}
+    ${bloc("What to make of it",
+      "One idea alone held up: give each driver their rank among the entrants of <i>their " +
+      "own</i> race. The strongest feature in the model, grid position, is already a rank " +
+      "within the race. The Elo strengths and the points scored had stayed absolute values, on " +
+      "a scale that drifts from season to season: an Elo of 1700 means one thing in 2018 and " +
+      "another in 2025, and the number of points handed out moves with the calendar. Putting " +
+      "them all on one scale won on both measures and at both stages. " +
+      `There is a cost, and here it is: across 2021-2024 the count of podiums found drops by ` +
+      `${n1(Math.abs(rangs.d_podiums))} out of ${n0(refLev.podiums)}. The overall ordering ` +
+      "improves while the very top of the sort slips a little, and only on the oldest seasons: " +
+      "on 2025 that count holds still.")}
+    ${bloc("The three failures are worth reading",
+      "<b>The ranker.</b> Asking XGBoost to optimise the order inside each race looked like the " +
+      "obvious fix: today the model answers some twenty independent yes-or-no questions per " +
+      "Grand Prix. It comes out measurably worse everywhere. Optimising the order within a race " +
+      "damages the comparison between races, and that is what AUC measures. " +
+      "<b>Monotonicity.</b> Imposing the obvious physical direction, where starting further " +
+      "back cannot raise podium chances, gives the largest precision gain in the project on " +
+      "2021-2024, and that gain reverses on 2025 (the detail sits just above). " +
+      `<b>Hyperparameters and the blend with the logistic regression.</b> Same story: ` +
+      `${(D.variantes.battent || {}).average_precision || 30} configurations out of ` +
+      `${(D.variantes.battent || {}).sur || 40} beat the reference on precision over ` +
+      "2021-2024, and none survives 2025.")}
+    ${bloc("And this is the firmest result on the page",
+      "Four independent attacks, aimed at the form of the model, at its settings and at its " +
+      "representation, land in exactly the same place: whatever simplifies or constrains the " +
+      "model helps while data is scarce, and stops helping once there is enough. The complexity " +
+      "of XGBoost is a question of data volume, and it sorts itself out as the seasons pile up. " +
+      "For 2026, trained on seven seasons, none of these levers will serve.")}
+  </div>
+</section>
+
+<section>
+  <div class="num">07</div>
+  <h2>The ${t.cas} championship calls</h2>
+  <p>Five seasons, four forecast moments each: before the start, then after 6, 12 and 18
+  races.</p>
+  <div class="chart rv" id="w5">
+    <h3>Who the model calls champion, and whether it was right</h3>
+    <p class="what"><b>What this chart shows.</b> One cell per forecast, with the name called
+    and the probability attached. Green means the right driver, red the wrong one. A black frame
+    marks the cases where the model dared to name someone other than the leader of the standings
+    at that moment.</p>
+    <div id="c5"></div>
+    ${bloc("Where to look",
+      "Two things. First the 2025 row, red the whole way across: it is the one genuinely " +
+      "contested season of the five, and the model missed it at all four moments. Then the " +
+      `count of black frames, which is how often it strayed from the standings. There are ` +
+      `${t.cas - t.meme_nom} out of ${t.cas}.`)}
+    ${bloc("What to make of it",
+      `${t.meme_nom} times out of ${t.cas}, the model copies the standings. A five-thousand-draw ` +
+      "simulation, Elo ratings, gradient boosting, all of it to end up saying that whoever " +
+      "leads will win. That is the central finding of this project, and it is published as it " +
+      "stands.")}
+  </div>
+
+  <div class="chart rv" id="w6">
+    <h3>What chance did it give the driver who actually won?</h3>
+    <p class="what"><b>What this chart shows.</b> One curve per season. At each forecast moment,
+    the probability the model gave the driver who ends up champion in December. A curve climbing
+    towards 100% is a model talking itself into the right name.</p>
+    <div id="c6"></div>
+    ${bloc("Where to look",
+      "The 2025 curve. It is the only one heading down: the further the season went, the less " +
+      "the model believed in Norris. The name it was talking itself into was Piastri.")}
+    ${bloc("What to make of it",
+      "The other four curves do climb towards 100%, and those are exactly the seasons " +
+      "Verstappen was crushing: there was nothing there to predict. The one close season is the " +
+      "one the model gets wrong.")}
+  </div>
+</section>
+
+<section>
+  <div class="num">08</div>
+  <h2>And the constructors' title?</h2>
+  <p>The bet was a reasonable one: a team runs two cars, so its total averages two drivers, the
+  noise halves and the margins should come out cleaner. Same model, same simulation, same
+  settings carried straight over from the drivers' title, with nothing tuned on the
+  constructors.</p>
+  <div class="chart rv" id="w9">
+    <h3>The ${k.cas} constructors' title calls</h3>
+    <p class="what"><b>What this chart shows.</b> Exactly the same reading as for the drivers.
+    One cell per forecast, with the team called and the probability. Green for right, red for
+    wrong, a black frame when the model strays from the standings of the moment.</p>
+    <div id="c9"></div>
+    ${bloc("Where to look",
+      `The count of black frames: just ${k.cas - k.meme_nom_que_le_naif} out of ${k.cas}, ` +
+      "fewer still than among the drivers. And the 2024 row, red across its first three cells: " +
+      "the model held Red Bull as champion through two thirds of the season while McLaren were " +
+      "reeling them in.")}
+    ${bloc("What to make of it",
+      `The bet failed to pay off. The model gets ${k.modele_bon_nom} right out of ${k.cas} ` +
+      `against ${k.naif_bon_nom} for common sense, and it copies the standings ` +
+      `${k.meme_nom_que_le_naif} times out of ${k.cas}, more often still than on the drivers' ` +
+      `title. It keeps its one usual advantage, the Brier score (${n3(k.brier_modele)} against ` +
+      `${n3(k.brier_naif)}), because it expresses uncertainty where common sense answers 100% ` +
+      "or 0%. It is the same limit, shown a second time on another target, which makes it " +
+      "firmer.")}
+  </div>
+</section>
+
+<section>
+  <div class="num">09</div>
+  <h2>Why the ceiling sits so low</h2>
+  <p>An oracle that knows the real strengths of the season picks the champion only
+  <b>${t.oracle} times out of ${t.cas}</b>. Between reading the standings, which picks ${t.naif},
+  and knowing the future, which picks ${t.oracle}, there is a single case of daylight.</p>
+  <div class="chart rv">
+    <table><thead><tr><th>Season</th><th class="r">final gap champion / runner-up</th>
+    <th class="r">podiums from outside the top 5</th>
+    <th class="r">grid top 3 that retired</th></tr></thead><tbody>
+    ${D.podium.map(r => {
+      const e = D.ecarts_titre[String(r.saison)];
+      return `<tr><td><b>${r.saison}</b>: ${e.champion} over ${e.dauphin}</td>
+        <td class="r">${e.ecart} pts</td><td class="r">${pct(r.surprises)}</td>
+        <td class="r">${pct(r.casse)}</td></tr>`;
+    }).join("")}
+    </tbody></table>
+    ${bloc("Where to look",
+      "The column of final gaps: 2 points in 2025, 8 in 2021, and 290 in 2023. Three seasons " +
+      "out of five were settled long before the end. That leaves two real fights to predict.")}
+    ${bloc("What to make of it",
+      "Between 8 and 21% of podiums go to a driver starting outside the top five, and up to 12% " +
+      "of the grid's top 3 retires before the finish. No feature known before the start can " +
+      "catch that. A good share of what is left belongs to the sport itself, to what a race " +
+      "keeps of the unpredictable.")}
+  </div>
+</section>
+
+<section>
+  <div class="num">10</div>
+  <h2>Where this model stands</h2>
+  <p>An AUC means nothing on its own. Here are the bands, floored at one end by doing nothing at
+  all and capped at the other by the ceiling measured with the oracle, with the row where this
+  model falls.</p>
+  <div class="chart rv">
+    <h3>Podium: AUC margin against the grid alone</h3>
+    <table><thead><tr><th>Level</th><th class="r">margin</th><th>reading</th></tr></thead><tbody>
+    <tr><td>None</td><td class="r">&le; 0</td><td>the model adds nothing</td></tr>
+    <tr><td>Fair</td><td class="r">+0.005 to +0.015</td><td>the interval contains zero</td></tr>
+    <tr class="here"><td><b>Good &larr; here</b></td><td class="r"><b>+0.02 to +0.03</b></td>
+      <td>${sgn(p.gap_mean)} measured, interval excluding zero</td></tr>
+    <tr><td>Excellent</td><td class="r">+0.04 and above</td><td>never reached here</td></tr>
+    </tbody></table>
+    <h3 style="margin-top:30px">Title: Brier on the true champion, lower is better</h3>
+    <table><thead><tr><th>Level</th><th class="r">Brier</th><th>reading</th></tr></thead><tbody>
+    <tr><td>None</td><td class="r">&ge; ${n3(t.brier_naif)}</td><td>worse than common sense</td></tr>
+    <tr class="here"><td><b>Fair &larr; here</b></td><td class="r"><b>0.25 to 0.30</b></td>
+      <td>${n3(t.brier_modele)} measured, barely under common sense</td></tr>
+    <tr><td>Good</td><td class="r">0.20 to 0.25</td><td></td></tr>
+    <tr><td>Excellent</td><td class="r">&le; 0.18</td>
+      <td>the absolute ceiling is ${n3(t.brier_oracle)}</td></tr>
+    </tbody></table>
+  </div>
+</section>
+
+<section>
+  <div class="num">11</div>
+  <h2>What this model does not do</h2>
+  <ul>
+  <li><b>It fails to beat common sense on the title.</b> ${t.modele} right out of ${t.cas}
+    against ${t.naif}, and ${n1(t.mae_modele)} points of average error on final points against
+    ${n1(t.mae_naif)} for a plain extrapolation of current form.</li>
+  <li><b>It performs least well before the season</b>, which is the one moment with no standings
+    table to read: ${pm0.model_correct} out of ${pm0.cases}, against
+    ${pm0.current_leader_correct} for common sense.</li>
+  <li><b>It ignores free practice and the weather.</b> Since October 2026 the F1 timing archive
+    has required a paid subscription: practice lap times and session weather are out of reach.
+    That limit is out of our hands.</li>
+  <li><b>It leaves out the fastest-lap point</b> in the title simulation. The point existed from
+    2019 to 2024, and it is worth ${n1(mt.points_par_saison)} points a season the simulator
+    never hands out, for want of any feature on tyres or late-race strategy. Those points fall
+    in a pattern: ${pct(mt.part_au_podium)} go to a driver on the podium of the same race, and
+    two drivers took ${pct(mt.part_des_deux_premiers)} of them between them. Leaving them out
+    therefore docks points chiefly from the drivers fighting for the title.</li>
+  <li><b>Five seasons are too few</b> to separate the model from common sense on the title. That
+    makes ${t.cas} cases, and in several of them the favourite changes with the random
+    seed.</li>
+  <li><b>The 2025 season is no longer a fully clean test.</b> Every idea kept had to confirm on
+    it, and every confirmation reads it once more: the overtaking difficulty of the circuit, the
+    blend with the logistic regression, the hyperparameters, the five representation levers,
+    monotonicity on top of the ranks. The protocol demands those readings before anything is
+    adopted, and they come at a price. The one season nothing has ever been tuned on is 2026,
+    held back for a single final test.</li>
+  </ul>
+</section>
+`; }
+
+/* Tout ce qui porte du texte se refait a chaque changement de langue : rien
+   n'est traduit sur place, la page est reconstruite. Un seul chemin de rendu,
+   donc aucune difference possible entre l'ouverture et la bascule. */
+function rendreTout() {
+  document.documentElement.lang = LANG;
+  document.title = T("doc_titre");
+  document.getElementById("kicker").innerHTML = T("kicker");
+  document.getElementById("h1").innerHTML = T("titre");
+  document.getElementById("lede").textContent = T("lede");
+  const lgb = document.getElementById("lgb");
+  lgb.textContent = T("langue_bouton");
+  lgb.title = T("langue_titre");
+  lgb.setAttribute("aria-label", T("langue_titre"));
+
+  rendreTuiles();
+  document.getElementById("app").innerHTML = LANG === "fr" ? sectionsFR() : sectionsEN();
+
+  chartPodium(document.getElementById("c1"));
+  chartVars(document.getElementById("c2"));
+  chartAppr(document.getElementById("c3"));
+  chartCourbe(document.getElementById("c4"));
+  chartCas(document.getElementById("c5"));
+  chartTraj(document.getElementById("c6"));
+  chartComplexite(document.getElementById("c7"));
+  chartFonte(document.getElementById("c8"));
+  chartCons(document.getElementById("c9"));
+  explorateur();
+  document.querySelectorAll(".chart.rv").forEach(e => anim(e, 0));
+  construitSommaire();
+}
+
+document.getElementById("lgb").addEventListener("click", () => {
+  LANG = LANG === "fr" ? "en" : "fr";
+  memoriseLangue(LANG);
+  ferme();
+  rendreTout();
+  scrollTo({ top: 0, behavior: doux ? "auto" : "smooth" });
+});
+
+/* ------------------------------------------------------ sommaire flottant
+   Les entrees sont lues dans les <h2> REELLEMENT rendus, jamais ecrites a la
+   main : une section ajoutee, retiree ou renommee suit toute seule. C'est la
+   meme regle que pour le nombre de saisons et la liste des scripts, tous deux
+   faux le 18/12/2026 parce qu'ils etaient recopies de memoire. */
+const som = document.getElementById("som");
+const sob = document.getElementById("sob");
+
+function construitSommaire() {
+  const secs = [...document.querySelectorAll("#app section")];
+  secs.forEach((s, i) => { if (!s.id) s.id = "sec" + (i + 1); });
+  document.getElementById("somT").textContent = T("sommaire");
+  sob.setAttribute("aria-label", T("sommaire_ouvrir"));
+  document.getElementById("somL").innerHTML = secs.map((s, i) => {
+    const h = s.querySelector("h2");
+    const nom = h ? h.textContent.trim() : s.id;
+    return `<a href="#${s.id}"><b>${i + 1}</b><span>${nom}</span></a>`;
+  }).join("");
+
+  document.querySelectorAll("#somL a").forEach(a => {
+    a.addEventListener("click", e => {
+      e.preventDefault();
+      const cible = document.querySelector(a.getAttribute("href"));
+      if (cible) cible.scrollIntoView({ behavior: doux ? "auto" : "smooth", block: "start" });
+      ferme();
+    });
+  });
+
+  // La section en cours de lecture se marque toute seule.
+  const liens = [...document.querySelectorAll("#somL a")];
+  const vue = new IntersectionObserver(es => {
+    es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const i = secs.indexOf(e.target);
+      liens.forEach((l, k) => l.classList.toggle("ici", k === i));
+    });
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  secs.forEach(s => vue.observe(s));
+}
+
+function ouvre() {
+  som.hidden = false;
+  requestAnimationFrame(() => som.classList.add("on"));
+  sob.setAttribute("aria-expanded", "true");
+}
+function ferme() {
+  som.classList.remove("on");
+  sob.setAttribute("aria-expanded", "false");
+  setTimeout(() => { if (!som.classList.contains("on")) som.hidden = true; }, 200);
+}
+sob.addEventListener("click", () => som.classList.contains("on") ? ferme() : ouvre());
+document.addEventListener("click", e => {
+  if (som.classList.contains("on") && !som.contains(e.target) && !sob.contains(e.target))
+    ferme();
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") ferme(); });
+
+rendreTout();
 
 // Marque de fin : invisible pour le lecteur, lisible par tests/verifie_dashboard.py.
 // Le pied de page jouait ce role jusqu'au 18/12/2026 ; il a ete retire de l'affichage,

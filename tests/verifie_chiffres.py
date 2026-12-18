@@ -67,17 +67,26 @@ def lire(nom):
     return json.loads((FIG / nom).read_text(encoding="utf-8"))
 
 
-def dom():
-    """Le HTML APRES execution du JavaScript. Sans cela on lirait le gabarit."""
+def dom(locale="fr-FR"):
+    """Le HTML APRES execution du JavaScript. Sans cela on lirait le gabarit.
+
+    La page choisit sa langue d'apres navigator.language, donc --lang donne
+    l'une ou l'autre version. Les deux sont publiees et les deux se controlent.
+    """
     exe = next((e for e in NAVIGATEURS if os.path.exists(e)), None)
     if not exe:
         return None
     with tempfile.TemporaryDirectory() as prof:
         r = subprocess.run(
             [exe, "--headless=new", "--disable-gpu", f"--user-data-dir={prof}",
+             f"--lang={locale}",
              "--virtual-time-budget=6000", "--dump-dom", PAGE.resolve().as_uri()],
             capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=180)
     return r.stdout or None
+
+
+def texte_de(page):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", page)))
 
 
 def main():
@@ -86,7 +95,8 @@ def main():
     lev, var, exp = lire("leviers.json"), lire("variantes_modele.json"), lire("experiences.json")
     notes = NOTES.read_text(encoding="utf-8") if NOTES.exists() else None
     readme = README.read_text(encoding="utf-8") if README.exists() else None
-    page = dom()
+    page = dom("fr-FR")
+    page_en = dom("en-US")
     if readme is None:
         print("Pas de README.md : il n'est pas verifie.")
     if notes is None:
@@ -167,14 +177,23 @@ def main():
 
     print("\n4. Tournures interdites dans le texte publie")
     if page:
-        txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", page)))
-        trouves = [t for m in INTERDITS for t in re.findall(m, txt)]
+        trouves = [t for m in INTERDITS for t in re.findall(m, texte_de(page))]
         for t in trouves[:10]:
-            print(f"   > page : {t.strip()[:130]}")
-            echecs.append(f"tournure interdite (page) : {t.strip()[:60]}")
-        print(f"   page : {len(trouves)} occurrence(s)")
+            print(f"   > page FR : {t.strip()[:130]}")
+            echecs.append(f"tournure interdite (page FR) : {t.strip()[:60]}")
+        print(f"   page FR : {len(trouves)} occurrence(s)")
     else:
-        print("   page : non verifiee (pas de navigateur)")
+        print("   page FR : non verifiee (pas de navigateur)")
+    # La version anglaise est publiee au meme titre que la francaise. Sans ce
+    # passage, la moitie du texte visible echapperait au detecteur.
+    if page_en:
+        trouves = [t for m in INTERDITS_EN for t in re.findall(m, texte_de(page_en))]
+        for t in trouves[:10]:
+            print(f"   > page EN : {t.strip()[:130]}")
+            echecs.append(f"tournure interdite (page EN) : {t.strip()[:60]}")
+        print(f"   page EN : {len(trouves)} occurrence(s)")
+    else:
+        print("   page EN : non verifiee (pas de navigateur)")
     if readme:
         trouves = [t for m in INTERDITS_EN for t in re.findall(m, readme)]
         for t in trouves[:10]:
