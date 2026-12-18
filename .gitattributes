@@ -1,0 +1,5 @@
+# Fins de ligne stockees en LF dans le depot, rendues natives a la copie de
+# travail. Sans cette ligne, le resultat depend du reglage core.autocrlf de
+# chaque personne qui clone, et un fichier peut changer sans que son contenu
+# change.
+* text=auto

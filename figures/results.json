@@ -1,0 +1,246 @@
+{
+  "data": {
+    "rows": 3455,
+    "seasons": 8,
+    "races_2020": 17,
+    "sprints_included": true,
+    "official_standings_check": "ok"
+  },
+  "meilleur_tour_non_simule": {
+    "par_saison": {
+      "2019": 19,
+      "2020": 17,
+      "2021": 18,
+      "2022": 20,
+      "2023": 20,
+      "2024": 19
+    },
+    "saisons_concernees": [
+      2019,
+      2024
+    ],
+    "points_par_saison": 18.8,
+    "part_au_podium": 0.637,
+    "pilotes_differents": 14,
+    "part_des_deux_premiers": 0.478
+  },
+  "test_2025": {
+    "model": {
+      "auc": 0.9521225771225771,
+      "average_precision": 0.8046887773615079,
+      "podiums_found": 55,
+      "podiums_total": 72,
+      "log_loss": 0.19242626428604126,
+      "brier": 0.056775327771902084,
+      "probabilities_per_race": 3.0126330852508545,
+      "auc_mean_of_seeds": 0.9521567021567021,
+      "auc_sd_across_seeds": 0.001482299725316287,
+      "seeds": 5,
+      "grid_auc": 0.9303849303849303,
+      "grid_average_precision": 0.7357508951436326
+    },
+    "grid_only": {
+      "auc": 0.9303849303849303,
+      "average_precision": 0.7357508951436326,
+      "podiums_found": 54,
+      "podiums_total": 72
+    },
+    "auc_gap_95pct_interval": {
+      "races": 24,
+      "gap_mean": 0.021724461396028745,
+      "interval": [
+        -0.00361747635454511,
+        0.05167568763616549
+      ],
+      "excludes_zero": false
+    }
+  },
+  "auc_gap_pooled": {
+    "races": 114,
+    "gap_mean": 0.025145153854481368,
+    "interval": [
+      0.013279689445205089,
+      0.03795464239528302
+    ],
+    "excludes_zero": true
+  },
+  "by_season": {
+    "2021": {
+      "auc": 0.9417499390689739,
+      "average_precision": 0.6830588965116673,
+      "podiums_found": 46,
+      "podiums_total": 66,
+      "log_loss": 0.22392579913139343,
+      "brier": 0.06854959577322006,
+      "probabilities_per_race": 3.1100456714630127,
+      "auc_mean_of_seeds": 0.9409578357299537,
+      "auc_sd_across_seeds": 0.001078706720510211,
+      "seeds": 5,
+      "grid_auc": 0.9033227719554796,
+      "grid_average_precision": 0.6447457409008058
+    },
+    "2022": {
+      "auc": 0.9303761475343245,
+      "average_precision": 0.6291962580586016,
+      "podiums_found": 40,
+      "podiums_total": 66,
+      "log_loss": 0.23739467561244965,
+      "brier": 0.07755468040704727,
+      "probabilities_per_race": 2.8506569862365723,
+      "auc_mean_of_seeds": 0.9306523681858803,
+      "auc_sd_across_seeds": 0.0005134300206133573,
+      "seeds": 5,
+      "grid_auc": 0.9189617353156226,
+      "grid_average_precision": 0.6156465669233053
+    },
+    "2023": {
+      "auc": 0.9360630433016492,
+      "average_precision": 0.7556055844570666,
+      "podiums_found": 41,
+      "podiums_total": 66,
+      "log_loss": 0.22118914127349854,
+      "brier": 0.06831633299589157,
+      "probabilities_per_race": 3.1884803771972656,
+      "auc_mean_of_seeds": 0.9359493053863028,
+      "auc_sd_across_seeds": 0.0019234483683190024,
+      "seeds": 5,
+      "grid_auc": 0.899016979445934,
+      "grid_average_precision": 0.6710895853457837
+    },
+    "2024": {
+      "auc": 0.935947310947311,
+      "average_precision": 0.66762575101024,
+      "podiums_found": 47,
+      "podiums_total": 72,
+      "log_loss": 0.22144882380962372,
+      "brier": 0.07031476497650146,
+      "probabilities_per_race": 3.097759246826172,
+      "auc_mean_of_seeds": 0.9354217854217854,
+      "auc_sd_across_seeds": 0.0015513347106689587,
+      "seeds": 5,
+      "grid_auc": 0.9205569205569205,
+      "grid_average_precision": 0.6572809676145912
+    },
+    "2025": {
+      "auc": 0.9521225771225771,
+      "average_precision": 0.8046887773615079,
+      "podiums_found": 55,
+      "podiums_total": 72,
+      "log_loss": 0.19242626428604126,
+      "brier": 0.056775327771902084,
+      "probabilities_per_race": 3.0126330852508545,
+      "auc_mean_of_seeds": 0.9521567021567021,
+      "auc_sd_across_seeds": 0.001482299725316287,
+      "seeds": 5,
+      "grid_auc": 0.9303849303849303,
+      "grid_average_precision": 0.7357508951436326
+    }
+  },
+  "champion_forecast": {
+    "cases": 20,
+    "model_correct": 13,
+    "current_leader_correct": 14,
+    "same_name_as_leader": 18,
+    "brier_model": 0.29592445984000004,
+    "brier_naive": 0.3,
+    "points_mae_model": 28.363335054112554,
+    "points_mae_naive": 26.037914862914864,
+    "probability_spread_max": 0.14416992751610858,
+    "by_checkpoint": {
+      "0": {
+        "cases": 5,
+        "model_correct": 2,
+        "current_leader_correct": 3,
+        "same_name_as_leader": 3,
+        "brier_model": 0.50983446368,
+        "brier_naive": 0.4,
+        "points_mae_model": 52.498935129870134,
+        "points_mae_naive": 48.657683982683984
+      },
+      "6": {
+        "cases": 5,
+        "model_correct": 4,
+        "current_leader_correct": 4,
+        "same_name_as_leader": 5,
+        "brier_model": 0.2869900752,
+        "brier_naive": 0.2,
+        "points_mae_model": 32.12590050649351,
+        "points_mae_naive": 30.754004329004335
+      },
+      "12": {
+        "cases": 5,
+        "model_correct": 3,
+        "current_leader_correct": 3,
+        "same_name_as_leader": 5,
+        "brier_model": 0.24311973567999998,
+        "brier_naive": 0.4,
+        "points_mae_model": 20.183655692640688,
+        "points_mae_naive": 16.361435786435784
+      },
+      "18": {
+        "cases": 5,
+        "model_correct": 4,
+        "current_leader_correct": 4,
+        "same_name_as_leader": 5,
+        "brier_model": 0.1437535648,
+        "brier_naive": 0.2,
+        "points_mae_model": 8.644848887445887,
+        "points_mae_naive": 8.378535353535353
+      }
+    },
+    "by_season": {
+      "2021": {
+        "cases": 4,
+        "model_correct": 2,
+        "current_leader_correct": 2,
+        "same_name_as_leader": 4,
+        "brier_model": 0.5171539068,
+        "brier_naive": 0.5,
+        "points_mae_model": 28.151784761904757,
+        "points_mae_naive": 18.463293650793652
+      },
+      "2022": {
+        "cases": 4,
+        "model_correct": 3,
+        "current_leader_correct": 4,
+        "same_name_as_leader": 3,
+        "brier_model": 0.2114164448,
+        "brier_naive": 0.0,
+        "points_mae_model": 25.259182272727276,
+        "points_mae_naive": 24.236742424242426
+      },
+      "2023": {
+        "cases": 4,
+        "model_correct": 4,
+        "current_leader_correct": 4,
+        "same_name_as_leader": 4,
+        "brier_model": 0.0909028644,
+        "brier_naive": 0.0,
+        "points_mae_model": 27.90464454545455,
+        "points_mae_naive": 25.684974747474747
+      },
+      "2024": {
+        "cases": 4,
+        "model_correct": 4,
+        "current_leader_correct": 4,
+        "same_name_as_leader": 4,
+        "brier_model": 0.15993116040000002,
+        "brier_naive": 0.0,
+        "points_mae_model": 30.48123083333333,
+        "points_mae_naive": 32.45138888888889
+      },
+      "2025": {
+        "cases": 4,
+        "model_correct": 0,
+        "current_leader_correct": 0,
+        "same_name_as_leader": 3,
+        "brier_model": 0.5002179228,
+        "brier_naive": 1.0,
+        "points_mae_model": 30.019832857142855,
+        "points_mae_naive": 29.353174603174605
+      }
+    },
+    "sigma": 1.5,
+    "alpha": 2.0
+  }
+}

@@ -1,0 +1,441 @@
+year,round,gp_name,circuit,country,DriverNumber,Abbreviation,FullName,TeamName,GridPosition,Position,Points,Status,Time
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,44,HAM,Lewis Hamilton,Mercedes,2.0,1.0,25.0,Finished,0 days 01:32:03.897000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,33,VER,Max Verstappen,Red Bull Racing,1.0,2.0,18.0,Finished,0 days 00:00:00.745000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,77,BOT,Valtteri Bottas,Mercedes,3.0,3.0,16.0,Finished,0 days 00:00:37.383000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,4,NOR,Lando Norris,McLaren,7.0,4.0,12.0,Finished,0 days 00:00:46.466000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,11,PER,Sergio Perez,Red Bull Racing,0.0,5.0,10.0,Finished,0 days 00:00:52.047000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,16,LEC,Charles Leclerc,Ferrari,4.0,6.0,8.0,Finished,0 days 00:00:59.090000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,3,RIC,Daniel Ricciardo,McLaren,6.0,7.0,6.0,Finished,0 days 00:01:06.004000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,55,SAI,Carlos Sainz,Ferrari,8.0,8.0,4.0,Finished,0 days 00:01:07.100000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,22,TSU,Yuki Tsunoda,AlphaTauri,13.0,9.0,2.0,Finished,0 days 00:01:25.692000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,18,STR,Lance Stroll,Aston Martin,10.0,10.0,1.0,Finished,0 days 00:01:26.713000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,14.0,11.0,0.0,Finished,0 days 00:01:28.864000
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,12.0,12.0,0.0,+1 Lap,
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,31,OCO,Esteban Ocon,Alpine,16.0,13.0,0.0,+1 Lap,
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,63,RUS,George Russell,Williams,15.0,14.0,0.0,+1 Lap,
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,5,VET,Sebastian Vettel,Aston Martin,20.0,15.0,0.0,+1 Lap,
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,47,MSC,Mick Schumacher,Haas F1 Team,18.0,16.0,0.0,+1 Lap,
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,10,GAS,Pierre Gasly,AlphaTauri,5.0,17.0,0.0,Retired,
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,6,LAT,Nicholas Latifi,Williams,17.0,18.0,0.0,Retired,
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,14,ALO,Fernando Alonso,Alpine,9.0,19.0,0.0,Brakes,
+2021,1,Bahrain Grand Prix,Sakhir,Bahrain,9,MAZ,Nikita Mazepin,Haas F1 Team,19.0,20.0,0.0,Accident,
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,33,VER,Max Verstappen,Red Bull Racing,3.0,1.0,25.0,Finished,0 days 02:02:34.598000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,44,HAM,Lewis Hamilton,Mercedes,1.0,2.0,19.0,Finished,0 days 00:00:22
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,4,NOR,Lando Norris,McLaren,7.0,3.0,15.0,Finished,0 days 00:00:23.702000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,12.0,Finished,0 days 00:00:25.579000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,55,SAI,Carlos Sainz,Ferrari,11.0,5.0,10.0,Finished,0 days 00:00:27.036000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,3,RIC,Daniel Ricciardo,McLaren,6.0,6.0,8.0,Finished,0 days 00:00:51.220000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,10,GAS,Pierre Gasly,AlphaTauri,5.0,7.0,6.0,Finished,0 days 00:00:52.818000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,18,STR,Lance Stroll,Aston Martin,10.0,8.0,4.0,Finished,0 days 00:00:56.909000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,31,OCO,Esteban Ocon,Alpine,9.0,9.0,2.0,Finished,0 days 00:01:05.704000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,14,ALO,Fernando Alonso,Alpine,15.0,10.0,1.0,Finished,0 days 00:01:06.561000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,11,PER,Sergio Perez,Red Bull Racing,2.0,11.0,0.0,Finished,0 days 00:01:07.151000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,22,TSU,Yuki Tsunoda,AlphaTauri,20.0,12.0,0.0,Finished,0 days 00:01:13.184000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,16.0,13.0,0.0,Finished,0 days 00:01:34.773000
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,17.0,14.0,0.0,+1 Lap,
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,5,VET,Sebastian Vettel,Aston Martin,0.0,15.0,0.0,Gearbox,
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,47,MSC,Mick Schumacher,Haas F1 Team,18.0,16.0,0.0,+2 Laps,
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,9,MAZ,Nikita Mazepin,Haas F1 Team,19.0,17.0,0.0,+2 Laps,
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,77,BOT,Valtteri Bottas,Mercedes,8.0,18.0,0.0,Collision,
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,63,RUS,George Russell,Williams,12.0,19.0,0.0,Collision,
+2021,2,Emilia Romagna Grand Prix,Imola,Italy,6,LAT,Nicholas Latifi,Williams,14.0,20.0,0.0,Collision,
+2021,3,Portuguese Grand Prix,Portimão,Portugal,44,HAM,Lewis Hamilton,Mercedes,2.0,1.0,25.0,Finished,0 days 01:34:31.421000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,33,VER,Max Verstappen,Red Bull Racing,3.0,2.0,18.0,Finished,0 days 00:00:29.148000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,77,BOT,Valtteri Bottas,Mercedes,1.0,3.0,16.0,Finished,0 days 00:00:33.530000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,11,PER,Sergio Perez,Red Bull Racing,4.0,4.0,12.0,Finished,0 days 00:00:39.735000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,4,NOR,Lando Norris,McLaren,7.0,5.0,10.0,Finished,0 days 00:00:51.369000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,16,LEC,Charles Leclerc,Ferrari,8.0,6.0,8.0,Finished,0 days 00:00:55.781000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,31,OCO,Esteban Ocon,Alpine,6.0,7.0,6.0,Finished,0 days 00:01:03.749000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,14,ALO,Fernando Alonso,Alpine,13.0,8.0,4.0,Finished,0 days 00:00:01.808000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,3,RIC,Daniel Ricciardo,McLaren,16.0,9.0,2.0,Finished,0 days 00:01:15.369000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,10,GAS,Pierre Gasly,AlphaTauri,9.0,10.0,1.0,Finished,0 days 00:01:16.463000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,55,SAI,Carlos Sainz,Ferrari,5.0,11.0,0.0,Finished,0 days 00:01:18.955000
+2021,3,Portuguese Grand Prix,Portimão,Portugal,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,12.0,12.0,0.0,+1 Lap,
+2021,3,Portuguese Grand Prix,Portimão,Portugal,5,VET,Sebastian Vettel,Aston Martin,10.0,13.0,0.0,+1 Lap,
+2021,3,Portuguese Grand Prix,Portimão,Portugal,18,STR,Lance Stroll,Aston Martin,17.0,14.0,0.0,+1 Lap,
+2021,3,Portuguese Grand Prix,Portimão,Portugal,22,TSU,Yuki Tsunoda,AlphaTauri,14.0,15.0,0.0,+1 Lap,
+2021,3,Portuguese Grand Prix,Portimão,Portugal,63,RUS,George Russell,Williams,11.0,16.0,0.0,+1 Lap,
+2021,3,Portuguese Grand Prix,Portimão,Portugal,47,MSC,Mick Schumacher,Haas F1 Team,19.0,17.0,0.0,+2 Laps,
+2021,3,Portuguese Grand Prix,Portimão,Portugal,6,LAT,Nicholas Latifi,Williams,18.0,18.0,0.0,+2 Laps,
+2021,3,Portuguese Grand Prix,Portimão,Portugal,9,MAZ,Nikita Mazepin,Haas F1 Team,20.0,19.0,0.0,+2 Laps,
+2021,3,Portuguese Grand Prix,Portimão,Portugal,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,15.0,20.0,0.0,Collision damage,
+2021,4,Spanish Grand Prix,Barcelona,Spain,44,HAM,Lewis Hamilton,Mercedes,1.0,1.0,25.0,Finished,0 days 01:33:07.680000
+2021,4,Spanish Grand Prix,Barcelona,Spain,33,VER,Max Verstappen,Red Bull Racing,2.0,2.0,19.0,Finished,0 days 00:00:15.841000
+2021,4,Spanish Grand Prix,Barcelona,Spain,77,BOT,Valtteri Bottas,Mercedes,3.0,3.0,15.0,Finished,0 days 00:00:26.610000
+2021,4,Spanish Grand Prix,Barcelona,Spain,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,12.0,Finished,0 days 00:00:54.616000
+2021,4,Spanish Grand Prix,Barcelona,Spain,11,PER,Sergio Perez,Red Bull Racing,8.0,5.0,10.0,Finished,0 days 00:01:03.671000
+2021,4,Spanish Grand Prix,Barcelona,Spain,3,RIC,Daniel Ricciardo,McLaren,7.0,6.0,8.0,Finished,0 days 00:01:13.768000
+2021,4,Spanish Grand Prix,Barcelona,Spain,55,SAI,Carlos Sainz,Ferrari,6.0,7.0,6.0,Finished,0 days 00:01:14.670000
+2021,4,Spanish Grand Prix,Barcelona,Spain,4,NOR,Lando Norris,McLaren,9.0,8.0,4.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,31,OCO,Esteban Ocon,Alpine,5.0,9.0,2.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,10,GAS,Pierre Gasly,AlphaTauri,12.0,10.0,1.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,18,STR,Lance Stroll,Aston Martin,11.0,11.0,0.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,17.0,12.0,0.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,5,VET,Sebastian Vettel,Aston Martin,13.0,13.0,0.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,63,RUS,George Russell,Williams,15.0,14.0,0.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,14.0,15.0,0.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,6,LAT,Nicholas Latifi,Williams,19.0,16.0,0.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,14,ALO,Fernando Alonso,Alpine,10.0,17.0,0.0,+1 Lap,
+2021,4,Spanish Grand Prix,Barcelona,Spain,47,MSC,Mick Schumacher,Haas F1 Team,18.0,18.0,0.0,+2 Laps,
+2021,4,Spanish Grand Prix,Barcelona,Spain,9,MAZ,Nikita Mazepin,Haas F1 Team,20.0,19.0,0.0,+2 Laps,
+2021,4,Spanish Grand Prix,Barcelona,Spain,22,TSU,Yuki Tsunoda,AlphaTauri,16.0,20.0,0.0,Electrical,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,33,VER,Max Verstappen,Red Bull Racing,2.0,1.0,25.0,Finished,0 days 01:38:56.820000
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,55,SAI,Carlos Sainz,Ferrari,4.0,2.0,18.0,Finished,0 days 00:00:08.968000
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,4,NOR,Lando Norris,McLaren,5.0,3.0,15.0,Finished,0 days 00:00:19.427000
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,11,PER,Sergio Perez,Red Bull Racing,9.0,4.0,12.0,Finished,0 days 00:00:20.490000
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,5,VET,Sebastian Vettel,Aston Martin,8.0,5.0,10.0,Finished,0 days 00:00:52.591000
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,10,GAS,Pierre Gasly,AlphaTauri,6.0,6.0,8.0,Finished,0 days 00:00:53.896000
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,44,HAM,Lewis Hamilton,Mercedes,7.0,7.0,7.0,Finished,0 days 00:01:08.231000
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,18,STR,Lance Stroll,Aston Martin,13.0,8.0,4.0,+1 Lap,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,31,OCO,Esteban Ocon,Alpine,11.0,9.0,2.0,+1 Lap,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,10.0,10.0,1.0,+1 Lap,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,14.0,11.0,0.0,+1 Lap,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,3,RIC,Daniel Ricciardo,McLaren,12.0,12.0,0.0,+1 Lap,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,14,ALO,Fernando Alonso,Alpine,17.0,13.0,0.0,+1 Lap,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,63,RUS,George Russell,Williams,15.0,14.0,0.0,+1 Lap,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,6,LAT,Nicholas Latifi,Williams,18.0,15.0,0.0,+1 Lap,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,22,TSU,Yuki Tsunoda,AlphaTauri,16.0,16.0,0.0,+1 Lap,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,9,MAZ,Nikita Mazepin,Haas F1 Team,19.0,17.0,0.0,+3 Laps,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,47,MSC,Mick Schumacher,Haas F1 Team,20.0,18.0,0.0,+3 Laps,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,77,BOT,Valtteri Bottas,Mercedes,3.0,19.0,0.0,Wheel nut,
+2021,5,Monaco Grand Prix,Monte Carlo,Monaco,16,LEC,Charles Leclerc,Ferrari,1.0,20.0,0.0,Driveshaft,
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,11,PER,Sergio Perez,Red Bull Racing,6.0,1.0,25.0,Finished,0 days 02:13:36.410000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,5,VET,Sebastian Vettel,Aston Martin,11.0,2.0,18.0,Finished,0 days 00:00:01.385000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,10,GAS,Pierre Gasly,AlphaTauri,4.0,3.0,15.0,Finished,0 days 00:00:02.762000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,16,LEC,Charles Leclerc,Ferrari,1.0,4.0,12.0,Finished,0 days 00:00:03.828000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,4,NOR,Lando Norris,McLaren,9.0,5.0,10.0,Finished,0 days 00:00:04.754000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,14,ALO,Fernando Alonso,Alpine,8.0,6.0,8.0,Finished,0 days 00:00:06.382000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,22,TSU,Yuki Tsunoda,AlphaTauri,7.0,7.0,6.0,Finished,0 days 00:00:06.624000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,55,SAI,Carlos Sainz,Ferrari,5.0,8.0,4.0,Finished,0 days 00:00:07.709000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,3,RIC,Daniel Ricciardo,McLaren,13.0,9.0,2.0,Finished,0 days 00:00:08.874000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,14.0,10.0,1.0,Finished,0 days 00:00:09.576000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,20.0,11.0,0.0,Finished,0 days 00:00:10.254000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,77,BOT,Valtteri Bottas,Mercedes,10.0,12.0,0.0,Finished,0 days 00:00:11.264000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,47,MSC,Mick Schumacher,Haas F1 Team,17.0,13.0,0.0,Finished,0 days 00:00:14.241000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,9,MAZ,Nikita Mazepin,Haas F1 Team,18.0,14.0,0.0,Finished,0 days 00:00:14.315000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,44,HAM,Lewis Hamilton,Mercedes,2.0,15.0,0.0,Finished,0 days 00:00:17.668000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,6,LAT,Nicholas Latifi,Williams,16.0,16.0,0.0,Finished,0 days 00:00:43.379000
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,63,RUS,George Russell,Williams,15.0,17.0,0.0,Gearbox,
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,33,VER,Max Verstappen,Red Bull Racing,3.0,18.0,0.0,Accident,
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,18,STR,Lance Stroll,Aston Martin,19.0,19.0,0.0,Accident,
+2021,6,Azerbaijan Grand Prix,Baku,Azerbaijan,31,OCO,Esteban Ocon,Alpine,12.0,20.0,0.0,Turbo,
+2021,7,French Grand Prix,Le Castellet,France,33,VER,Max Verstappen,Red Bull Racing,1.0,1.0,26.0,Finished,0 days 01:27:25.770000
+2021,7,French Grand Prix,Le Castellet,France,44,HAM,Lewis Hamilton,Mercedes,2.0,2.0,18.0,Finished,0 days 00:00:02.904000
+2021,7,French Grand Prix,Le Castellet,France,11,PER,Sergio Perez,Red Bull Racing,4.0,3.0,15.0,Finished,0 days 00:00:08.811000
+2021,7,French Grand Prix,Le Castellet,France,77,BOT,Valtteri Bottas,Mercedes,3.0,4.0,12.0,Finished,0 days 00:00:14.618000
+2021,7,French Grand Prix,Le Castellet,France,4,NOR,Lando Norris,McLaren,8.0,5.0,10.0,Finished,0 days 00:01:04.032000
+2021,7,French Grand Prix,Le Castellet,France,3,RIC,Daniel Ricciardo,McLaren,10.0,6.0,8.0,Finished,0 days 00:01:15.857000
+2021,7,French Grand Prix,Le Castellet,France,10,GAS,Pierre Gasly,AlphaTauri,6.0,7.0,6.0,Finished,0 days 00:01:16.596000
+2021,7,French Grand Prix,Le Castellet,France,14,ALO,Fernando Alonso,Alpine,9.0,8.0,4.0,Finished,0 days 00:01:17.695000
+2021,7,French Grand Prix,Le Castellet,France,5,VET,Sebastian Vettel,Aston Martin,12.0,9.0,2.0,Finished,0 days 00:01:19.666000
+2021,7,French Grand Prix,Le Castellet,France,18,STR,Lance Stroll,Aston Martin,19.0,10.0,1.0,Finished,0 days 00:01:31.946000
+2021,7,French Grand Prix,Le Castellet,France,55,SAI,Carlos Sainz,Ferrari,5.0,11.0,0.0,Finished,0 days 00:01:39.337000
+2021,7,French Grand Prix,Le Castellet,France,63,RUS,George Russell,Williams,14.0,12.0,0.0,+1 Lap,
+2021,7,French Grand Prix,Le Castellet,France,22,TSU,Yuki Tsunoda,AlphaTauri,0.0,13.0,0.0,+1 Lap,
+2021,7,French Grand Prix,Le Castellet,France,31,OCO,Esteban Ocon,Alpine,11.0,14.0,0.0,+1 Lap,
+2021,7,French Grand Prix,Le Castellet,France,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,13.0,15.0,0.0,+1 Lap,
+2021,7,French Grand Prix,Le Castellet,France,16,LEC,Charles Leclerc,Ferrari,7.0,16.0,0.0,+1 Lap,
+2021,7,French Grand Prix,Le Castellet,France,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,17.0,17.0,0.0,+1 Lap,
+2021,7,French Grand Prix,Le Castellet,France,6,LAT,Nicholas Latifi,Williams,16.0,18.0,0.0,+1 Lap,
+2021,7,French Grand Prix,Le Castellet,France,47,MSC,Mick Schumacher,Haas F1 Team,15.0,19.0,0.0,+1 Lap,
+2021,7,French Grand Prix,Le Castellet,France,9,MAZ,Nikita Mazepin,Haas F1 Team,18.0,20.0,0.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,33,VER,Max Verstappen,Red Bull Racing,1.0,1.0,25.0,Finished,0 days 01:22:18.925000
+2021,8,Styrian Grand Prix,Spielberg,Austria,44,HAM,Lewis Hamilton,Mercedes,2.0,2.0,19.0,Finished,0 days 00:00:35.743000
+2021,8,Styrian Grand Prix,Spielberg,Austria,77,BOT,Valtteri Bottas,Mercedes,5.0,3.0,15.0,Finished,0 days 00:00:46.907000
+2021,8,Styrian Grand Prix,Spielberg,Austria,11,PER,Sergio Perez,Red Bull Racing,4.0,4.0,12.0,Finished,0 days 00:00:47.434000
+2021,8,Styrian Grand Prix,Spielberg,Austria,4,NOR,Lando Norris,McLaren,3.0,5.0,10.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,55,SAI,Carlos Sainz,Ferrari,12.0,6.0,8.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,16,LEC,Charles Leclerc,Ferrari,7.0,7.0,6.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,18,STR,Lance Stroll,Aston Martin,9.0,8.0,4.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,14,ALO,Fernando Alonso,Alpine,8.0,9.0,2.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,22,TSU,Yuki Tsunoda,AlphaTauri,11.0,10.0,1.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,18.0,11.0,0.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,5,VET,Sebastian Vettel,Aston Martin,14.0,12.0,0.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,3,RIC,Daniel Ricciardo,McLaren,13.0,13.0,0.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,31,OCO,Esteban Ocon,Alpine,17.0,14.0,0.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,15.0,15.0,0.0,+1 Lap,
+2021,8,Styrian Grand Prix,Spielberg,Austria,47,MSC,Mick Schumacher,Haas F1 Team,19.0,16.0,0.0,+2 Laps,
+2021,8,Styrian Grand Prix,Spielberg,Austria,6,LAT,Nicholas Latifi,Williams,16.0,17.0,0.0,+3 Laps,
+2021,8,Styrian Grand Prix,Spielberg,Austria,9,MAZ,Nikita Mazepin,Haas F1 Team,20.0,18.0,0.0,+3 Laps,
+2021,8,Styrian Grand Prix,Spielberg,Austria,63,RUS,George Russell,Williams,10.0,19.0,0.0,Engine,
+2021,8,Styrian Grand Prix,Spielberg,Austria,10,GAS,Pierre Gasly,AlphaTauri,6.0,20.0,0.0,Collision,
+2021,9,Austrian Grand Prix,Spielberg,Austria,33,VER,Max Verstappen,Red Bull Racing,1.0,1.0,26.0,Finished,0 days 01:23:54.543000
+2021,9,Austrian Grand Prix,Spielberg,Austria,77,BOT,Valtteri Bottas,Mercedes,5.0,2.0,18.0,Finished,0 days 00:00:17.973000
+2021,9,Austrian Grand Prix,Spielberg,Austria,4,NOR,Lando Norris,McLaren,2.0,3.0,15.0,Finished,0 days 00:00:20.019000
+2021,9,Austrian Grand Prix,Spielberg,Austria,44,HAM,Lewis Hamilton,Mercedes,4.0,4.0,12.0,Finished,0 days 00:00:46.452000
+2021,9,Austrian Grand Prix,Spielberg,Austria,55,SAI,Carlos Sainz,Ferrari,10.0,5.0,10.0,Finished,0 days 00:00:57.144000
+2021,9,Austrian Grand Prix,Spielberg,Austria,11,PER,Sergio Perez,Red Bull Racing,3.0,6.0,8.0,Finished,0 days 00:00:57.915000
+2021,9,Austrian Grand Prix,Spielberg,Austria,3,RIC,Daniel Ricciardo,McLaren,13.0,7.0,6.0,Finished,0 days 00:01:00.395000
+2021,9,Austrian Grand Prix,Spielberg,Austria,16,LEC,Charles Leclerc,Ferrari,12.0,8.0,4.0,Finished,0 days 00:01:01.195000
+2021,9,Austrian Grand Prix,Spielberg,Austria,10,GAS,Pierre Gasly,AlphaTauri,6.0,9.0,2.0,Finished,0 days 00:01:01.844000
+2021,9,Austrian Grand Prix,Spielberg,Austria,14,ALO,Fernando Alonso,Alpine,14.0,10.0,1.0,+1 Lap,
+2021,9,Austrian Grand Prix,Spielberg,Austria,63,RUS,George Russell,Williams,8.0,11.0,0.0,+1 Lap,
+2021,9,Austrian Grand Prix,Spielberg,Austria,22,TSU,Yuki Tsunoda,AlphaTauri,7.0,12.0,0.0,+1 Lap,
+2021,9,Austrian Grand Prix,Spielberg,Austria,18,STR,Lance Stroll,Aston Martin,9.0,13.0,0.0,+1 Lap,
+2021,9,Austrian Grand Prix,Spielberg,Austria,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,15.0,14.0,0.0,+1 Lap,
+2021,9,Austrian Grand Prix,Spielberg,Austria,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,16.0,15.0,0.0,+1 Lap,
+2021,9,Austrian Grand Prix,Spielberg,Austria,6,LAT,Nicholas Latifi,Williams,18.0,16.0,0.0,+1 Lap,
+2021,9,Austrian Grand Prix,Spielberg,Austria,5,VET,Sebastian Vettel,Aston Martin,11.0,17.0,0.0,Collision,
+2021,9,Austrian Grand Prix,Spielberg,Austria,47,MSC,Mick Schumacher,Haas F1 Team,19.0,18.0,0.0,+2 Laps,
+2021,9,Austrian Grand Prix,Spielberg,Austria,9,MAZ,Nikita Mazepin,Haas F1 Team,20.0,19.0,0.0,+2 Laps,
+2021,9,Austrian Grand Prix,Spielberg,Austria,31,OCO,Esteban Ocon,Alpine,17.0,20.0,0.0,Collision,
+2021,10,British Grand Prix,Silverstone,Great Britain,44,HAM,Lewis Hamilton,Mercedes,2.0,1.0,25.0,Finished,0 days 01:58:23.284000
+2021,10,British Grand Prix,Silverstone,Great Britain,16,LEC,Charles Leclerc,Ferrari,4.0,2.0,18.0,Finished,0 days 00:00:03.871000
+2021,10,British Grand Prix,Silverstone,Great Britain,77,BOT,Valtteri Bottas,Mercedes,3.0,3.0,15.0,Finished,0 days 00:00:11.125000
+2021,10,British Grand Prix,Silverstone,Great Britain,4,NOR,Lando Norris,McLaren,5.0,4.0,12.0,Finished,0 days 00:00:28.573000
+2021,10,British Grand Prix,Silverstone,Great Britain,3,RIC,Daniel Ricciardo,McLaren,6.0,5.0,10.0,Finished,0 days 00:00:42.624000
+2021,10,British Grand Prix,Silverstone,Great Britain,55,SAI,Carlos Sainz,Ferrari,10.0,6.0,8.0,Finished,0 days 00:00:43.454000
+2021,10,British Grand Prix,Silverstone,Great Britain,14,ALO,Fernando Alonso,Alpine,7.0,7.0,6.0,Finished,0 days 00:01:12.093000
+2021,10,British Grand Prix,Silverstone,Great Britain,18,STR,Lance Stroll,Aston Martin,14.0,8.0,4.0,Finished,0 days 00:01:14.289000
+2021,10,British Grand Prix,Silverstone,Great Britain,31,OCO,Esteban Ocon,Alpine,9.0,9.0,2.0,Finished,0 days 00:01:16.162000
+2021,10,British Grand Prix,Silverstone,Great Britain,22,TSU,Yuki Tsunoda,AlphaTauri,16.0,10.0,1.0,Finished,0 days 00:01:22.065000
+2021,10,British Grand Prix,Silverstone,Great Britain,10,GAS,Pierre Gasly,AlphaTauri,11.0,11.0,0.0,Finished,0 days 00:01:25.327000
+2021,10,British Grand Prix,Silverstone,Great Britain,63,RUS,George Russell,Williams,12.0,12.0,0.0,+1 Lap,
+2021,10,British Grand Prix,Silverstone,Great Britain,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,15.0,13.0,0.0,+1 Lap,
+2021,10,British Grand Prix,Silverstone,Great Britain,6,LAT,Nicholas Latifi,Williams,17.0,14.0,0.0,+1 Lap,
+2021,10,British Grand Prix,Silverstone,Great Britain,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,13.0,15.0,0.0,+1 Lap,
+2021,10,British Grand Prix,Silverstone,Great Britain,11,PER,Sergio Perez,Red Bull Racing,0.0,16.0,0.0,+1 Lap,
+2021,10,British Grand Prix,Silverstone,Great Britain,9,MAZ,Nikita Mazepin,Haas F1 Team,19.0,17.0,0.0,+1 Lap,
+2021,10,British Grand Prix,Silverstone,Great Britain,47,MSC,Mick Schumacher,Haas F1 Team,18.0,18.0,0.0,+1 Lap,
+2021,10,British Grand Prix,Silverstone,Great Britain,5,VET,Sebastian Vettel,Aston Martin,8.0,19.0,0.0,Retired,
+2021,10,British Grand Prix,Silverstone,Great Britain,33,VER,Max Verstappen,Red Bull Racing,1.0,20.0,0.0,Collision,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,31,OCO,Esteban Ocon,Alpine,8.0,1.0,25.0,Finished,0 days 02:04:43.199000
+2021,11,Hungarian Grand Prix,Budapest,Hungary,44,HAM,Lewis Hamilton,Mercedes,1.0,2.0,18.0,Finished,0 days 00:00:02.736000
+2021,11,Hungarian Grand Prix,Budapest,Hungary,55,SAI,Carlos Sainz,Ferrari,15.0,3.0,15.0,Finished,0 days 00:00:15.018000
+2021,11,Hungarian Grand Prix,Budapest,Hungary,14,ALO,Fernando Alonso,Alpine,9.0,4.0,12.0,Finished,0 days 00:00:15.651000
+2021,11,Hungarian Grand Prix,Budapest,Hungary,10,GAS,Pierre Gasly,AlphaTauri,5.0,5.0,11.0,Finished,0 days 00:01:03.614000
+2021,11,Hungarian Grand Prix,Budapest,Hungary,22,TSU,Yuki Tsunoda,AlphaTauri,16.0,6.0,8.0,Finished,0 days 00:01:15.803000
+2021,11,Hungarian Grand Prix,Budapest,Hungary,6,LAT,Nicholas Latifi,Williams,18.0,7.0,6.0,Finished,0 days 00:01:17.910000
+2021,11,Hungarian Grand Prix,Budapest,Hungary,63,RUS,George Russell,Williams,17.0,8.0,4.0,Finished,0 days 00:01:19.094000
+2021,11,Hungarian Grand Prix,Budapest,Hungary,33,VER,Max Verstappen,Red Bull Racing,3.0,9.0,2.0,Finished,0 days 00:01:20.244000
+2021,11,Hungarian Grand Prix,Budapest,Hungary,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,13.0,10.0,1.0,+1 Lap,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,3,RIC,Daniel Ricciardo,McLaren,11.0,11.0,0.0,+1 Lap,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,47,MSC,Mick Schumacher,Haas F1 Team,20.0,12.0,0.0,+1 Lap,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,0.0,13.0,0.0,+1 Lap,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,9,MAZ,Nikita Mazepin,Haas F1 Team,19.0,14.0,0.0,Collision,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,4,NOR,Lando Norris,McLaren,6.0,15.0,0.0,Collision,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,77,BOT,Valtteri Bottas,Mercedes,2.0,16.0,0.0,Collision,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,11,PER,Sergio Perez,Red Bull Racing,4.0,17.0,0.0,Collision,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,16,LEC,Charles Leclerc,Ferrari,7.0,18.0,0.0,Collision,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,18,STR,Lance Stroll,Aston Martin,12.0,19.0,0.0,Collision,
+2021,11,Hungarian Grand Prix,Budapest,Hungary,5,VET,Sebastian Vettel,Aston Martin,10.0,20.0,0.0,Disqualified,
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,33,VER,Max Verstappen,Red Bull Racing,1.0,1.0,12.5,Finished,0 days 00:03:27.071000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,63,RUS,George Russell,Williams,2.0,2.0,9.0,Finished,0 days 00:00:01.995000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,44,HAM,Lewis Hamilton,Mercedes,3.0,3.0,7.5,Finished,0 days 00:00:02.601000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,3,RIC,Daniel Ricciardo,McLaren,4.0,4.0,6.0,Finished,0 days 00:00:04.496000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,5,VET,Sebastian Vettel,Aston Martin,5.0,5.0,5.0,Finished,0 days 00:00:07.479000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,10,GAS,Pierre Gasly,AlphaTauri,6.0,6.0,4.0,Finished,0 days 00:00:10.177000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,31,OCO,Esteban Ocon,Alpine,8.0,7.0,3.0,Finished,0 days 00:00:11.579000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,16,LEC,Charles Leclerc,Ferrari,9.0,8.0,2.0,Finished,0 days 00:00:12.608000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,6,LAT,Nicholas Latifi,Williams,10.0,9.0,1.0,Finished,0 days 00:00:15.485000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,55,SAI,Carlos Sainz,Ferrari,11.0,10.0,0.5,Finished,0 days 00:00:16.166000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,14,ALO,Fernando Alonso,Alpine,12.0,11.0,0.0,Finished,0 days 00:00:20.590000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,77,BOT,Valtteri Bottas,Mercedes,13.0,12.0,0.0,Finished,0 days 00:00:22.414000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,14.0,13.0,0.0,Finished,0 days 00:00:24.163000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,4,NOR,Lando Norris,McLaren,15.0,14.0,0.0,Finished,0 days 00:00:27.110000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,22,TSU,Yuki Tsunoda,AlphaTauri,16.0,15.0,0.0,Finished,0 days 00:00:28.329000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,47,MSC,Mick Schumacher,Haas F1 Team,17.0,16.0,0.0,Finished,0 days 00:00:29.507000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,9,MAZ,Nikita Mazepin,Haas F1 Team,18.0,17.0,0.0,Finished,0 days 00:00:31.993000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,0.0,18.0,0.0,Finished,0 days 00:00:36.054000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,11,PER,Sergio Perez,Red Bull Racing,0.0,19.0,0.0,Finished,0 days 00:00:38.205000
+2021,12,Belgian Grand Prix,Spa-Francorchamps,Belgium,18,STR,Lance Stroll,Aston Martin,19.0,20.0,0.0,Finished,0 days 00:00:44.108000
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,33,VER,Max Verstappen,Red Bull Racing,1.0,1.0,25.0,Finished,0 days 01:30:05.395000
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,44,HAM,Lewis Hamilton,Mercedes,2.0,2.0,19.0,Finished,0 days 00:00:20.932000
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,77,BOT,Valtteri Bottas,Mercedes,3.0,3.0,15.0,Finished,0 days 00:00:56.460000
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,10,GAS,Pierre Gasly,AlphaTauri,4.0,4.0,12.0,+1 Lap,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,16,LEC,Charles Leclerc,Ferrari,5.0,5.0,10.0,+1 Lap,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,14,ALO,Fernando Alonso,Alpine,9.0,6.0,8.0,+1 Lap,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,55,SAI,Carlos Sainz,Ferrari,6.0,7.0,6.0,+1 Lap,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,11,PER,Sergio Perez,Red Bull Racing,0.0,8.0,4.0,+1 Lap,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,31,OCO,Esteban Ocon,Alpine,8.0,9.0,2.0,+1 Lap,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,4,NOR,Lando Norris,McLaren,13.0,10.0,1.0,+1 Lap,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,3,RIC,Daniel Ricciardo,McLaren,10.0,11.0,0.0,+1 Lap,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,18,STR,Lance Stroll,Aston Martin,12.0,12.0,0.0,+2 Laps,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,5,VET,Sebastian Vettel,Aston Martin,15.0,13.0,0.0,+2 Laps,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,7.0,14.0,0.0,+2 Laps,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,88,KUB,Robert Kubica,Alfa Romeo Racing,16.0,15.0,0.0,+2 Laps,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,6,LAT,Nicholas Latifi,Williams,0.0,16.0,0.0,+2 Laps,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,63,RUS,George Russell,Williams,11.0,17.0,0.0,Gearbox,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,47,MSC,Mick Schumacher,Haas F1 Team,17.0,18.0,0.0,+3 Laps,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,22,TSU,Yuki Tsunoda,AlphaTauri,14.0,19.0,0.0,Power Unit,
+2021,13,Dutch Grand Prix,Zandvoort,Netherlands,9,MAZ,Nikita Mazepin,Haas F1 Team,18.0,20.0,0.0,Hydraulics,
+2021,14,Italian Grand Prix,Monza,Italy,3,RIC,Daniel Ricciardo,McLaren,2.0,1.0,26.0,Finished,0 days 01:21:54.365000
+2021,14,Italian Grand Prix,Monza,Italy,4,NOR,Lando Norris,McLaren,3.0,2.0,18.0,Finished,0 days 00:00:01.747000
+2021,14,Italian Grand Prix,Monza,Italy,77,BOT,Valtteri Bottas,Mercedes,19.0,3.0,15.0,Finished,0 days 00:00:04.921000
+2021,14,Italian Grand Prix,Monza,Italy,16,LEC,Charles Leclerc,Ferrari,5.0,4.0,12.0,Finished,0 days 00:00:07.309000
+2021,14,Italian Grand Prix,Monza,Italy,11,PER,Sergio Perez,Red Bull Racing,8.0,5.0,10.0,Finished,0 days 00:00:08.723000
+2021,14,Italian Grand Prix,Monza,Italy,55,SAI,Carlos Sainz,Ferrari,6.0,6.0,8.0,Finished,0 days 00:00:10.535000
+2021,14,Italian Grand Prix,Monza,Italy,18,STR,Lance Stroll,Aston Martin,9.0,7.0,6.0,Finished,0 days 00:00:15.804000
+2021,14,Italian Grand Prix,Monza,Italy,14,ALO,Fernando Alonso,Alpine,10.0,8.0,4.0,Finished,0 days 00:00:17.201000
+2021,14,Italian Grand Prix,Monza,Italy,63,RUS,George Russell,Williams,14.0,9.0,2.0,Finished,0 days 00:00:19.742000
+2021,14,Italian Grand Prix,Monza,Italy,31,OCO,Esteban Ocon,Alpine,12.0,10.0,1.0,Finished,0 days 00:00:20.868000
+2021,14,Italian Grand Prix,Monza,Italy,6,LAT,Nicholas Latifi,Williams,13.0,11.0,0.0,Finished,0 days 00:00:23.743000
+2021,14,Italian Grand Prix,Monza,Italy,5,VET,Sebastian Vettel,Aston Martin,11.0,12.0,0.0,Finished,0 days 00:00:24.621000
+2021,14,Italian Grand Prix,Monza,Italy,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,7.0,13.0,0.0,Finished,0 days 00:00:27.216000
+2021,14,Italian Grand Prix,Monza,Italy,88,KUB,Robert Kubica,Alfa Romeo Racing,17.0,14.0,0.0,Finished,0 days 00:00:29.769000
+2021,14,Italian Grand Prix,Monza,Italy,47,MSC,Mick Schumacher,Haas F1 Team,18.0,15.0,0.0,Finished,0 days 00:00:51.088000
+2021,14,Italian Grand Prix,Monza,Italy,9,MAZ,Nikita Mazepin,Haas F1 Team,16.0,16.0,0.0,Power Unit,
+2021,14,Italian Grand Prix,Monza,Italy,44,HAM,Lewis Hamilton,Mercedes,4.0,17.0,0.0,Collision,
+2021,14,Italian Grand Prix,Monza,Italy,33,VER,Max Verstappen,Red Bull Racing,1.0,18.0,0.0,Collision,
+2021,14,Italian Grand Prix,Monza,Italy,10,GAS,Pierre Gasly,AlphaTauri,0.0,19.0,0.0,Suspension,
+2021,14,Italian Grand Prix,Monza,Italy,22,TSU,Yuki Tsunoda,AlphaTauri,0.0,20.0,0.0,Brakes,
+2021,15,Russian Grand Prix,Sochi,Russia,44,HAM,Lewis Hamilton,Mercedes,4.0,1.0,25.0,Finished,0 days 01:30:41.001000
+2021,15,Russian Grand Prix,Sochi,Russia,33,VER,Max Verstappen,Red Bull Racing,20.0,2.0,18.0,Finished,0 days 00:00:53.271000
+2021,15,Russian Grand Prix,Sochi,Russia,55,SAI,Carlos Sainz,Ferrari,2.0,3.0,15.0,Finished,0 days 00:01:02.475000
+2021,15,Russian Grand Prix,Sochi,Russia,3,RIC,Daniel Ricciardo,McLaren,5.0,4.0,12.0,Finished,0 days 00:01:05.607000
+2021,15,Russian Grand Prix,Sochi,Russia,77,BOT,Valtteri Bottas,Mercedes,16.0,5.0,10.0,Finished,0 days 00:01:07.533000
+2021,15,Russian Grand Prix,Sochi,Russia,14,ALO,Fernando Alonso,Alpine,6.0,6.0,8.0,Finished,0 days 00:01:21.321000
+2021,15,Russian Grand Prix,Sochi,Russia,4,NOR,Lando Norris,McLaren,1.0,7.0,7.0,Finished,0 days 00:01:27.224000
+2021,15,Russian Grand Prix,Sochi,Russia,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,13.0,8.0,4.0,Finished,0 days 00:01:28.955000
+2021,15,Russian Grand Prix,Sochi,Russia,11,PER,Sergio Perez,Red Bull Racing,8.0,9.0,2.0,Finished,0 days 00:01:30.076000
+2021,15,Russian Grand Prix,Sochi,Russia,63,RUS,George Russell,Williams,3.0,10.0,1.0,Finished,0 days 00:01:40.551000
+2021,15,Russian Grand Prix,Sochi,Russia,18,STR,Lance Stroll,Aston Martin,7.0,11.0,0.0,Finished,0 days 00:01:46.198000
+2021,15,Russian Grand Prix,Sochi,Russia,5,VET,Sebastian Vettel,Aston Martin,10.0,12.0,0.0,+1 Lap,
+2021,15,Russian Grand Prix,Sochi,Russia,10,GAS,Pierre Gasly,AlphaTauri,11.0,13.0,0.0,+1 Lap,
+2021,15,Russian Grand Prix,Sochi,Russia,31,OCO,Esteban Ocon,Alpine,9.0,14.0,0.0,+1 Lap,
+2021,15,Russian Grand Prix,Sochi,Russia,16,LEC,Charles Leclerc,Ferrari,19.0,15.0,0.0,+1 Lap,
+2021,15,Russian Grand Prix,Sochi,Russia,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,17.0,16.0,0.0,+1 Lap,
+2021,15,Russian Grand Prix,Sochi,Russia,22,TSU,Yuki Tsunoda,AlphaTauri,12.0,17.0,0.0,+1 Lap,
+2021,15,Russian Grand Prix,Sochi,Russia,9,MAZ,Nikita Mazepin,Haas F1 Team,15.0,18.0,0.0,+2 Laps,
+2021,15,Russian Grand Prix,Sochi,Russia,6,LAT,Nicholas Latifi,Williams,18.0,19.0,0.0,Accident,
+2021,15,Russian Grand Prix,Sochi,Russia,47,MSC,Mick Schumacher,Haas F1 Team,14.0,20.0,0.0,Oil leak,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,77,BOT,Valtteri Bottas,Mercedes,1.0,1.0,26.0,Finished,0 days 01:31:04.103000
+2021,16,Turkish Grand Prix,Istanbul,Turkey,33,VER,Max Verstappen,Red Bull Racing,2.0,2.0,18.0,Finished,0 days 00:00:14.584000
+2021,16,Turkish Grand Prix,Istanbul,Turkey,11,PER,Sergio Perez,Red Bull Racing,6.0,3.0,15.0,Finished,0 days 00:00:33.471000
+2021,16,Turkish Grand Prix,Istanbul,Turkey,16,LEC,Charles Leclerc,Ferrari,3.0,4.0,12.0,Finished,0 days 00:00:37.814000
+2021,16,Turkish Grand Prix,Istanbul,Turkey,44,HAM,Lewis Hamilton,Mercedes,11.0,5.0,10.0,Finished,0 days 00:00:41.812000
+2021,16,Turkish Grand Prix,Istanbul,Turkey,10,GAS,Pierre Gasly,AlphaTauri,4.0,6.0,8.0,Finished,0 days 00:00:44.292000
+2021,16,Turkish Grand Prix,Istanbul,Turkey,4,NOR,Lando Norris,McLaren,7.0,7.0,6.0,Finished,0 days 00:00:47.213000
+2021,16,Turkish Grand Prix,Istanbul,Turkey,55,SAI,Carlos Sainz,Ferrari,19.0,8.0,4.0,Finished,0 days 00:00:51.526000
+2021,16,Turkish Grand Prix,Istanbul,Turkey,18,STR,Lance Stroll,Aston Martin,8.0,9.0,2.0,Finished,0 days 00:01:22.018000
+2021,16,Turkish Grand Prix,Istanbul,Turkey,31,OCO,Esteban Ocon,Alpine,12.0,10.0,1.0,+1 Lap,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,16.0,11.0,0.0,+1 Lap,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,17.0,12.0,0.0,+1 Lap,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,3,RIC,Daniel Ricciardo,McLaren,20.0,13.0,0.0,+1 Lap,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,22,TSU,Yuki Tsunoda,AlphaTauri,9.0,14.0,0.0,+1 Lap,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,63,RUS,George Russell,Williams,13.0,15.0,0.0,+1 Lap,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,14,ALO,Fernando Alonso,Alpine,5.0,16.0,0.0,+1 Lap,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,6,LAT,Nicholas Latifi,Williams,15.0,17.0,0.0,+1 Lap,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,5,VET,Sebastian Vettel,Aston Martin,10.0,18.0,0.0,+1 Lap,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,47,MSC,Mick Schumacher,Haas F1 Team,14.0,19.0,0.0,+2 Laps,
+2021,16,Turkish Grand Prix,Istanbul,Turkey,9,MAZ,Nikita Mazepin,Haas F1 Team,18.0,20.0,0.0,+2 Laps,
+2021,17,United States Grand Prix,Austin,United States,33,VER,Max Verstappen,Red Bull Racing,1.0,1.0,25.0,Finished,0 days 01:34:36.552000
+2021,17,United States Grand Prix,Austin,United States,44,HAM,Lewis Hamilton,Mercedes,2.0,2.0,19.0,Finished,0 days 00:00:01.333000
+2021,17,United States Grand Prix,Austin,United States,11,PER,Sergio Perez,Red Bull Racing,3.0,3.0,15.0,Finished,0 days 00:00:42.223000
+2021,17,United States Grand Prix,Austin,United States,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,12.0,Finished,0 days 00:00:52.246000
+2021,17,United States Grand Prix,Austin,United States,3,RIC,Daniel Ricciardo,McLaren,6.0,5.0,10.0,Finished,0 days 00:01:16.854000
+2021,17,United States Grand Prix,Austin,United States,77,BOT,Valtteri Bottas,Mercedes,9.0,6.0,8.0,Finished,0 days 00:01:20.128000
+2021,17,United States Grand Prix,Austin,United States,55,SAI,Carlos Sainz,Ferrari,5.0,7.0,6.0,Finished,0 days 00:01:23.545000
+2021,17,United States Grand Prix,Austin,United States,4,NOR,Lando Norris,McLaren,7.0,8.0,4.0,Finished,0 days 00:01:24.395000
+2021,17,United States Grand Prix,Austin,United States,22,TSU,Yuki Tsunoda,AlphaTauri,10.0,9.0,2.0,+1 Lap,
+2021,17,United States Grand Prix,Austin,United States,5,VET,Sebastian Vettel,Aston Martin,18.0,10.0,1.0,+1 Lap,
+2021,17,United States Grand Prix,Austin,United States,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,12.0,11.0,0.0,+1 Lap,
+2021,17,United States Grand Prix,Austin,United States,18,STR,Lance Stroll,Aston Martin,13.0,12.0,0.0,+1 Lap,
+2021,17,United States Grand Prix,Austin,United States,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,15.0,13.0,0.0,+1 Lap,
+2021,17,United States Grand Prix,Austin,United States,63,RUS,George Russell,Williams,20.0,14.0,0.0,+1 Lap,
+2021,17,United States Grand Prix,Austin,United States,6,LAT,Nicholas Latifi,Williams,14.0,15.0,0.0,+1 Lap,
+2021,17,United States Grand Prix,Austin,United States,47,MSC,Mick Schumacher,Haas F1 Team,16.0,16.0,0.0,+2 Laps,
+2021,17,United States Grand Prix,Austin,United States,9,MAZ,Nikita Mazepin,Haas F1 Team,17.0,17.0,0.0,+2 Laps,
+2021,17,United States Grand Prix,Austin,United States,14,ALO,Fernando Alonso,Alpine,19.0,18.0,0.0,Rear wing,
+2021,17,United States Grand Prix,Austin,United States,31,OCO,Esteban Ocon,Alpine,11.0,19.0,0.0,Mechanical,
+2021,17,United States Grand Prix,Austin,United States,10,GAS,Pierre Gasly,AlphaTauri,8.0,20.0,0.0,Suspension,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,33,VER,Max Verstappen,Red Bull Racing,3.0,1.0,25.0,Finished,0 days 01:38:39.086000
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,44,HAM,Lewis Hamilton,Mercedes,2.0,2.0,18.0,Finished,0 days 00:00:16.555000
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,11,PER,Sergio Perez,Red Bull Racing,4.0,3.0,15.0,Finished,0 days 00:00:17.752000
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,10,GAS,Pierre Gasly,AlphaTauri,5.0,4.0,12.0,Finished,0 days 00:01:03.845000
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,16,LEC,Charles Leclerc,Ferrari,8.0,5.0,10.0,Finished,0 days 00:01:21.037000
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,55,SAI,Carlos Sainz,Ferrari,6.0,6.0,8.0,+1 Lap,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,5,VET,Sebastian Vettel,Aston Martin,9.0,7.0,6.0,+1 Lap,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,10.0,8.0,4.0,+1 Lap,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,14,ALO,Fernando Alonso,Alpine,12.0,9.0,2.0,+1 Lap,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,4,NOR,Lando Norris,McLaren,18.0,10.0,1.0,+1 Lap,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,11.0,11.0,0.0,+1 Lap,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,3,RIC,Daniel Ricciardo,McLaren,7.0,12.0,0.0,+1 Lap,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,31,OCO,Esteban Ocon,Alpine,19.0,13.0,0.0,+1 Lap,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,18,STR,Lance Stroll,Aston Martin,20.0,14.0,0.0,+2 Laps,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,77,BOT,Valtteri Bottas,Mercedes,1.0,15.0,0.0,+2 Laps,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,63,RUS,George Russell,Williams,16.0,16.0,0.0,+2 Laps,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,6,LAT,Nicholas Latifi,Williams,13.0,17.0,0.0,+2 Laps,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,9,MAZ,Nikita Mazepin,Haas F1 Team,15.0,18.0,0.0,+3 Laps,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,47,MSC,Mick Schumacher,Haas F1 Team,14.0,19.0,0.0,Collision,
+2021,18,Mexico City Grand Prix,Mexico City,Mexico,22,TSU,Yuki Tsunoda,AlphaTauri,17.0,20.0,0.0,Collision,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,44,HAM,Lewis Hamilton,Mercedes,10.0,1.0,25.0,Finished,0 days 01:32:22.851000
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,33,VER,Max Verstappen,Red Bull Racing,2.0,2.0,18.0,Finished,0 days 00:00:10.496000
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,77,BOT,Valtteri Bottas,Mercedes,1.0,3.0,15.0,Finished,0 days 00:00:13.576000
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,11,PER,Sergio Perez,Red Bull Racing,4.0,4.0,13.0,Finished,0 days 00:00:39.940000
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,16,LEC,Charles Leclerc,Ferrari,6.0,5.0,10.0,Finished,0 days 00:00:49.517000
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,55,SAI,Carlos Sainz,Ferrari,3.0,6.0,8.0,Finished,0 days 00:00:51.820000
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,10,GAS,Pierre Gasly,AlphaTauri,7.0,7.0,6.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,31,OCO,Esteban Ocon,Alpine,8.0,8.0,4.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,14,ALO,Fernando Alonso,Alpine,12.0,9.0,2.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,4,NOR,Lando Norris,McLaren,5.0,10.0,1.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,5,VET,Sebastian Vettel,Aston Martin,9.0,11.0,0.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,0.0,12.0,0.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,63,RUS,George Russell,Williams,17.0,13.0,0.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,13.0,14.0,0.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,22,TSU,Yuki Tsunoda,AlphaTauri,15.0,15.0,0.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,6,LAT,Nicholas Latifi,Williams,16.0,16.0,0.0,+1 Lap,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,9,MAZ,Nikita Mazepin,Haas F1 Team,19.0,17.0,0.0,+2 Laps,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,47,MSC,Mick Schumacher,Haas F1 Team,18.0,18.0,0.0,+2 Laps,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,3,RIC,Daniel Ricciardo,McLaren,11.0,19.0,0.0,Power loss,
+2021,19,São Paulo Grand Prix,São Paulo,Brazil,18,STR,Lance Stroll,Aston Martin,14.0,20.0,0.0,Collision damage,
+2021,20,Qatar Grand Prix,Lusail,Qatar,44,HAM,Lewis Hamilton,Mercedes,1.0,1.0,25.0,Finished,0 days 01:24:28.471000
+2021,20,Qatar Grand Prix,Lusail,Qatar,33,VER,Max Verstappen,Red Bull Racing,7.0,2.0,19.0,Finished,0 days 00:00:25.743000
+2021,20,Qatar Grand Prix,Lusail,Qatar,14,ALO,Fernando Alonso,Alpine,3.0,3.0,15.0,Finished,0 days 00:00:59.457000
+2021,20,Qatar Grand Prix,Lusail,Qatar,11,PER,Sergio Perez,Red Bull Racing,11.0,4.0,12.0,Finished,0 days 00:01:02.306000
+2021,20,Qatar Grand Prix,Lusail,Qatar,31,OCO,Esteban Ocon,Alpine,9.0,5.0,10.0,Finished,0 days 00:01:20.570000
+2021,20,Qatar Grand Prix,Lusail,Qatar,18,STR,Lance Stroll,Aston Martin,12.0,6.0,8.0,Finished,0 days 00:01:21.274000
+2021,20,Qatar Grand Prix,Lusail,Qatar,55,SAI,Carlos Sainz,Ferrari,5.0,7.0,6.0,Finished,0 days 00:01:21.911000
+2021,20,Qatar Grand Prix,Lusail,Qatar,16,LEC,Charles Leclerc,Ferrari,13.0,8.0,4.0,Finished,0 days 00:01:23.126000
+2021,20,Qatar Grand Prix,Lusail,Qatar,4,NOR,Lando Norris,McLaren,4.0,9.0,2.0,+1 Lap,
+2021,20,Qatar Grand Prix,Lusail,Qatar,5,VET,Sebastian Vettel,Aston Martin,10.0,10.0,1.0,+1 Lap,
+2021,20,Qatar Grand Prix,Lusail,Qatar,10,GAS,Pierre Gasly,AlphaTauri,2.0,11.0,0.0,+1 Lap,
+2021,20,Qatar Grand Prix,Lusail,Qatar,3,RIC,Daniel Ricciardo,McLaren,14.0,12.0,0.0,+1 Lap,
+2021,20,Qatar Grand Prix,Lusail,Qatar,22,TSU,Yuki Tsunoda,AlphaTauri,8.0,13.0,0.0,+1 Lap,
+2021,20,Qatar Grand Prix,Lusail,Qatar,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,16.0,14.0,0.0,+1 Lap,
+2021,20,Qatar Grand Prix,Lusail,Qatar,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,18.0,15.0,0.0,+1 Lap,
+2021,20,Qatar Grand Prix,Lusail,Qatar,47,MSC,Mick Schumacher,Haas F1 Team,19.0,16.0,0.0,+1 Lap,
+2021,20,Qatar Grand Prix,Lusail,Qatar,63,RUS,George Russell,Williams,15.0,17.0,0.0,+2 Laps,
+2021,20,Qatar Grand Prix,Lusail,Qatar,9,MAZ,Nikita Mazepin,Haas F1 Team,20.0,18.0,0.0,+2 Laps,
+2021,20,Qatar Grand Prix,Lusail,Qatar,6,LAT,Nicholas Latifi,Williams,17.0,19.0,0.0,Puncture,
+2021,20,Qatar Grand Prix,Lusail,Qatar,77,BOT,Valtteri Bottas,Mercedes,6.0,20.0,0.0,Damage,
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,44,HAM,Lewis Hamilton,Mercedes,1.0,1.0,26.0,Finished,0 days 02:06:15.118000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,33,VER,Max Verstappen,Red Bull Racing,3.0,2.0,18.0,Finished,0 days 00:00:11.825000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,77,BOT,Valtteri Bottas,Mercedes,2.0,3.0,15.0,Finished,0 days 00:00:27.531000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,31,OCO,Esteban Ocon,Alpine,9.0,4.0,12.0,Finished,0 days 00:00:27.633000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,3,RIC,Daniel Ricciardo,McLaren,11.0,5.0,10.0,Finished,0 days 00:00:40.121000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,10,GAS,Pierre Gasly,AlphaTauri,6.0,6.0,8.0,Finished,0 days 00:00:41.613000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,16,LEC,Charles Leclerc,Ferrari,4.0,7.0,6.0,Finished,0 days 00:00:44.475000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,55,SAI,Carlos Sainz,Ferrari,15.0,8.0,4.0,Finished,0 days 00:00:46.606000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,10.0,9.0,2.0,Finished,0 days 00:00:58.505000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,4,NOR,Lando Norris,McLaren,7.0,10.0,1.0,Finished,0 days 00:01:01.358000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,18,STR,Lance Stroll,Aston Martin,18.0,11.0,0.0,Finished,0 days 00:01:17.212000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,6,LAT,Nicholas Latifi,Williams,16.0,12.0,0.0,Finished,0 days 00:01:23.249000
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,14,ALO,Fernando Alonso,Alpine,13.0,13.0,0.0,+1 Lap,
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,22,TSU,Yuki Tsunoda,AlphaTauri,8.0,14.0,0.0,+1 Lap,
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,12.0,15.0,0.0,+1 Lap,
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,5,VET,Sebastian Vettel,Aston Martin,17.0,16.0,0.0,Collision damage,
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,11,PER,Sergio Perez,Red Bull Racing,5.0,17.0,0.0,Collision,
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,9,MAZ,Nikita Mazepin,Haas F1 Team,20.0,18.0,0.0,Collision,
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,63,RUS,George Russell,Williams,14.0,19.0,0.0,Collision,
+2021,21,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,47,MSC,Mick Schumacher,Haas F1 Team,19.0,20.0,0.0,Accident,
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,33,VER,Max Verstappen,Red Bull Racing,1.0,1.0,26.0,Finished,0 days 01:30:17.345000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,44,HAM,Lewis Hamilton,Mercedes,2.0,2.0,18.0,Finished,0 days 00:00:02.256000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,55,SAI,Carlos Sainz,Ferrari,5.0,3.0,15.0,Finished,0 days 00:00:05.173000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,22,TSU,Yuki Tsunoda,AlphaTauri,8.0,4.0,12.0,Finished,0 days 00:00:05.692000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,10,GAS,Pierre Gasly,AlphaTauri,12.0,5.0,10.0,Finished,0 days 00:00:06.531000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,77,BOT,Valtteri Bottas,Mercedes,6.0,6.0,8.0,Finished,0 days 00:00:07.463000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,4,NOR,Lando Norris,McLaren,3.0,7.0,6.0,Finished,0 days 00:00:59.200000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,14,ALO,Fernando Alonso,Alpine,11.0,8.0,4.0,Finished,0 days 00:01:01.708000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,31,OCO,Esteban Ocon,Alpine,9.0,9.0,2.0,Finished,0 days 00:01:04.026000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,16,LEC,Charles Leclerc,Ferrari,7.0,10.0,1.0,Finished,0 days 00:01:06.057000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,5,VET,Sebastian Vettel,Aston Martin,15.0,11.0,0.0,Finished,0 days 00:01:07.527000
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,3,RIC,Daniel Ricciardo,McLaren,10.0,12.0,0.0,+1 Lap,
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,18,STR,Lance Stroll,Aston Martin,13.0,13.0,0.0,+1 Lap,
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,47,MSC,Mick Schumacher,Haas F1 Team,19.0,14.0,0.0,+1 Lap,
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,11,PER,Sergio Perez,Red Bull Racing,4.0,15.0,0.0,Engine,
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,6,LAT,Nicholas Latifi,Williams,16.0,16.0,0.0,Accident,
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing,14.0,17.0,0.0,Gearbox,
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,63,RUS,George Russell,Williams,17.0,18.0,0.0,Gearbox,
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,7,RAI,Kimi Räikkönen,Alfa Romeo Racing,18.0,19.0,0.0,Brakes,
+2021,22,Abu Dhabi Grand Prix,Yas Island,Abu Dhabi,9,MAZ,Nikita Mazepin,Haas F1 Team,,,0.0,Illness,

@@ -1,0 +1,184 @@
+{
+  "note": "Oracles qui connaissent le resultat de la saison. Bornes du possible, jamais des performances du modele.",
+  "podium": {
+    "2021": {
+      "grille_seule": 0.9033,
+      "oracle_hierarchie_reelle": 0.9027
+    },
+    "2022": {
+      "grille_seule": 0.919,
+      "oracle_hierarchie_reelle": 0.9249
+    },
+    "2023": {
+      "grille_seule": 0.899,
+      "oracle_hierarchie_reelle": 0.8938
+    },
+    "2024": {
+      "grille_seule": 0.9206,
+      "oracle_hierarchie_reelle": 0.8938
+    },
+    "2025": {
+      "grille_seule": 0.9304,
+      "oracle_hierarchie_reelle": 0.9197
+    }
+  },
+  "aleatoire": {
+    "2021": {
+      "podiums_partis_au_dela_de_P5": 0.152,
+      "abandons_du_top3_de_la_grille": 0.091
+    },
+    "2022": {
+      "podiums_partis_au_dela_de_P5": 0.152,
+      "abandons_du_top3_de_la_grille": 0.121
+    },
+    "2023": {
+      "podiums_partis_au_dela_de_P5": 0.212,
+      "abandons_du_top3_de_la_grille": 0.061
+    },
+    "2024": {
+      "podiums_partis_au_dela_de_P5": 0.083,
+      "abandons_du_top3_de_la_grille": 0.056
+    },
+    "2025": {
+      "podiums_partis_au_dela_de_P5": 0.083,
+      "abandons_du_top3_de_la_grille": 0.028
+    }
+  },
+  "titre": {
+    "2021": {
+      "0": {
+        "favori": "HAM",
+        "probabilite_favori": 0.709,
+        "probabilite_vrai_champion": 0.2,
+        "juste": false
+      },
+      "6": {
+        "favori": "HAM",
+        "probabilite_favori": 0.558,
+        "probabilite_vrai_champion": 0.438,
+        "juste": false
+      },
+      "12": {
+        "favori": "HAM",
+        "probabilite_favori": 0.594,
+        "probabilite_vrai_champion": 0.406,
+        "juste": false
+      },
+      "18": {
+        "favori": "VER",
+        "probabilite_favori": 0.769,
+        "probabilite_vrai_champion": 0.769,
+        "juste": true
+      }
+    },
+    "2022": {
+      "0": {
+        "favori": "VER",
+        "probabilite_favori": 0.77,
+        "probabilite_vrai_champion": 0.77,
+        "juste": true
+      },
+      "6": {
+        "favori": "VER",
+        "probabilite_favori": 0.712,
+        "probabilite_vrai_champion": 0.712,
+        "juste": true
+      },
+      "12": {
+        "favori": "VER",
+        "probabilite_favori": 0.989,
+        "probabilite_vrai_champion": 0.989,
+        "juste": true
+      },
+      "18": {
+        "favori": "VER",
+        "probabilite_favori": 1.0,
+        "probabilite_vrai_champion": 1.0,
+        "juste": true
+      }
+    },
+    "2023": {
+      "0": {
+        "favori": "VER",
+        "probabilite_favori": 0.999,
+        "probabilite_vrai_champion": 0.999,
+        "juste": true
+      },
+      "6": {
+        "favori": "VER",
+        "probabilite_favori": 0.999,
+        "probabilite_vrai_champion": 0.999,
+        "juste": true
+      },
+      "12": {
+        "favori": "VER",
+        "probabilite_favori": 1.0,
+        "probabilite_vrai_champion": 1.0,
+        "juste": true
+      },
+      "18": {
+        "favori": "VER",
+        "probabilite_favori": 1.0,
+        "probabilite_vrai_champion": 1.0,
+        "juste": true
+      }
+    },
+    "2024": {
+      "0": {
+        "favori": "VER",
+        "probabilite_favori": 0.415,
+        "probabilite_vrai_champion": 0.415,
+        "juste": true
+      },
+      "6": {
+        "favori": "VER",
+        "probabilite_favori": 0.391,
+        "probabilite_vrai_champion": 0.391,
+        "juste": true
+      },
+      "12": {
+        "favori": "VER",
+        "probabilite_favori": 0.827,
+        "probabilite_vrai_champion": 0.827,
+        "juste": true
+      },
+      "18": {
+        "favori": "VER",
+        "probabilite_favori": 0.863,
+        "probabilite_vrai_champion": 0.863,
+        "juste": true
+      }
+    },
+    "2025": {
+      "0": {
+        "favori": "NOR",
+        "probabilite_favori": 0.51,
+        "probabilite_vrai_champion": 0.51,
+        "juste": true
+      },
+      "6": {
+        "favori": "NOR",
+        "probabilite_favori": 0.502,
+        "probabilite_vrai_champion": 0.502,
+        "juste": true
+      },
+      "12": {
+        "favori": "PIA",
+        "probabilite_favori": 0.524,
+        "probabilite_vrai_champion": 0.437,
+        "juste": false
+      },
+      "18": {
+        "favori": "PIA",
+        "probabilite_favori": 0.549,
+        "probabilite_vrai_champion": 0.401,
+        "juste": false
+      }
+    }
+  },
+  "titre_resume": {
+    "cases": 20,
+    "bon_nom": 15,
+    "brier": 0.1713
+  }
+}

@@ -1,0 +1,480 @@
+year,round,gp_name,circuit,country,DriverNumber,Abbreviation,FullName,TeamName,GridPosition,Position,Points,Status,Time
+2025,1,Australian Grand Prix,Melbourne,Australia,4,NOR,Lando Norris,McLaren,1.0,1.0,25.0,Finished,0 days 01:42:06.304000
+2025,1,Australian Grand Prix,Melbourne,Australia,1,VER,Max Verstappen,Red Bull Racing,3.0,2.0,18.0,Finished,0 days 00:00:00.895000
+2025,1,Australian Grand Prix,Melbourne,Australia,63,RUS,George Russell,Mercedes,4.0,3.0,15.0,Finished,0 days 00:00:08.481000
+2025,1,Australian Grand Prix,Melbourne,Australia,12,ANT,Andrea Kimi Antonelli,Mercedes,16.0,4.0,12.0,Finished,0 days 00:00:10.135000
+2025,1,Australian Grand Prix,Melbourne,Australia,23,ALB,Alexander Albon,Williams,6.0,5.0,10.0,Finished,0 days 00:00:12.773000
+2025,1,Australian Grand Prix,Melbourne,Australia,18,STR,Lance Stroll,Aston Martin,13.0,6.0,8.0,Finished,0 days 00:00:17.413000
+2025,1,Australian Grand Prix,Melbourne,Australia,27,HUL,Nico Hulkenberg,Kick Sauber,17.0,7.0,6.0,Finished,0 days 00:00:18.423000
+2025,1,Australian Grand Prix,Melbourne,Australia,16,LEC,Charles Leclerc,Ferrari,7.0,8.0,4.0,Finished,0 days 00:00:19.826000
+2025,1,Australian Grand Prix,Melbourne,Australia,81,PIA,Oscar Piastri,McLaren,2.0,9.0,2.0,Finished,0 days 00:00:20.448000
+2025,1,Australian Grand Prix,Melbourne,Australia,44,HAM,Lewis Hamilton,Ferrari,8.0,10.0,1.0,Finished,0 days 00:00:22.473000
+2025,1,Australian Grand Prix,Melbourne,Australia,10,GAS,Pierre Gasly,Alpine,9.0,11.0,0.0,Finished,0 days 00:00:26.502000
+2025,1,Australian Grand Prix,Melbourne,Australia,22,TSU,Yuki Tsunoda,Racing Bulls,5.0,12.0,0.0,Finished,0 days 00:00:29.884000
+2025,1,Australian Grand Prix,Melbourne,Australia,31,OCO,Esteban Ocon,Haas F1 Team,19.0,13.0,0.0,Finished,0 days 00:00:33.161000
+2025,1,Australian Grand Prix,Melbourne,Australia,87,BEA,Oliver Bearman,Haas F1 Team,20.0,14.0,0.0,Finished,0 days 00:00:40.351000
+2025,1,Australian Grand Prix,Melbourne,Australia,30,LAW,Liam Lawson,Red Bull Racing,18.0,15.0,0.0,Retired,
+2025,1,Australian Grand Prix,Melbourne,Australia,5,BOR,Gabriel Bortoleto,Kick Sauber,15.0,16.0,0.0,Retired,
+2025,1,Australian Grand Prix,Melbourne,Australia,14,ALO,Fernando Alonso,Aston Martin,12.0,17.0,0.0,Retired,
+2025,1,Australian Grand Prix,Melbourne,Australia,55,SAI,Carlos Sainz,Williams,10.0,18.0,0.0,Retired,
+2025,1,Australian Grand Prix,Melbourne,Australia,7,DOO,Jack Doohan,Alpine,14.0,19.0,0.0,Retired,
+2025,1,Australian Grand Prix,Melbourne,Australia,6,HAD,Isack Hadjar,Racing Bulls,11.0,20.0,0.0,Retired,
+2025,2,Chinese Grand Prix,Shanghai,China,81,PIA,Oscar Piastri,McLaren,1.0,1.0,25.0,Finished,0 days 01:30:55.026000
+2025,2,Chinese Grand Prix,Shanghai,China,4,NOR,Lando Norris,McLaren,3.0,2.0,18.0,Finished,0 days 00:00:09.748000
+2025,2,Chinese Grand Prix,Shanghai,China,63,RUS,George Russell,Mercedes,2.0,3.0,15.0,Finished,0 days 00:00:11.097000
+2025,2,Chinese Grand Prix,Shanghai,China,1,VER,Max Verstappen,Red Bull Racing,4.0,4.0,12.0,Finished,0 days 00:00:16.656000
+2025,2,Chinese Grand Prix,Shanghai,China,31,OCO,Esteban Ocon,Haas F1 Team,11.0,5.0,10.0,Finished,0 days 00:00:49.969000
+2025,2,Chinese Grand Prix,Shanghai,China,12,ANT,Kimi Antonelli,Mercedes,8.0,6.0,8.0,Finished,0 days 00:00:53.748000
+2025,2,Chinese Grand Prix,Shanghai,China,23,ALB,Alexander Albon,Williams,10.0,7.0,6.0,Finished,0 days 00:00:56.321000
+2025,2,Chinese Grand Prix,Shanghai,China,87,BEA,Oliver Bearman,Haas F1 Team,17.0,8.0,4.0,Finished,0 days 00:01:01.303000
+2025,2,Chinese Grand Prix,Shanghai,China,18,STR,Lance Stroll,Aston Martin,14.0,9.0,2.0,Finished,0 days 00:01:10.204000
+2025,2,Chinese Grand Prix,Shanghai,China,55,SAI,Carlos Sainz,Williams,15.0,10.0,1.0,Finished,0 days 00:01:16.387000
+2025,2,Chinese Grand Prix,Shanghai,China,6,HAD,Isack Hadjar,Racing Bulls,7.0,11.0,0.0,Finished,0 days 00:01:18.875000
+2025,2,Chinese Grand Prix,Shanghai,China,30,LAW,Liam Lawson,Red Bull Racing,20.0,12.0,0.0,Finished,0 days 00:01:21.147000
+2025,2,Chinese Grand Prix,Shanghai,China,7,DOO,Jack Doohan,Alpine,18.0,13.0,0.0,Finished,0 days 00:01:28.401000
+2025,2,Chinese Grand Prix,Shanghai,China,5,BOR,Gabriel Bortoleto,Kick Sauber,19.0,14.0,0.0,Lapped,0 days 00:00:10.756000
+2025,2,Chinese Grand Prix,Shanghai,China,27,HUL,Nico Hulkenberg,Kick Sauber,12.0,15.0,0.0,Lapped,0 days 00:00:20.226000
+2025,2,Chinese Grand Prix,Shanghai,China,22,TSU,Yuki Tsunoda,Racing Bulls,9.0,16.0,0.0,Lapped,0 days 00:00:23.511000
+2025,2,Chinese Grand Prix,Shanghai,China,14,ALO,Fernando Alonso,Aston Martin,13.0,17.0,0.0,Retired,
+2025,2,Chinese Grand Prix,Shanghai,China,16,LEC,Charles Leclerc,Ferrari,6.0,18.0,0.0,Disqualified,
+2025,2,Chinese Grand Prix,Shanghai,China,44,HAM,Lewis Hamilton,Ferrari,5.0,19.0,0.0,Disqualified,
+2025,2,Chinese Grand Prix,Shanghai,China,10,GAS,Pierre Gasly,Alpine,16.0,20.0,0.0,Disqualified,
+2025,3,Japanese Grand Prix,Suzuka,Japan,1,VER,Max Verstappen,Red Bull Racing,1.0,1.0,25.0,Finished,0 days 01:22:06.983000
+2025,3,Japanese Grand Prix,Suzuka,Japan,4,NOR,Lando Norris,McLaren,2.0,2.0,18.0,Finished,0 days 00:00:01.423000
+2025,3,Japanese Grand Prix,Suzuka,Japan,81,PIA,Oscar Piastri,McLaren,3.0,3.0,15.0,Finished,0 days 00:00:02.129000
+2025,3,Japanese Grand Prix,Suzuka,Japan,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,12.0,Finished,0 days 00:00:16.097000
+2025,3,Japanese Grand Prix,Suzuka,Japan,63,RUS,George Russell,Mercedes,5.0,5.0,10.0,Finished,0 days 00:00:17.362000
+2025,3,Japanese Grand Prix,Suzuka,Japan,12,ANT,Kimi Antonelli,Mercedes,6.0,6.0,8.0,Finished,0 days 00:00:18.671000
+2025,3,Japanese Grand Prix,Suzuka,Japan,44,HAM,Lewis Hamilton,Ferrari,8.0,7.0,6.0,Finished,0 days 00:00:29.182000
+2025,3,Japanese Grand Prix,Suzuka,Japan,6,HAD,Isack Hadjar,Racing Bulls,7.0,8.0,4.0,Finished,0 days 00:00:37.134000
+2025,3,Japanese Grand Prix,Suzuka,Japan,23,ALB,Alexander Albon,Williams,9.0,9.0,2.0,Finished,0 days 00:00:40.367000
+2025,3,Japanese Grand Prix,Suzuka,Japan,87,BEA,Oliver Bearman,Haas F1 Team,10.0,10.0,1.0,Finished,0 days 00:00:54.529000
+2025,3,Japanese Grand Prix,Suzuka,Japan,14,ALO,Fernando Alonso,Aston Martin,12.0,11.0,0.0,Finished,0 days 00:00:57.333000
+2025,3,Japanese Grand Prix,Suzuka,Japan,22,TSU,Yuki Tsunoda,Red Bull Racing,14.0,12.0,0.0,Finished,0 days 00:00:58.401000
+2025,3,Japanese Grand Prix,Suzuka,Japan,10,GAS,Pierre Gasly,Alpine,11.0,13.0,0.0,Finished,0 days 00:01:02.122000
+2025,3,Japanese Grand Prix,Suzuka,Japan,55,SAI,Carlos Sainz,Williams,15.0,14.0,0.0,Finished,0 days 00:01:14.129000
+2025,3,Japanese Grand Prix,Suzuka,Japan,7,DOO,Jack Doohan,Alpine,19.0,15.0,0.0,Finished,0 days 00:01:21.314000
+2025,3,Japanese Grand Prix,Suzuka,Japan,27,HUL,Nico Hulkenberg,Kick Sauber,16.0,16.0,0.0,Finished,0 days 00:01:21.957000
+2025,3,Japanese Grand Prix,Suzuka,Japan,30,LAW,Liam Lawson,Racing Bulls,13.0,17.0,0.0,Finished,0 days 00:01:22.734000
+2025,3,Japanese Grand Prix,Suzuka,Japan,31,OCO,Esteban Ocon,Haas F1 Team,18.0,18.0,0.0,Finished,0 days 00:01:23.438000
+2025,3,Japanese Grand Prix,Suzuka,Japan,5,BOR,Gabriel Bortoleto,Kick Sauber,17.0,19.0,0.0,Finished,0 days 00:01:23.897000
+2025,3,Japanese Grand Prix,Suzuka,Japan,18,STR,Lance Stroll,Aston Martin,20.0,20.0,0.0,Lapped,0 days 00:00:12.929000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,81,PIA,Oscar Piastri,McLaren,1.0,1.0,25.0,Finished,0 days 01:35:39.435000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,63,RUS,George Russell,Mercedes,3.0,2.0,18.0,Finished,0 days 00:00:15.499000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,4,NOR,Lando Norris,McLaren,6.0,3.0,15.0,Finished,0 days 00:00:16.273000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,16,LEC,Charles Leclerc,Ferrari,2.0,4.0,12.0,Finished,0 days 00:00:19.679000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,44,HAM,Lewis Hamilton,Ferrari,9.0,5.0,10.0,Finished,0 days 00:00:27.993000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,1,VER,Max Verstappen,Red Bull Racing,7.0,6.0,8.0,Finished,0 days 00:00:34.395000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,10,GAS,Pierre Gasly,Alpine,4.0,7.0,6.0,Finished,0 days 00:00:36.002000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,31,OCO,Esteban Ocon,Haas F1 Team,14.0,8.0,4.0,Finished,0 days 00:00:44.244000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,22,TSU,Yuki Tsunoda,Red Bull Racing,10.0,9.0,2.0,Finished,0 days 00:00:45.061000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,87,BEA,Oliver Bearman,Haas F1 Team,20.0,10.0,1.0,Finished,0 days 00:00:47.594000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,12,ANT,Kimi Antonelli,Mercedes,5.0,11.0,0.0,Finished,0 days 00:00:48.016000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,23,ALB,Alexander Albon,Williams,15.0,12.0,0.0,Finished,0 days 00:00:48.839000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,6,HAD,Isack Hadjar,Racing Bulls,12.0,13.0,0.0,Finished,0 days 00:00:56.314000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,7,DOO,Jack Doohan,Alpine,11.0,14.0,0.0,Finished,0 days 00:00:57.806000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,14,ALO,Fernando Alonso,Aston Martin,13.0,15.0,0.0,Finished,0 days 00:01:00.340000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,30,LAW,Liam Lawson,Racing Bulls,17.0,16.0,0.0,Finished,0 days 00:01:04.435000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,18,STR,Lance Stroll,Aston Martin,19.0,17.0,0.0,Finished,0 days 00:01:05.489000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,5,BOR,Gabriel Bortoleto,Kick Sauber,18.0,18.0,0.0,Finished,0 days 00:01:06.872000
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,55,SAI,Carlos Sainz,Williams,8.0,19.0,0.0,Retired,
+2025,4,Bahrain Grand Prix,Sakhir,Bahrain,27,HUL,Nico Hulkenberg,Kick Sauber,16.0,20.0,0.0,Disqualified,
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,81,PIA,Oscar Piastri,McLaren,2.0,1.0,25.0,Finished,0 days 01:21:06.758000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,1,VER,Max Verstappen,Red Bull Racing,1.0,2.0,18.0,Finished,0 days 00:00:02.843000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,16,LEC,Charles Leclerc,Ferrari,4.0,3.0,15.0,Finished,0 days 00:00:08.104000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,4,NOR,Lando Norris,McLaren,10.0,4.0,12.0,Finished,0 days 00:00:09.196000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,63,RUS,George Russell,Mercedes,3.0,5.0,10.0,Finished,0 days 00:00:27.236000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,12,ANT,Kimi Antonelli,Mercedes,5.0,6.0,8.0,Finished,0 days 00:00:34.688000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,44,HAM,Lewis Hamilton,Ferrari,7.0,7.0,6.0,Finished,0 days 00:00:39.073000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,55,SAI,Carlos Sainz,Williams,6.0,8.0,4.0,Finished,0 days 00:01:04.630000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,23,ALB,Alexander Albon,Williams,11.0,9.0,2.0,Finished,0 days 00:01:06.515000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,6,HAD,Isack Hadjar,Racing Bulls,14.0,10.0,1.0,Finished,0 days 00:01:07.091000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,14,ALO,Fernando Alonso,Aston Martin,13.0,11.0,0.0,Finished,0 days 00:01:15.917000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,30,LAW,Liam Lawson,Racing Bulls,12.0,12.0,0.0,Finished,0 days 00:01:18.451000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,87,BEA,Oliver Bearman,Haas F1 Team,15.0,13.0,0.0,Finished,0 days 00:01:19.194000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,31,OCO,Esteban Ocon,Haas F1 Team,19.0,14.0,0.0,Finished,0 days 00:01:39.723000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,27,HUL,Nico Hulkenberg,Kick Sauber,18.0,15.0,0.0,Lapped,0 days 00:00:04.609000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,18,STR,Lance Stroll,Aston Martin,16.0,16.0,0.0,Lapped,0 days 00:00:05.527000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,7,DOO,Jack Doohan,Alpine,17.0,17.0,0.0,Lapped,0 days 00:00:19.264000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,5,BOR,Gabriel Bortoleto,Kick Sauber,20.0,18.0,0.0,Lapped,0 days 00:00:19.306000
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,22,TSU,Yuki Tsunoda,Red Bull Racing,8.0,19.0,0.0,Retired,
+2025,5,Saudi Arabian Grand Prix,Jeddah,Saudi Arabia,10,GAS,Pierre Gasly,Alpine,9.0,20.0,0.0,Retired,
+2025,6,Miami Grand Prix,Miami Gardens,United States,81,PIA,Oscar Piastri,McLaren,4.0,1.0,25.0,Finished,0 days 01:28:51.587000
+2025,6,Miami Grand Prix,Miami Gardens,United States,4,NOR,Lando Norris,McLaren,2.0,2.0,18.0,Finished,0 days 00:00:04.630000
+2025,6,Miami Grand Prix,Miami Gardens,United States,63,RUS,George Russell,Mercedes,5.0,3.0,15.0,Finished,0 days 00:00:37.644000
+2025,6,Miami Grand Prix,Miami Gardens,United States,1,VER,Max Verstappen,Red Bull Racing,1.0,4.0,12.0,Finished,0 days 00:00:39.956000
+2025,6,Miami Grand Prix,Miami Gardens,United States,23,ALB,Alexander Albon,Williams,7.0,5.0,10.0,Finished,0 days 00:00:48.067000
+2025,6,Miami Grand Prix,Miami Gardens,United States,12,ANT,Kimi Antonelli,Mercedes,3.0,6.0,8.0,Finished,0 days 00:00:55.502000
+2025,6,Miami Grand Prix,Miami Gardens,United States,16,LEC,Charles Leclerc,Ferrari,8.0,7.0,6.0,Finished,0 days 00:00:57.036000
+2025,6,Miami Grand Prix,Miami Gardens,United States,44,HAM,Lewis Hamilton,Ferrari,12.0,8.0,4.0,Finished,0 days 00:01:00.186000
+2025,6,Miami Grand Prix,Miami Gardens,United States,55,SAI,Carlos Sainz,Williams,6.0,9.0,2.0,Finished,0 days 00:01:00.577000
+2025,6,Miami Grand Prix,Miami Gardens,United States,22,TSU,Yuki Tsunoda,Red Bull Racing,10.0,10.0,1.0,Finished,0 days 00:01:14.434000
+2025,6,Miami Grand Prix,Miami Gardens,United States,6,HAD,Isack Hadjar,Racing Bulls,11.0,11.0,0.0,Finished,0 days 00:01:14.602000
+2025,6,Miami Grand Prix,Miami Gardens,United States,31,OCO,Esteban Ocon,Haas F1 Team,9.0,12.0,0.0,Finished,0 days 00:01:22.006000
+2025,6,Miami Grand Prix,Miami Gardens,United States,10,GAS,Pierre Gasly,Alpine,20.0,13.0,0.0,Finished,0 days 00:01:30.445000
+2025,6,Miami Grand Prix,Miami Gardens,United States,27,HUL,Nico Hulkenberg,Kick Sauber,16.0,14.0,0.0,Lapped,0 days 00:00:01.155000
+2025,6,Miami Grand Prix,Miami Gardens,United States,14,ALO,Fernando Alonso,Aston Martin,17.0,15.0,0.0,Lapped,0 days 00:00:20.979000
+2025,6,Miami Grand Prix,Miami Gardens,United States,18,STR,Lance Stroll,Aston Martin,18.0,16.0,0.0,Lapped,0 days 00:00:25.162000
+2025,6,Miami Grand Prix,Miami Gardens,United States,30,LAW,Liam Lawson,Racing Bulls,15.0,17.0,0.0,Retired,
+2025,6,Miami Grand Prix,Miami Gardens,United States,5,BOR,Gabriel Bortoleto,Kick Sauber,13.0,18.0,0.0,Retired,
+2025,6,Miami Grand Prix,Miami Gardens,United States,87,BEA,Oliver Bearman,Haas F1 Team,19.0,19.0,0.0,Retired,
+2025,6,Miami Grand Prix,Miami Gardens,United States,7,DOO,Jack Doohan,Alpine,14.0,20.0,0.0,Retired,
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,1,VER,Max Verstappen,Red Bull Racing,2.0,1.0,25.0,Finished,0 days 01:31:33.199000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,4,NOR,Lando Norris,McLaren,4.0,2.0,18.0,Finished,0 days 00:00:06.109000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,81,PIA,Oscar Piastri,McLaren,1.0,3.0,15.0,Finished,0 days 00:00:12.956000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,44,HAM,Lewis Hamilton,Ferrari,12.0,4.0,12.0,Finished,0 days 00:00:14.356000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,23,ALB,Alexander Albon,Williams,7.0,5.0,10.0,Finished,0 days 00:00:17.945000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,16,LEC,Charles Leclerc,Ferrari,11.0,6.0,8.0,Finished,0 days 00:00:20.774000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,63,RUS,George Russell,Mercedes,3.0,7.0,6.0,Finished,0 days 00:00:22.034000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,55,SAI,Carlos Sainz,Williams,6.0,8.0,4.0,Finished,0 days 00:00:22.898000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,6,HAD,Isack Hadjar,Racing Bulls,9.0,9.0,2.0,Finished,0 days 00:00:23.586000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,22,TSU,Yuki Tsunoda,Red Bull Racing,20.0,10.0,1.0,Finished,0 days 00:00:26.446000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,14,ALO,Fernando Alonso,Aston Martin,5.0,11.0,0.0,Finished,0 days 00:00:27.250000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,27,HUL,Nico Hulkenberg,Kick Sauber,17.0,12.0,0.0,Finished,0 days 00:00:30.296000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,10,GAS,Pierre Gasly,Alpine,10.0,13.0,0.0,Finished,0 days 00:00:31.424000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,30,LAW,Liam Lawson,Racing Bulls,15.0,14.0,0.0,Finished,0 days 00:00:32.511000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,18,STR,Lance Stroll,Aston Martin,8.0,15.0,0.0,Finished,0 days 00:00:32.993000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,43,COL,Franco Colapinto,Alpine,16.0,16.0,0.0,Finished,0 days 00:00:33.411000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,87,BEA,Oliver Bearman,Haas F1 Team,19.0,17.0,0.0,Finished,0 days 00:00:33.808000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,5,BOR,Gabriel Bortoleto,Kick Sauber,14.0,18.0,0.0,Finished,0 days 00:00:38.572000
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,12,ANT,Kimi Antonelli,Mercedes,13.0,19.0,0.0,Retired,
+2025,7,Emilia Romagna Grand Prix,Imola,Italy,31,OCO,Esteban Ocon,Haas F1 Team,18.0,20.0,0.0,Retired,
+2025,8,Monaco Grand Prix,Monaco,Monaco,4,NOR,Lando Norris,McLaren,1.0,1.0,25.0,Finished,0 days 01:40:33.843000
+2025,8,Monaco Grand Prix,Monaco,Monaco,16,LEC,Charles Leclerc,Ferrari,2.0,2.0,18.0,Finished,0 days 00:00:03.131000
+2025,8,Monaco Grand Prix,Monaco,Monaco,81,PIA,Oscar Piastri,McLaren,3.0,3.0,15.0,Finished,0 days 00:00:03.658000
+2025,8,Monaco Grand Prix,Monaco,Monaco,1,VER,Max Verstappen,Red Bull Racing,4.0,4.0,12.0,Finished,0 days 00:00:20.572000
+2025,8,Monaco Grand Prix,Monaco,Monaco,44,HAM,Lewis Hamilton,Ferrari,7.0,5.0,10.0,Finished,0 days 00:00:51.387000
+2025,8,Monaco Grand Prix,Monaco,Monaco,6,HAD,Isack Hadjar,Racing Bulls,5.0,6.0,8.0,Lapped,0 days 00:01:05.082000
+2025,8,Monaco Grand Prix,Monaco,Monaco,31,OCO,Esteban Ocon,Haas F1 Team,8.0,7.0,6.0,Lapped,0 days 00:01:06.029000
+2025,8,Monaco Grand Prix,Monaco,Monaco,30,LAW,Liam Lawson,Racing Bulls,9.0,8.0,4.0,Lapped,0 days 00:01:06.746000
+2025,8,Monaco Grand Prix,Monaco,Monaco,23,ALB,Alexander Albon,Williams,10.0,9.0,2.0,Lapped,0 days 00:00:11.869000
+2025,8,Monaco Grand Prix,Monaco,Monaco,55,SAI,Carlos Sainz,Williams,11.0,10.0,1.0,Lapped,0 days 00:00:15.232000
+2025,8,Monaco Grand Prix,Monaco,Monaco,63,RUS,George Russell,Mercedes,14.0,11.0,0.0,Lapped,0 days 00:00:33.844000
+2025,8,Monaco Grand Prix,Monaco,Monaco,87,BEA,Oliver Bearman,Haas F1 Team,20.0,12.0,0.0,Lapped,0 days 00:00:54.693000
+2025,8,Monaco Grand Prix,Monaco,Monaco,43,COL,Franco Colapinto,Alpine,18.0,13.0,0.0,Lapped,0 days 00:00:57.114000
+2025,8,Monaco Grand Prix,Monaco,Monaco,5,BOR,Gabriel Bortoleto,Kick Sauber,16.0,14.0,0.0,Lapped,0 days 00:01:08.424000
+2025,8,Monaco Grand Prix,Monaco,Monaco,18,STR,Lance Stroll,Aston Martin,19.0,15.0,0.0,Lapped,0 days 00:01:10.395000
+2025,8,Monaco Grand Prix,Monaco,Monaco,27,HUL,Nico Hulkenberg,Kick Sauber,13.0,16.0,0.0,Lapped,0 days 00:01:11.544000
+2025,8,Monaco Grand Prix,Monaco,Monaco,22,TSU,Yuki Tsunoda,Red Bull Racing,12.0,17.0,0.0,Lapped,0 days 00:01:11.849000
+2025,8,Monaco Grand Prix,Monaco,Monaco,12,ANT,Kimi Antonelli,Mercedes,15.0,18.0,0.0,Lapped,0 days 00:00:08.409000
+2025,8,Monaco Grand Prix,Monaco,Monaco,14,ALO,Fernando Alonso,Aston Martin,6.0,19.0,0.0,Retired,
+2025,8,Monaco Grand Prix,Monaco,Monaco,10,GAS,Pierre Gasly,Alpine,17.0,20.0,0.0,Retired,
+2025,9,Spanish Grand Prix,Barcelona,Spain,81,PIA,Oscar Piastri,McLaren,1.0,1.0,25.0,Finished,0 days 01:32:57.375000
+2025,9,Spanish Grand Prix,Barcelona,Spain,4,NOR,Lando Norris,McLaren,2.0,2.0,18.0,Finished,0 days 00:00:02.471000
+2025,9,Spanish Grand Prix,Barcelona,Spain,16,LEC,Charles Leclerc,Ferrari,7.0,3.0,15.0,Finished,0 days 00:00:10.455000
+2025,9,Spanish Grand Prix,Barcelona,Spain,63,RUS,George Russell,Mercedes,4.0,4.0,12.0,Finished,0 days 00:00:11.359000
+2025,9,Spanish Grand Prix,Barcelona,Spain,27,HUL,Nico Hulkenberg,Kick Sauber,15.0,5.0,10.0,Finished,0 days 00:00:13.648000
+2025,9,Spanish Grand Prix,Barcelona,Spain,44,HAM,Lewis Hamilton,Ferrari,5.0,6.0,8.0,Finished,0 days 00:00:15.508000
+2025,9,Spanish Grand Prix,Barcelona,Spain,6,HAD,Isack Hadjar,Racing Bulls,9.0,7.0,6.0,Finished,0 days 00:00:16.022000
+2025,9,Spanish Grand Prix,Barcelona,Spain,10,GAS,Pierre Gasly,Alpine,8.0,8.0,4.0,Finished,0 days 00:00:17.882000
+2025,9,Spanish Grand Prix,Barcelona,Spain,14,ALO,Fernando Alonso,Aston Martin,10.0,9.0,2.0,Finished,0 days 00:00:21.564000
+2025,9,Spanish Grand Prix,Barcelona,Spain,1,VER,Max Verstappen,Red Bull Racing,3.0,10.0,1.0,Finished,0 days 00:00:21.826000
+2025,9,Spanish Grand Prix,Barcelona,Spain,30,LAW,Liam Lawson,Racing Bulls,13.0,11.0,0.0,Finished,0 days 00:00:25.532000
+2025,9,Spanish Grand Prix,Barcelona,Spain,5,BOR,Gabriel Bortoleto,Kick Sauber,12.0,12.0,0.0,Finished,0 days 00:00:25.996000
+2025,9,Spanish Grand Prix,Barcelona,Spain,22,TSU,Yuki Tsunoda,Red Bull Racing,19.0,13.0,0.0,Finished,0 days 00:00:28.822000
+2025,9,Spanish Grand Prix,Barcelona,Spain,55,SAI,Carlos Sainz,Williams,17.0,14.0,0.0,Finished,0 days 00:00:29.309000
+2025,9,Spanish Grand Prix,Barcelona,Spain,43,COL,Franco Colapinto,Alpine,18.0,15.0,0.0,Finished,0 days 00:00:31.381000
+2025,9,Spanish Grand Prix,Barcelona,Spain,31,OCO,Esteban Ocon,Haas F1 Team,16.0,16.0,0.0,Finished,0 days 00:00:32.197000
+2025,9,Spanish Grand Prix,Barcelona,Spain,87,BEA,Oliver Bearman,Haas F1 Team,14.0,17.0,0.0,Finished,0 days 00:00:37.065000
+2025,9,Spanish Grand Prix,Barcelona,Spain,12,ANT,Kimi Antonelli,Mercedes,6.0,18.0,0.0,Retired,
+2025,9,Spanish Grand Prix,Barcelona,Spain,23,ALB,Alexander Albon,Williams,11.0,19.0,0.0,Retired,
+2025,10,Canadian Grand Prix,Montréal,Canada,63,RUS,George Russell,Mercedes,1.0,1.0,25.0,Finished,0 days 01:31:52.688000
+2025,10,Canadian Grand Prix,Montréal,Canada,1,VER,Max Verstappen,Red Bull Racing,2.0,2.0,18.0,Finished,0 days 00:00:00.228000
+2025,10,Canadian Grand Prix,Montréal,Canada,12,ANT,Kimi Antonelli,Mercedes,4.0,3.0,15.0,Finished,0 days 00:00:01.014000
+2025,10,Canadian Grand Prix,Montréal,Canada,81,PIA,Oscar Piastri,McLaren,3.0,4.0,12.0,Finished,0 days 00:00:02.109000
+2025,10,Canadian Grand Prix,Montréal,Canada,16,LEC,Charles Leclerc,Ferrari,8.0,5.0,10.0,Finished,0 days 00:00:03.442000
+2025,10,Canadian Grand Prix,Montréal,Canada,44,HAM,Lewis Hamilton,Ferrari,5.0,6.0,8.0,Finished,0 days 00:00:10.713000
+2025,10,Canadian Grand Prix,Montréal,Canada,14,ALO,Fernando Alonso,Aston Martin,6.0,7.0,6.0,Finished,0 days 00:00:10.972000
+2025,10,Canadian Grand Prix,Montréal,Canada,27,HUL,Nico Hulkenberg,Kick Sauber,11.0,8.0,4.0,Finished,0 days 00:00:15.364000
+2025,10,Canadian Grand Prix,Montréal,Canada,31,OCO,Esteban Ocon,Haas F1 Team,14.0,9.0,2.0,Lapped,0 days 00:00:01.473000
+2025,10,Canadian Grand Prix,Montréal,Canada,55,SAI,Carlos Sainz,Williams,16.0,10.0,1.0,Lapped,0 days 00:00:01.886000
+2025,10,Canadian Grand Prix,Montréal,Canada,87,BEA,Oliver Bearman,Haas F1 Team,13.0,11.0,0.0,Lapped,0 days 00:00:03.717000
+2025,10,Canadian Grand Prix,Montréal,Canada,22,TSU,Yuki Tsunoda,Red Bull Racing,18.0,12.0,0.0,Lapped,0 days 00:00:05.456000
+2025,10,Canadian Grand Prix,Montréal,Canada,43,COL,Franco Colapinto,Alpine,10.0,13.0,0.0,Lapped,0 days 00:00:07.018000
+2025,10,Canadian Grand Prix,Montréal,Canada,5,BOR,Gabriel Bortoleto,Kick Sauber,15.0,14.0,0.0,Lapped,0 days 00:00:07.879000
+2025,10,Canadian Grand Prix,Montréal,Canada,10,GAS,Pierre Gasly,Alpine,20.0,15.0,0.0,Lapped,0 days 00:00:07.950000
+2025,10,Canadian Grand Prix,Montréal,Canada,6,HAD,Isack Hadjar,Racing Bulls,12.0,16.0,0.0,Lapped,0 days 00:00:08.737000
+2025,10,Canadian Grand Prix,Montréal,Canada,18,STR,Lance Stroll,Aston Martin,17.0,17.0,0.0,Lapped,0 days 00:00:09.063000
+2025,10,Canadian Grand Prix,Montréal,Canada,4,NOR,Lando Norris,McLaren,7.0,18.0,0.0,Retired,
+2025,10,Canadian Grand Prix,Montréal,Canada,30,LAW,Liam Lawson,Racing Bulls,19.0,19.0,0.0,Retired,
+2025,10,Canadian Grand Prix,Montréal,Canada,23,ALB,Alexander Albon,Williams,9.0,20.0,0.0,Retired,
+2025,11,Austrian Grand Prix,Spielberg,Austria,4,NOR,Lando Norris,McLaren,1.0,1.0,25.0,Finished,0 days 01:23:47.693000
+2025,11,Austrian Grand Prix,Spielberg,Austria,81,PIA,Oscar Piastri,McLaren,3.0,2.0,18.0,Finished,0 days 00:00:02.695000
+2025,11,Austrian Grand Prix,Spielberg,Austria,16,LEC,Charles Leclerc,Ferrari,2.0,3.0,15.0,Finished,0 days 00:00:19.820000
+2025,11,Austrian Grand Prix,Spielberg,Austria,44,HAM,Lewis Hamilton,Ferrari,4.0,4.0,12.0,Finished,0 days 00:00:29.020000
+2025,11,Austrian Grand Prix,Spielberg,Austria,63,RUS,George Russell,Mercedes,5.0,5.0,10.0,Finished,0 days 00:01:02.396000
+2025,11,Austrian Grand Prix,Spielberg,Austria,30,LAW,Liam Lawson,Racing Bulls,6.0,6.0,8.0,Finished,0 days 00:01:07.754000
+2025,11,Austrian Grand Prix,Spielberg,Austria,14,ALO,Fernando Alonso,Aston Martin,11.0,7.0,6.0,Lapped,0 days 00:00:01.437000
+2025,11,Austrian Grand Prix,Spielberg,Austria,5,BOR,Gabriel Bortoleto,Kick Sauber,8.0,8.0,4.0,Lapped,0 days 00:00:01.952000
+2025,11,Austrian Grand Prix,Spielberg,Austria,27,HUL,Nico Hulkenberg,Kick Sauber,20.0,9.0,2.0,Lapped,0 days 00:00:07.720000
+2025,11,Austrian Grand Prix,Spielberg,Austria,31,OCO,Esteban Ocon,Haas F1 Team,17.0,10.0,1.0,Lapped,0 days 00:00:09.986000
+2025,11,Austrian Grand Prix,Spielberg,Austria,87,BEA,Oliver Bearman,Haas F1 Team,15.0,11.0,0.0,Lapped,0 days 00:00:24.854000
+2025,11,Austrian Grand Prix,Spielberg,Austria,6,HAD,Isack Hadjar,Racing Bulls,13.0,12.0,0.0,Lapped,0 days 00:00:27.957000
+2025,11,Austrian Grand Prix,Spielberg,Austria,10,GAS,Pierre Gasly,Alpine,10.0,13.0,0.0,Lapped,0 days 00:00:33.055000
+2025,11,Austrian Grand Prix,Spielberg,Austria,18,STR,Lance Stroll,Aston Martin,16.0,14.0,0.0,Lapped,0 days 00:00:34.462000
+2025,11,Austrian Grand Prix,Spielberg,Austria,43,COL,Franco Colapinto,Alpine,14.0,15.0,0.0,Lapped,0 days 00:00:42.692000
+2025,11,Austrian Grand Prix,Spielberg,Austria,22,TSU,Yuki Tsunoda,Red Bull Racing,18.0,16.0,0.0,Lapped,0 days 00:00:02.979000
+2025,11,Austrian Grand Prix,Spielberg,Austria,23,ALB,Alexander Albon,Williams,12.0,17.0,0.0,Retired,
+2025,11,Austrian Grand Prix,Spielberg,Austria,1,VER,Max Verstappen,Red Bull Racing,7.0,18.0,0.0,Retired,
+2025,11,Austrian Grand Prix,Spielberg,Austria,12,ANT,Kimi Antonelli,Mercedes,9.0,19.0,0.0,Retired,
+2025,11,Austrian Grand Prix,Spielberg,Austria,55,SAI,Carlos Sainz,Williams,19.0,20.0,0.0,Did not start,
+2025,12,British Grand Prix,Silverstone,United Kingdom,4,NOR,Lando Norris,McLaren,3.0,1.0,25.0,Finished,0 days 01:37:15.735000
+2025,12,British Grand Prix,Silverstone,United Kingdom,81,PIA,Oscar Piastri,McLaren,2.0,2.0,18.0,Finished,0 days 00:00:06.812000
+2025,12,British Grand Prix,Silverstone,United Kingdom,27,HUL,Nico Hulkenberg,Kick Sauber,19.0,3.0,15.0,Finished,0 days 00:00:34.742000
+2025,12,British Grand Prix,Silverstone,United Kingdom,44,HAM,Lewis Hamilton,Ferrari,5.0,4.0,12.0,Finished,0 days 00:00:39.812000
+2025,12,British Grand Prix,Silverstone,United Kingdom,1,VER,Max Verstappen,Red Bull Racing,1.0,5.0,10.0,Finished,0 days 00:00:56.781000
+2025,12,British Grand Prix,Silverstone,United Kingdom,10,GAS,Pierre Gasly,Alpine,8.0,6.0,8.0,Finished,0 days 00:00:59.857000
+2025,12,British Grand Prix,Silverstone,United Kingdom,18,STR,Lance Stroll,Aston Martin,17.0,7.0,6.0,Finished,0 days 00:01:00.603000
+2025,12,British Grand Prix,Silverstone,United Kingdom,23,ALB,Alexander Albon,Williams,13.0,8.0,4.0,Finished,0 days 00:01:04.135000
+2025,12,British Grand Prix,Silverstone,United Kingdom,14,ALO,Fernando Alonso,Aston Martin,7.0,9.0,2.0,Finished,0 days 00:01:05.858000
+2025,12,British Grand Prix,Silverstone,United Kingdom,63,RUS,George Russell,Mercedes,4.0,10.0,1.0,Finished,0 days 00:01:10.674000
+2025,12,British Grand Prix,Silverstone,United Kingdom,87,BEA,Oliver Bearman,Haas F1 Team,18.0,11.0,0.0,Finished,0 days 00:01:12.095000
+2025,12,British Grand Prix,Silverstone,United Kingdom,55,SAI,Carlos Sainz,Williams,9.0,12.0,0.0,Finished,0 days 00:01:16.592000
+2025,12,British Grand Prix,Silverstone,United Kingdom,31,OCO,Esteban Ocon,Haas F1 Team,14.0,13.0,0.0,Finished,0 days 00:01:17.301000
+2025,12,British Grand Prix,Silverstone,United Kingdom,16,LEC,Charles Leclerc,Ferrari,6.0,14.0,0.0,Finished,0 days 00:01:24.477000
+2025,12,British Grand Prix,Silverstone,United Kingdom,22,TSU,Yuki Tsunoda,Red Bull Racing,11.0,15.0,0.0,Lapped,0 days 00:00:32.250000
+2025,12,British Grand Prix,Silverstone,United Kingdom,12,ANT,Kimi Antonelli,Mercedes,10.0,16.0,0.0,Retired,
+2025,12,British Grand Prix,Silverstone,United Kingdom,6,HAD,Isack Hadjar,Racing Bulls,12.0,17.0,0.0,Retired,
+2025,12,British Grand Prix,Silverstone,United Kingdom,5,BOR,Gabriel Bortoleto,Kick Sauber,16.0,18.0,0.0,Retired,
+2025,12,British Grand Prix,Silverstone,United Kingdom,30,LAW,Liam Lawson,Racing Bulls,15.0,19.0,0.0,Retired,
+2025,12,British Grand Prix,Silverstone,United Kingdom,43,COL,Franco Colapinto,Alpine,20.0,20.0,0.0,Did not start,
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,81,PIA,Oscar Piastri,McLaren,2.0,1.0,25.0,Finished,0 days 01:25:22.601000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,4,NOR,Lando Norris,McLaren,1.0,2.0,18.0,Finished,0 days 00:00:03.415000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,16,LEC,Charles Leclerc,Ferrari,3.0,3.0,15.0,Finished,0 days 00:00:20.185000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,1,VER,Max Verstappen,Red Bull Racing,4.0,4.0,12.0,Finished,0 days 00:00:21.731000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,63,RUS,George Russell,Mercedes,6.0,5.0,10.0,Finished,0 days 00:00:34.863000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,23,ALB,Alexander Albon,Williams,5.0,6.0,8.0,Finished,0 days 00:00:39.926000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,44,HAM,Lewis Hamilton,Ferrari,18.0,7.0,6.0,Finished,0 days 00:00:40.679000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,30,LAW,Liam Lawson,Racing Bulls,9.0,8.0,4.0,Finished,0 days 00:00:52.033000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,5,BOR,Gabriel Bortoleto,Kick Sauber,10.0,9.0,2.0,Finished,0 days 00:00:56.434000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,10,GAS,Pierre Gasly,Alpine,13.0,10.0,1.0,Finished,0 days 00:01:12.714000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,87,BEA,Oliver Bearman,Haas F1 Team,12.0,11.0,0.0,Finished,0 days 00:01:13.145000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,27,HUL,Nico Hulkenberg,Kick Sauber,14.0,12.0,0.0,Finished,0 days 00:01:13.628000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,22,TSU,Yuki Tsunoda,Red Bull Racing,7.0,13.0,0.0,Finished,0 days 00:01:15.395000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,18,STR,Lance Stroll,Aston Martin,16.0,14.0,0.0,Finished,0 days 00:01:19.831000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,31,OCO,Esteban Ocon,Haas F1 Team,11.0,15.0,0.0,Finished,0 days 00:01:26.063000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,12,ANT,Kimi Antonelli,Mercedes,19.0,16.0,0.0,Finished,0 days 00:01:26.721000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,14,ALO,Fernando Alonso,Aston Martin,20.0,17.0,0.0,Finished,0 days 00:01:27.924000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,55,SAI,Carlos Sainz,Williams,17.0,18.0,0.0,Finished,0 days 00:01:32.024000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,43,COL,Franco Colapinto,Alpine,15.0,19.0,0.0,Finished,0 days 00:01:35.250000
+2025,13,Belgian Grand Prix,Spa-Francorchamps,Belgium,6,HAD,Isack Hadjar,Racing Bulls,8.0,20.0,0.0,Lapped,0 days 00:00:12.942000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,4,NOR,Lando Norris,McLaren,3.0,1.0,25.0,Finished,0 days 01:35:21.231000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,81,PIA,Oscar Piastri,McLaren,2.0,2.0,18.0,Finished,0 days 00:00:00.698000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,63,RUS,George Russell,Mercedes,4.0,3.0,15.0,Finished,0 days 00:00:21.916000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,16,LEC,Charles Leclerc,Ferrari,1.0,4.0,12.0,Finished,0 days 00:00:42.560000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,14,ALO,Fernando Alonso,Aston Martin,5.0,5.0,10.0,Finished,0 days 00:00:59.040000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,5,BOR,Gabriel Bortoleto,Kick Sauber,7.0,6.0,8.0,Finished,0 days 00:01:06.169000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,18,STR,Lance Stroll,Aston Martin,6.0,7.0,6.0,Finished,0 days 00:01:08.174000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,30,LAW,Liam Lawson,Racing Bulls,9.0,8.0,4.0,Finished,0 days 00:01:09.451000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,1,VER,Max Verstappen,Red Bull Racing,8.0,9.0,2.0,Finished,0 days 00:01:12.645000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,12,ANT,Kimi Antonelli,Mercedes,15.0,10.0,1.0,Lapped,0 days 00:00:07.649000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,6,HAD,Isack Hadjar,Racing Bulls,10.0,11.0,0.0,Lapped,0 days 00:00:08.500000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,44,HAM,Lewis Hamilton,Ferrari,12.0,12.0,0.0,Lapped,0 days 00:00:09.861000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,27,HUL,Nico Hulkenberg,Kick Sauber,18.0,13.0,0.0,Lapped,0 days 00:00:31.268000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,55,SAI,Carlos Sainz,Williams,13.0,14.0,0.0,Lapped,0 days 00:00:33.326000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,23,ALB,Alexander Albon,Williams,19.0,15.0,0.0,Lapped,0 days 00:00:38.111000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,31,OCO,Esteban Ocon,Haas F1 Team,17.0,16.0,0.0,Lapped,0 days 00:00:45.258000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,22,TSU,Yuki Tsunoda,Red Bull Racing,20.0,17.0,0.0,Lapped,0 days 00:00:46.943000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,43,COL,Franco Colapinto,Alpine,14.0,18.0,0.0,Lapped,0 days 00:00:47.370000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,10,GAS,Pierre Gasly,Alpine,16.0,19.0,0.0,Lapped,0 days 00:00:56.344000
+2025,14,Hungarian Grand Prix,Budapest,Hungary,87,BEA,Oliver Bearman,Haas F1 Team,11.0,20.0,0.0,Retired,
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,81,PIA,Oscar Piastri,McLaren,1.0,1.0,25.0,Finished,0 days 01:38:29.849000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,1,VER,Max Verstappen,Red Bull Racing,3.0,2.0,18.0,Finished,0 days 00:00:01.271000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,6,HAD,Isack Hadjar,Racing Bulls,4.0,3.0,15.0,Finished,0 days 00:00:03.233000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,63,RUS,George Russell,Mercedes,5.0,4.0,12.0,Finished,0 days 00:00:05.654000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,23,ALB,Alexander Albon,Williams,15.0,5.0,10.0,Finished,0 days 00:00:06.327000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,87,BEA,Oliver Bearman,Haas F1 Team,20.0,6.0,8.0,Finished,0 days 00:00:09.044000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,18,STR,Lance Stroll,Aston Martin,19.0,7.0,6.0,Finished,0 days 00:00:09.497000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,14,ALO,Fernando Alonso,Aston Martin,10.0,8.0,4.0,Finished,0 days 00:00:11.709000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,22,TSU,Yuki Tsunoda,Red Bull Racing,12.0,9.0,2.0,Finished,0 days 00:00:13.597000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,31,OCO,Esteban Ocon,Haas F1 Team,18.0,10.0,1.0,Finished,0 days 00:00:14.063000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,43,COL,Franco Colapinto,Alpine,16.0,11.0,0.0,Finished,0 days 00:00:14.511000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,30,LAW,Liam Lawson,Racing Bulls,8.0,12.0,0.0,Finished,0 days 00:00:17.063000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,55,SAI,Carlos Sainz,Williams,9.0,13.0,0.0,Finished,0 days 00:00:17.376000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,27,HUL,Nico Hulkenberg,Kick Sauber,17.0,14.0,0.0,Finished,0 days 00:00:19.725000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,5,BOR,Gabriel Bortoleto,Kick Sauber,13.0,15.0,0.0,Finished,0 days 00:00:21.565000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,12,ANT,Kimi Antonelli,Mercedes,11.0,16.0,0.0,Finished,0 days 00:00:22.029000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,10,GAS,Pierre Gasly,Alpine,14.0,17.0,0.0,Finished,0 days 00:00:23.629000
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,4,NOR,Lando Norris,McLaren,2.0,18.0,0.0,Retired,
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,16,LEC,Charles Leclerc,Ferrari,6.0,19.0,0.0,Retired,
+2025,15,Dutch Grand Prix,Zandvoort,Netherlands,44,HAM,Lewis Hamilton,Ferrari,7.0,20.0,0.0,Retired,
+2025,16,Italian Grand Prix,Monza,Italy,1,VER,Max Verstappen,Red Bull Racing,1.0,1.0,25.0,Finished,0 days 01:13:24.325000
+2025,16,Italian Grand Prix,Monza,Italy,4,NOR,Lando Norris,McLaren,2.0,2.0,18.0,Finished,0 days 00:00:19.207000
+2025,16,Italian Grand Prix,Monza,Italy,81,PIA,Oscar Piastri,McLaren,3.0,3.0,15.0,Finished,0 days 00:00:21.351000
+2025,16,Italian Grand Prix,Monza,Italy,16,LEC,Charles Leclerc,Ferrari,4.0,4.0,12.0,Finished,0 days 00:00:25.624000
+2025,16,Italian Grand Prix,Monza,Italy,63,RUS,George Russell,Mercedes,5.0,5.0,10.0,Finished,0 days 00:00:32.881000
+2025,16,Italian Grand Prix,Monza,Italy,44,HAM,Lewis Hamilton,Ferrari,10.0,6.0,8.0,Finished,0 days 00:00:37.449000
+2025,16,Italian Grand Prix,Monza,Italy,23,ALB,Alexander Albon,Williams,14.0,7.0,6.0,Finished,0 days 00:00:50.537000
+2025,16,Italian Grand Prix,Monza,Italy,5,BOR,Gabriel Bortoleto,Kick Sauber,7.0,8.0,4.0,Finished,0 days 00:00:58.484000
+2025,16,Italian Grand Prix,Monza,Italy,12,ANT,Kimi Antonelli,Mercedes,6.0,9.0,2.0,Finished,0 days 00:00:59.762000
+2025,16,Italian Grand Prix,Monza,Italy,6,HAD,Isack Hadjar,Racing Bulls,19.0,10.0,1.0,Finished,0 days 00:01:03.891000
+2025,16,Italian Grand Prix,Monza,Italy,55,SAI,Carlos Sainz,Williams,13.0,11.0,0.0,Finished,0 days 00:01:04.469000
+2025,16,Italian Grand Prix,Monza,Italy,87,BEA,Oliver Bearman,Haas F1 Team,11.0,12.0,0.0,Finished,0 days 00:01:19.288000
+2025,16,Italian Grand Prix,Monza,Italy,22,TSU,Yuki Tsunoda,Red Bull Racing,9.0,13.0,0.0,Finished,0 days 00:01:20.701000
+2025,16,Italian Grand Prix,Monza,Italy,30,LAW,Liam Lawson,Racing Bulls,18.0,14.0,0.0,Finished,0 days 00:01:22.351000
+2025,16,Italian Grand Prix,Monza,Italy,31,OCO,Esteban Ocon,Haas F1 Team,15.0,15.0,0.0,Lapped,0 days 00:00:02.135000
+2025,16,Italian Grand Prix,Monza,Italy,10,GAS,Pierre Gasly,Alpine,20.0,16.0,0.0,Lapped,0 days 00:00:05.837000
+2025,16,Italian Grand Prix,Monza,Italy,43,COL,Franco Colapinto,Alpine,17.0,17.0,0.0,Lapped,0 days 00:00:07.448000
+2025,16,Italian Grand Prix,Monza,Italy,18,STR,Lance Stroll,Aston Martin,16.0,18.0,0.0,Lapped,0 days 00:00:09.301000
+2025,16,Italian Grand Prix,Monza,Italy,14,ALO,Fernando Alonso,Aston Martin,8.0,19.0,0.0,Retired,
+2025,16,Italian Grand Prix,Monza,Italy,27,HUL,Nico Hulkenberg,Kick Sauber,12.0,20.0,0.0,Did not start,
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,1,VER,Max Verstappen,Red Bull Racing,1.0,1.0,25.0,Finished,0 days 01:33:26.408000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,63,RUS,George Russell,Mercedes,5.0,2.0,18.0,Finished,0 days 00:00:14.609000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,55,SAI,Carlos Sainz,Williams,2.0,3.0,15.0,Finished,0 days 00:00:19.199000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,12,ANT,Kimi Antonelli,Mercedes,4.0,4.0,12.0,Finished,0 days 00:00:21.760000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,30,LAW,Liam Lawson,Racing Bulls,3.0,5.0,10.0,Finished,0 days 00:00:33.290000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,22,TSU,Yuki Tsunoda,Red Bull Racing,6.0,6.0,8.0,Finished,0 days 00:00:33.808000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,4,NOR,Lando Norris,McLaren,7.0,7.0,6.0,Finished,0 days 00:00:34.227000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,44,HAM,Lewis Hamilton,Ferrari,12.0,8.0,4.0,Finished,0 days 00:00:36.310000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,16,LEC,Charles Leclerc,Ferrari,10.0,9.0,2.0,Finished,0 days 00:00:36.774000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,6,HAD,Isack Hadjar,Racing Bulls,8.0,10.0,1.0,Finished,0 days 00:00:38.982000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,5,BOR,Gabriel Bortoleto,Kick Sauber,13.0,11.0,0.0,Finished,0 days 00:01:07.606000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,87,BEA,Oliver Bearman,Haas F1 Team,15.0,12.0,0.0,Finished,0 days 00:01:08.262000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,23,ALB,Alexander Albon,Williams,19.0,13.0,0.0,Finished,0 days 00:01:12.870000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,31,OCO,Esteban Ocon,Haas F1 Team,20.0,14.0,0.0,Finished,0 days 00:01:17.580000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,14,ALO,Fernando Alonso,Aston Martin,11.0,15.0,0.0,Finished,0 days 00:01:18.707000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,27,HUL,Nico Hulkenberg,Kick Sauber,17.0,16.0,0.0,Finished,0 days 00:01:20.237000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,18,STR,Lance Stroll,Aston Martin,14.0,17.0,0.0,Finished,0 days 00:01:36.392000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,10,GAS,Pierre Gasly,Alpine,18.0,18.0,0.0,Lapped,0 days 00:00:03.865000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,43,COL,Franco Colapinto,Alpine,16.0,19.0,0.0,Lapped,0 days 00:00:06.325000
+2025,17,Azerbaijan Grand Prix,Baku,Azerbaijan,81,PIA,Oscar Piastri,McLaren,9.0,20.0,0.0,Retired,
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,63,RUS,George Russell,Mercedes,1.0,1.0,25.0,Finished,0 days 01:40:22.367000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,1,VER,Max Verstappen,Red Bull Racing,2.0,2.0,18.0,Finished,0 days 00:00:05.430000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,4,NOR,Lando Norris,McLaren,5.0,3.0,15.0,Finished,0 days 00:00:06.066000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,81,PIA,Oscar Piastri,McLaren,3.0,4.0,12.0,Finished,0 days 00:00:08.146000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,12,ANT,Kimi Antonelli,Mercedes,4.0,5.0,10.0,Finished,0 days 00:00:33.681000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,16,LEC,Charles Leclerc,Ferrari,7.0,6.0,8.0,Finished,0 days 00:00:45.996000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,14,ALO,Fernando Alonso,Aston Martin,10.0,7.0,6.0,Finished,0 days 00:01:20.667000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,44,HAM,Lewis Hamilton,Ferrari,6.0,8.0,4.0,Finished,0 days 00:01:25.251000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,87,BEA,Oliver Bearman,Haas F1 Team,9.0,9.0,2.0,Finished,0 days 00:01:33.527000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,55,SAI,Carlos Sainz,Williams,18.0,10.0,1.0,Lapped,0 days 00:00:10.754000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,6,HAD,Isack Hadjar,Racing Bulls,8.0,11.0,0.0,Lapped,0 days 00:00:17.335000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,22,TSU,Yuki Tsunoda,Red Bull Racing,13.0,12.0,0.0,Lapped,0 days 00:00:19.269000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,18,STR,Lance Stroll,Aston Martin,15.0,13.0,0.0,Lapped,0 days 00:00:24.490000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,23,ALB,Alexander Albon,Williams,20.0,14.0,0.0,Lapped,0 days 00:00:25.320000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,30,LAW,Liam Lawson,Racing Bulls,12.0,15.0,0.0,Lapped,0 days 00:00:27.145000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,43,COL,Franco Colapinto,Alpine,16.0,16.0,0.0,Lapped,0 days 00:00:42.890000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,5,BOR,Gabriel Bortoleto,Kick Sauber,14.0,17.0,0.0,Lapped,0 days 00:00:46.753000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,31,OCO,Esteban Ocon,Haas F1 Team,17.0,18.0,0.0,Lapped,0 days 00:00:47.133000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,10,GAS,Pierre Gasly,Alpine,19.0,19.0,0.0,Lapped,0 days 00:00:47.461000
+2025,18,Singapore Grand Prix,Marina Bay,Singapore,27,HUL,Nico Hulkenberg,Kick Sauber,11.0,20.0,0.0,Lapped,0 days 00:00:49.040000
+2025,19,United States Grand Prix,Austin,United States,1,VER,Max Verstappen,Red Bull Racing,1.0,1.0,25.0,Finished,0 days 01:34:00.161000
+2025,19,United States Grand Prix,Austin,United States,4,NOR,Lando Norris,McLaren,2.0,2.0,18.0,Finished,0 days 00:00:07.959000
+2025,19,United States Grand Prix,Austin,United States,16,LEC,Charles Leclerc,Ferrari,3.0,3.0,15.0,Finished,0 days 00:00:15.373000
+2025,19,United States Grand Prix,Austin,United States,44,HAM,Lewis Hamilton,Ferrari,5.0,4.0,12.0,Finished,0 days 00:00:28.536000
+2025,19,United States Grand Prix,Austin,United States,81,PIA,Oscar Piastri,McLaren,6.0,5.0,10.0,Finished,0 days 00:00:29.678000
+2025,19,United States Grand Prix,Austin,United States,63,RUS,George Russell,Mercedes,4.0,6.0,8.0,Finished,0 days 00:00:33.456000
+2025,19,United States Grand Prix,Austin,United States,22,TSU,Yuki Tsunoda,Red Bull Racing,13.0,7.0,6.0,Finished,0 days 00:00:52.714000
+2025,19,United States Grand Prix,Austin,United States,27,HUL,Nico Hulkenberg,Kick Sauber,11.0,8.0,4.0,Finished,0 days 00:00:57.249000
+2025,19,United States Grand Prix,Austin,United States,87,BEA,Oliver Bearman,Haas F1 Team,8.0,9.0,2.0,Finished,0 days 00:01:04.722000
+2025,19,United States Grand Prix,Austin,United States,14,ALO,Fernando Alonso,Aston Martin,10.0,10.0,1.0,Finished,0 days 00:01:10.001000
+2025,19,United States Grand Prix,Austin,United States,30,LAW,Liam Lawson,Racing Bulls,12.0,11.0,0.0,Finished,0 days 00:01:13.209000
+2025,19,United States Grand Prix,Austin,United States,18,STR,Lance Stroll,Aston Martin,19.0,12.0,0.0,Finished,0 days 00:01:14.778000
+2025,19,United States Grand Prix,Austin,United States,12,ANT,Kimi Antonelli,Mercedes,7.0,13.0,0.0,Finished,0 days 00:01:15.746000
+2025,19,United States Grand Prix,Austin,United States,23,ALB,Alexander Albon,Williams,18.0,14.0,0.0,Finished,0 days 00:01:20
+2025,19,United States Grand Prix,Austin,United States,31,OCO,Esteban Ocon,Haas F1 Team,17.0,15.0,0.0,Finished,0 days 00:01:23.043000
+2025,19,United States Grand Prix,Austin,United States,6,HAD,Isack Hadjar,Racing Bulls,20.0,16.0,0.0,Finished,0 days 00:01:32.807000
+2025,19,United States Grand Prix,Austin,United States,43,COL,Franco Colapinto,Alpine,15.0,17.0,0.0,Lapped,0 days 00:00:02.307000
+2025,19,United States Grand Prix,Austin,United States,5,BOR,Gabriel Bortoleto,Kick Sauber,16.0,18.0,0.0,Lapped,0 days 00:00:03.557000
+2025,19,United States Grand Prix,Austin,United States,10,GAS,Pierre Gasly,Alpine,14.0,19.0,0.0,Lapped,0 days 00:00:06.155000
+2025,19,United States Grand Prix,Austin,United States,55,SAI,Carlos Sainz,Williams,9.0,20.0,0.0,Retired,
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,4,NOR,Lando Norris,McLaren,1.0,1.0,25.0,Finished,0 days 01:37:58.574000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,16,LEC,Charles Leclerc,Ferrari,2.0,2.0,18.0,Finished,0 days 00:00:30.324000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,1,VER,Max Verstappen,Red Bull Racing,5.0,3.0,15.0,Finished,0 days 00:00:31.049000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,87,BEA,Oliver Bearman,Haas F1 Team,9.0,4.0,12.0,Finished,0 days 00:00:40.955000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,81,PIA,Oscar Piastri,McLaren,7.0,5.0,10.0,Finished,0 days 00:00:42.065000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,12,ANT,Kimi Antonelli,Mercedes,6.0,6.0,8.0,Finished,0 days 00:00:47.837000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,63,RUS,George Russell,Mercedes,4.0,7.0,6.0,Finished,0 days 00:00:50.287000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,44,HAM,Lewis Hamilton,Ferrari,3.0,8.0,4.0,Finished,0 days 00:00:56.446000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,31,OCO,Esteban Ocon,Haas F1 Team,11.0,9.0,2.0,Finished,0 days 00:01:15.464000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,5,BOR,Gabriel Bortoleto,Kick Sauber,16.0,10.0,1.0,Finished,0 days 00:01:16.863000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,22,TSU,Yuki Tsunoda,Red Bull Racing,10.0,11.0,0.0,Finished,0 days 00:01:19.048000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,23,ALB,Alexander Albon,Williams,17.0,12.0,0.0,Lapped,0 days 00:00:02.450000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,6,HAD,Isack Hadjar,Racing Bulls,8.0,13.0,0.0,Lapped,0 days 00:00:06.656000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,18,STR,Lance Stroll,Aston Martin,19.0,14.0,0.0,Lapped,0 days 00:00:07.035000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,10,GAS,Pierre Gasly,Alpine,18.0,15.0,0.0,Lapped,0 days 00:00:44.080000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,43,COL,Franco Colapinto,Alpine,20.0,16.0,0.0,Lapped,0 days 00:00:44.376000
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,55,SAI,Carlos Sainz,Williams,12.0,17.0,0.0,Retired,
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,14,ALO,Fernando Alonso,Aston Martin,14.0,18.0,0.0,Retired,
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,27,HUL,Nico Hulkenberg,Kick Sauber,13.0,19.0,0.0,Retired,
+2025,20,Mexico City Grand Prix,Mexico City,Mexico,30,LAW,Liam Lawson,Racing Bulls,15.0,20.0,0.0,Retired,
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,4,NOR,Lando Norris,McLaren,1.0,1.0,25.0,Finished,0 days 01:32:01.596000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,12,ANT,Kimi Antonelli,Mercedes,2.0,2.0,18.0,Finished,0 days 00:00:10.388000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,1,VER,Max Verstappen,Red Bull Racing,19.0,3.0,15.0,Finished,0 days 00:00:10.750000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,63,RUS,George Russell,Mercedes,6.0,4.0,12.0,Finished,0 days 00:00:15.267000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,81,PIA,Oscar Piastri,McLaren,4.0,5.0,10.0,Finished,0 days 00:00:15.749000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,87,BEA,Oliver Bearman,Haas F1 Team,8.0,6.0,8.0,Finished,0 days 00:00:29.630000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,30,LAW,Liam Lawson,Racing Bulls,7.0,7.0,6.0,Finished,0 days 00:00:52.642000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,6,HAD,Isack Hadjar,Racing Bulls,5.0,8.0,4.0,Finished,0 days 00:00:52.873000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,27,HUL,Nico Hulkenberg,Kick Sauber,10.0,9.0,2.0,Finished,0 days 00:00:53.324000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,10,GAS,Pierre Gasly,Alpine,9.0,10.0,1.0,Finished,0 days 00:00:53.914000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,23,ALB,Alexander Albon,Williams,12.0,11.0,0.0,Finished,0 days 00:00:54.184000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,31,OCO,Esteban Ocon,Haas F1 Team,20.0,12.0,0.0,Finished,0 days 00:00:54.696000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,55,SAI,Carlos Sainz,Williams,15.0,13.0,0.0,Finished,0 days 00:00:55.420000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,14,ALO,Fernando Alonso,Aston Martin,11.0,14.0,0.0,Finished,0 days 00:00:55.766000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,43,COL,Franco Colapinto,Alpine,16.0,15.0,0.0,Finished,0 days 00:00:57.777000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,18,STR,Lance Stroll,Aston Martin,14.0,16.0,0.0,Finished,0 days 00:00:58.247000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,22,TSU,Yuki Tsunoda,Red Bull Racing,17.0,17.0,0.0,Finished,0 days 00:01:09.176000
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,44,HAM,Lewis Hamilton,Ferrari,13.0,18.0,0.0,Retired,
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,16,LEC,Charles Leclerc,Ferrari,3.0,19.0,0.0,Retired,
+2025,21,São Paulo Grand Prix,São Paulo,Brazil,5,BOR,Gabriel Bortoleto,Kick Sauber,18.0,20.0,0.0,Retired,
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,1,VER,Max Verstappen,Red Bull Racing,2.0,1.0,25.0,Finished,0 days 01:21:08.429000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,63,RUS,George Russell,Mercedes,4.0,2.0,18.0,Finished,0 days 00:00:23.546000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,12,ANT,Kimi Antonelli,Mercedes,17.0,3.0,15.0,Finished,0 days 00:00:30.488000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,16,LEC,Charles Leclerc,Ferrari,9.0,4.0,12.0,Finished,0 days 00:00:30.678000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,55,SAI,Carlos Sainz,Williams,3.0,5.0,10.0,Finished,0 days 00:00:34.924000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,6,HAD,Isack Hadjar,Racing Bulls,8.0,6.0,8.0,Finished,0 days 00:00:45.257000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,27,HUL,Nico Hulkenberg,Kick Sauber,11.0,7.0,6.0,Finished,0 days 00:00:51.134000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,44,HAM,Lewis Hamilton,Ferrari,19.0,8.0,4.0,Finished,0 days 00:00:59.369000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,31,OCO,Esteban Ocon,Haas F1 Team,13.0,9.0,2.0,Finished,0 days 00:01:00.635000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,87,BEA,Oliver Bearman,Haas F1 Team,14.0,10.0,1.0,Finished,0 days 00:01:10.549000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,14,ALO,Fernando Alonso,Aston Martin,7.0,11.0,0.0,Finished,0 days 00:01:25.308000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,22,TSU,Yuki Tsunoda,Red Bull Racing,20.0,12.0,0.0,Finished,0 days 00:01:26.974000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,10,GAS,Pierre Gasly,Alpine,10.0,13.0,0.0,Finished,0 days 00:01:31.702000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,30,LAW,Liam Lawson,Racing Bulls,6.0,14.0,0.0,Lapped,0 days 00:00:03.291000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,43,COL,Franco Colapinto,Alpine,15.0,15.0,0.0,Lapped,0 days 00:00:10.459000
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,23,ALB,Alexander Albon,Williams,16.0,16.0,0.0,Retired,
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,5,BOR,Gabriel Bortoleto,Kick Sauber,18.0,17.0,0.0,Retired,
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,18,STR,Lance Stroll,Aston Martin,12.0,18.0,0.0,Retired,
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,4,NOR,Lando Norris,McLaren,1.0,19.0,0.0,Disqualified,
+2025,22,Las Vegas Grand Prix,Las Vegas,United States,81,PIA,Oscar Piastri,McLaren,5.0,20.0,0.0,Disqualified,
+2025,23,Qatar Grand Prix,Lusail,Qatar,1,VER,Max Verstappen,Red Bull Racing,3.0,1.0,25.0,Finished,0 days 01:24:38.241000
+2025,23,Qatar Grand Prix,Lusail,Qatar,81,PIA,Oscar Piastri,McLaren,1.0,2.0,18.0,Finished,0 days 00:00:07.995000
+2025,23,Qatar Grand Prix,Lusail,Qatar,55,SAI,Carlos Sainz,Williams,7.0,3.0,15.0,Finished,0 days 00:00:22.665000
+2025,23,Qatar Grand Prix,Lusail,Qatar,4,NOR,Lando Norris,McLaren,2.0,4.0,12.0,Finished,0 days 00:00:23.315000
+2025,23,Qatar Grand Prix,Lusail,Qatar,12,ANT,Kimi Antonelli,Mercedes,5.0,5.0,10.0,Finished,0 days 00:00:28.317000
+2025,23,Qatar Grand Prix,Lusail,Qatar,63,RUS,George Russell,Mercedes,4.0,6.0,8.0,Finished,0 days 00:00:48.599000
+2025,23,Qatar Grand Prix,Lusail,Qatar,14,ALO,Fernando Alonso,Aston Martin,8.0,7.0,6.0,Finished,0 days 00:00:54.045000
+2025,23,Qatar Grand Prix,Lusail,Qatar,16,LEC,Charles Leclerc,Ferrari,10.0,8.0,4.0,Finished,0 days 00:00:56.785000
+2025,23,Qatar Grand Prix,Lusail,Qatar,30,LAW,Liam Lawson,Racing Bulls,12.0,9.0,2.0,Finished,0 days 00:01:00.073000
+2025,23,Qatar Grand Prix,Lusail,Qatar,22,TSU,Yuki Tsunoda,Red Bull Racing,15.0,10.0,1.0,Finished,0 days 00:01:01.770000
+2025,23,Qatar Grand Prix,Lusail,Qatar,23,ALB,Alexander Albon,Williams,14.0,11.0,0.0,Finished,0 days 00:01:06.931000
+2025,23,Qatar Grand Prix,Lusail,Qatar,44,HAM,Lewis Hamilton,Ferrari,17.0,12.0,0.0,Finished,0 days 00:01:17.730000
+2025,23,Qatar Grand Prix,Lusail,Qatar,5,BOR,Gabriel Bortoleto,Kick Sauber,19.0,13.0,0.0,Finished,0 days 00:01:24.812000
+2025,23,Qatar Grand Prix,Lusail,Qatar,43,COL,Franco Colapinto,Alpine,20.0,14.0,0.0,Lapped,0 days 00:00:03.283000
+2025,23,Qatar Grand Prix,Lusail,Qatar,31,OCO,Esteban Ocon,Haas F1 Team,16.0,15.0,0.0,Lapped,0 days 00:00:04.253000
+2025,23,Qatar Grand Prix,Lusail,Qatar,10,GAS,Pierre Gasly,Alpine,9.0,16.0,0.0,Lapped,0 days 00:00:04.941000
+2025,23,Qatar Grand Prix,Lusail,Qatar,18,STR,Lance Stroll,Aston Martin,18.0,17.0,0.0,Retired,
+2025,23,Qatar Grand Prix,Lusail,Qatar,6,HAD,Isack Hadjar,Racing Bulls,6.0,18.0,0.0,Retired,
+2025,23,Qatar Grand Prix,Lusail,Qatar,87,BEA,Oliver Bearman,Haas F1 Team,13.0,19.0,0.0,Retired,
+2025,23,Qatar Grand Prix,Lusail,Qatar,27,HUL,Nico Hulkenberg,Kick Sauber,11.0,20.0,0.0,Retired,
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,1,VER,Max Verstappen,Red Bull Racing,1.0,1.0,25.0,Finished,0 days 01:26:07.469000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,81,PIA,Oscar Piastri,McLaren,3.0,2.0,18.0,Finished,0 days 00:00:12.594000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,4,NOR,Lando Norris,McLaren,2.0,3.0,15.0,Finished,0 days 00:00:16.572000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,16,LEC,Charles Leclerc,Ferrari,5.0,4.0,12.0,Finished,0 days 00:00:23.279000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,63,RUS,George Russell,Mercedes,4.0,5.0,10.0,Finished,0 days 00:00:48.563000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,14,ALO,Fernando Alonso,Aston Martin,6.0,6.0,8.0,Finished,0 days 00:01:07.562000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,31,OCO,Esteban Ocon,Haas F1 Team,8.0,7.0,6.0,Finished,0 days 00:01:09.876000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,44,HAM,Lewis Hamilton,Ferrari,16.0,8.0,4.0,Finished,0 days 00:01:12.670000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,27,HUL,Nico Hulkenberg,Kick Sauber,18.0,9.0,2.0,Finished,0 days 00:01:19.014000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,18,STR,Lance Stroll,Aston Martin,15.0,10.0,1.0,Finished,0 days 00:01:19.523000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,5,BOR,Gabriel Bortoleto,Kick Sauber,7.0,11.0,0.0,Finished,0 days 00:01:21.043000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,87,BEA,Oliver Bearman,Haas F1 Team,11.0,12.0,0.0,Finished,0 days 00:01:21.166000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,55,SAI,Carlos Sainz,Williams,12.0,13.0,0.0,Finished,0 days 00:01:22.158000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,22,TSU,Yuki Tsunoda,Red Bull Racing,10.0,14.0,0.0,Finished,0 days 00:01:23.794000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,12,ANT,Kimi Antonelli,Mercedes,14.0,15.0,0.0,Finished,0 days 00:01:24.399000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,23,ALB,Alexander Albon,Williams,17.0,16.0,0.0,Finished,0 days 00:01:30.327000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,6,HAD,Isack Hadjar,Racing Bulls,9.0,17.0,0.0,Lapped,0 days 00:00:01.327000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,30,LAW,Liam Lawson,Racing Bulls,13.0,18.0,0.0,Lapped,0 days 00:00:04.659000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,10,GAS,Pierre Gasly,Alpine,19.0,19.0,0.0,Lapped,0 days 00:00:11.908000
+2025,24,Abu Dhabi Grand Prix,Yas Island,United Arab Emirates,43,COL,Franco Colapinto,Alpine,20.0,20.0,0.0,Lapped,0 days 00:00:14.003000

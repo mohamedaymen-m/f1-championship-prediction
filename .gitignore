@@ -1,0 +1,16 @@
+# Jamais publie : contexte de travail prive
+CLAUDE.md
+
+# Jamais publie : caches et sauvegardes (plus d'un Go)
+f1_cache/
+archives/
+.venv/
+__pycache__/
+*.pyc
+
+# Fichiers de travail
+data/*.partiel.csv
+figures_*/
+
+# Tests
+.pytest_cache/

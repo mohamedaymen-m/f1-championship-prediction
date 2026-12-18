@@ -1,0 +1,19 @@
+# Versions figees sur celles qui ont reellement produit les chiffres publies
+# (Python 3.11.9, Windows, 17/12/2026). Sans epinglage, XGBoost
+# construit ses arbres differemment d'une version a l'autre MEME a graine egale,
+# et les chiffres du README deviennent irreproductibles.
+
+pandas==3.1.2
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+xgboost==3.2.0
+shap==0.51.0
+matplotlib==3.11.2
+fastf1==3.10.0
+
+# scipy etait manquant jusqu'au 17/12/2026 alors que variantes_modele.py
+# l'importe (scipy.stats.rankdata) : le depot ne s'installait pas proprement.
+
+# Tests (tests/test_controles.py). Non necessaire pour produire les chiffres.
+pytest==9.2.0

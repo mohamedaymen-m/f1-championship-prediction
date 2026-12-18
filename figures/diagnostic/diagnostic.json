@@ -1,0 +1,102 @@
+{
+ "cas": 20,
+ "modele_juste": 13,
+ "naif_juste": 14,
+ "meme_nom_que_le_naif": 18,
+ "meme_nom_en_cours_de_saison": 15,
+ "cas_en_cours_de_saison": 15,
+ "brier_modele": 0.2959,
+ "brier_naif": 0.3,
+ "brier_du_je_ne_sais_pas_50pct": 0.25,
+ "par_moment": {
+  "0": {
+   "modele_juste": 2,
+   "naif_juste": 3,
+   "brier_modele": 0.5098,
+   "brier_naif": 0.4
+  },
+  "6": {
+   "modele_juste": 4,
+   "naif_juste": 4,
+   "brier_modele": 0.287,
+   "brier_naif": 0.2
+  },
+  "12": {
+   "modele_juste": 3,
+   "naif_juste": 3,
+   "brier_modele": 0.2431,
+   "brier_naif": 0.4
+  },
+  "18": {
+   "modele_juste": 4,
+   "naif_juste": 4,
+   "brier_modele": 0.1438,
+   "brier_naif": 0.2
+  }
+ },
+ "ecart_titre": {
+  "2021": {
+   "champion": "VER",
+   "points": 395.5,
+   "dauphin": "HAM",
+   "points_dauphin": 387.5,
+   "ecart": 8.0
+  },
+  "2022": {
+   "champion": "VER",
+   "points": 454.0,
+   "dauphin": "LEC",
+   "points_dauphin": 308.0,
+   "ecart": 146.0
+  },
+  "2023": {
+   "champion": "VER",
+   "points": 575.0,
+   "dauphin": "PER",
+   "points_dauphin": 285.0,
+   "ecart": 290.0
+  },
+  "2024": {
+   "champion": "VER",
+   "points": 437.0,
+   "dauphin": "NOR",
+   "points_dauphin": 374.0,
+   "ecart": 63.0
+  },
+  "2025": {
+   "champion": "NOR",
+   "points": 423.0,
+   "dauphin": "VER",
+   "points_dauphin": 421.0,
+   "ecart": 2.0
+  }
+ },
+ "calibration": [
+  {
+   "tranche": "moins de 50 %",
+   "annonce": 0.4097,
+   "juste": 0.6667,
+   "n": 6
+  },
+  {
+   "tranche": "de 50 a 70 %",
+   "annonce": 0.54,
+   "juste": 0.3333,
+   "n": 3
+  },
+  {
+   "tranche": "de 70 a 90 %",
+   "annonce": 0.7527,
+   "juste": 0.5714,
+   "n": 7
+  },
+  {
+   "tranche": "plus de 90 %",
+   "annonce": 0.983,
+   "juste": 1.0,
+   "n": 4
+  }
+ ],
+ "podium_auc_2025": 0.9521,
+ "podium_auc_2025_grille": 0.9304
+}

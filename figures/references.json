@@ -1,0 +1,448 @@
+{
+  "saisons_de_decision": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "variables_simples": [
+    "GridPosition",
+    "gap_to_pole_pct",
+    "points_norm_rk"
+  ],
+  "par_saison": [
+    {
+      "saison": 2021,
+      "variante": "grille seule",
+      "auc": 0.9033227719554796,
+      "average_precision": 0.6447457409008058,
+      "podiums_found": 46,
+      "podiums_total": 66
+    },
+    {
+      "saison": 2021,
+      "variante": "XGBoost",
+      "auc": 0.9417499390689739,
+      "average_precision": 0.6830588965116673,
+      "podiums_found": 46,
+      "podiums_total": 66,
+      "log_loss": 0.22392579913139343,
+      "brier": 0.06854959577322006,
+      "probabilities_per_race": 3.1100456714630127
+    },
+    {
+      "saison": 2021,
+      "variante": "XGBoost normalisé par course",
+      "auc": 0.9431310423267528,
+      "average_precision": 0.7212331327858537,
+      "podiums_found": 46,
+      "podiums_total": 66,
+      "log_loss": 0.22221553325653076,
+      "brier": 0.06790313869714737,
+      "probabilities_per_race": 3.0
+    },
+    {
+      "saison": 2021,
+      "variante": "logistique 11 variables",
+      "auc": 0.9274108375985051,
+      "average_precision": 0.711413259792998,
+      "podiums_found": 46,
+      "podiums_total": 66,
+      "log_loss": 0.23434271467860218,
+      "brier": 0.07175495904008045,
+      "probabilities_per_race": 2.9149607073323893
+    },
+    {
+      "saison": 2021,
+      "variante": "logistique 11 variables (+ année de validation)",
+      "auc": 0.9265171825493541,
+      "average_precision": 0.6985558230031986,
+      "podiums_found": 45,
+      "podiums_total": 66,
+      "log_loss": 0.23431974422342766,
+      "brier": 0.07089758597533789,
+      "probabilities_per_race": 3.1196167334632903
+    },
+    {
+      "saison": 2021,
+      "variante": "logistique 3 variables",
+      "auc": 0.9263343894711187,
+      "average_precision": 0.7190958027448343,
+      "podiums_found": 46,
+      "podiums_total": 66,
+      "log_loss": 0.23539879965557398,
+      "brier": 0.07170724172902929,
+      "probabilities_per_race": 3.030038106895022
+    },
+    {
+      "saison": 2022,
+      "variante": "grille seule",
+      "auc": 0.9189617353156226,
+      "average_precision": 0.6156465669233053,
+      "podiums_found": 42,
+      "podiums_total": 66
+    },
+    {
+      "saison": 2022,
+      "variante": "XGBoost",
+      "auc": 0.9303761475343245,
+      "average_precision": 0.6291962580586016,
+      "podiums_found": 40,
+      "podiums_total": 66,
+      "log_loss": 0.23739467561244965,
+      "brier": 0.07755468040704727,
+      "probabilities_per_race": 2.8506569862365723
+    },
+    {
+      "saison": 2022,
+      "variante": "XGBoost normalisé par course",
+      "auc": 0.9322446990007313,
+      "average_precision": 0.633946763103563,
+      "podiums_found": 40,
+      "podiums_total": 66,
+      "log_loss": 0.23543430864810944,
+      "brier": 0.07624135911464691,
+      "probabilities_per_race": 3.0
+    },
+    {
+      "saison": 2022,
+      "variante": "logistique 11 variables",
+      "auc": 0.9426842148021772,
+      "average_precision": 0.6813205592973505,
+      "podiums_found": 42,
+      "podiums_total": 66,
+      "log_loss": 0.2122595410743242,
+      "brier": 0.06966354828076443,
+      "probabilities_per_race": 3.1564840319864826
+    },
+    {
+      "saison": 2022,
+      "variante": "logistique 11 variables (+ année de validation)",
+      "auc": 0.9426842148021772,
+      "average_precision": 0.676542651579543,
+      "podiums_found": 41,
+      "podiums_total": 66,
+      "log_loss": 0.21117004140460408,
+      "brier": 0.0698963566808074,
+      "probabilities_per_race": 3.0712507717976347
+    },
+    {
+      "saison": 2022,
+      "variante": "logistique 3 variables",
+      "auc": 0.9382362498984483,
+      "average_precision": 0.6801524737398206,
+      "podiums_found": 40,
+      "podiums_total": 66,
+      "log_loss": 0.219410333524332,
+      "brier": 0.07177203649416257,
+      "probabilities_per_race": 2.958334050822887
+    },
+    {
+      "saison": 2023,
+      "variante": "grille seule",
+      "auc": 0.899016979445934,
+      "average_precision": 0.6710895853457837,
+      "podiums_found": 42,
+      "podiums_total": 66
+    },
+    {
+      "saison": 2023,
+      "variante": "XGBoost",
+      "auc": 0.9360630433016492,
+      "average_precision": 0.7556055844570666,
+      "podiums_found": 41,
+      "podiums_total": 66,
+      "log_loss": 0.22118914127349854,
+      "brier": 0.06831633299589157,
+      "probabilities_per_race": 3.1884803771972656
+    },
+    {
+      "saison": 2023,
+      "variante": "XGBoost normalisé par course",
+      "auc": 0.936916077666748,
+      "average_precision": 0.7578981427606966,
+      "podiums_found": 41,
+      "podiums_total": 66,
+      "log_loss": 0.22106367349624634,
+      "brier": 0.06858669966459274,
+      "probabilities_per_race": 3.0
+    },
+    {
+      "saison": 2023,
+      "variante": "logistique 11 variables",
+      "auc": 0.9232675278251685,
+      "average_precision": 0.728186017665941,
+      "podiums_found": 40,
+      "podiums_total": 66,
+      "log_loss": 0.23470722150258908,
+      "brier": 0.0736692257332109,
+      "probabilities_per_race": 2.987989929586476
+    },
+    {
+      "saison": 2023,
+      "variante": "logistique 11 variables (+ année de validation)",
+      "auc": 0.9255016654480461,
+      "average_precision": 0.7332260101663169,
+      "podiums_found": 40,
+      "podiums_total": 66,
+      "log_loss": 0.2328405125007955,
+      "brier": 0.07335727559086486,
+      "probabilities_per_race": 2.9224959757216054
+    },
+    {
+      "saison": 2023,
+      "variante": "logistique 3 variables",
+      "auc": 0.924851734503209,
+      "average_precision": 0.743748230981523,
+      "podiums_found": 40,
+      "podiums_total": 66,
+      "log_loss": 0.23293792933488644,
+      "brier": 0.07161798688948262,
+      "probabilities_per_race": 2.8865168330472213
+    },
+    {
+      "saison": 2024,
+      "variante": "grille seule",
+      "auc": 0.9205569205569205,
+      "average_precision": 0.6572809676145912,
+      "podiums_found": 48,
+      "podiums_total": 72
+    },
+    {
+      "saison": 2024,
+      "variante": "XGBoost",
+      "auc": 0.935947310947311,
+      "average_precision": 0.66762575101024,
+      "podiums_found": 47,
+      "podiums_total": 72,
+      "log_loss": 0.22144882380962372,
+      "brier": 0.07031476497650146,
+      "probabilities_per_race": 3.097759246826172
+    },
+    {
+      "saison": 2024,
+      "variante": "XGBoost normalisé par course",
+      "auc": 0.9372781872781873,
+      "average_precision": 0.6413460122797954,
+      "podiums_found": 47,
+      "podiums_total": 72,
+      "log_loss": 0.25099533796310425,
+      "brier": 0.07157287746667862,
+      "probabilities_per_race": 2.995887517929077
+    },
+    {
+      "saison": 2024,
+      "variante": "logistique 11 variables",
+      "auc": 0.9291905541905542,
+      "average_precision": 0.6972528695106617,
+      "podiums_found": 50,
+      "podiums_total": 72,
+      "log_loss": 0.23380063847573918,
+      "brier": 0.0697010299382232,
+      "probabilities_per_race": 3.3378332498423755
+    },
+    {
+      "saison": 2024,
+      "variante": "logistique 11 variables (+ année de validation)",
+      "auc": 0.9309309309309309,
+      "average_precision": 0.7022935062144299,
+      "podiums_found": 50,
+      "podiums_total": 72,
+      "log_loss": 0.23214362933253305,
+      "brier": 0.06924917677437312,
+      "probabilities_per_race": 3.323613185151748
+    },
+    {
+      "saison": 2024,
+      "variante": "logistique 3 variables",
+      "auc": 0.9219048594048594,
+      "average_precision": 0.6721140286504846,
+      "podiums_found": 48,
+      "podiums_total": 72,
+      "log_loss": 0.24113290614102692,
+      "brier": 0.07144299346026799,
+      "probabilities_per_race": 3.2253369550535567
+    },
+    {
+      "saison": 2025,
+      "variante": "grille seule",
+      "auc": 0.9303849303849303,
+      "average_precision": 0.7357508951436326,
+      "podiums_found": 54,
+      "podiums_total": 72
+    },
+    {
+      "saison": 2025,
+      "variante": "XGBoost",
+      "auc": 0.9521225771225771,
+      "average_precision": 0.8046887773615079,
+      "podiums_found": 55,
+      "podiums_total": 72,
+      "log_loss": 0.19242626428604126,
+      "brier": 0.056775327771902084,
+      "probabilities_per_race": 3.0126330852508545
+    },
+    {
+      "saison": 2025,
+      "variante": "XGBoost normalisé par course",
+      "auc": 0.9524297024297024,
+      "average_precision": 0.7697240564327635,
+      "podiums_found": 55,
+      "podiums_total": 72,
+      "log_loss": 0.2220294326543808,
+      "brier": 0.05737276002764702,
+      "probabilities_per_race": 2.9998176097869873
+    },
+    {
+      "saison": 2025,
+      "variante": "logistique 11 variables",
+      "auc": 0.9417144417144417,
+      "average_precision": 0.7791087451284247,
+      "podiums_found": 54,
+      "podiums_total": 72,
+      "log_loss": 0.2116484267168736,
+      "brier": 0.06119573439296589,
+      "probabilities_per_race": 3.255025346040368
+    },
+    {
+      "saison": 2025,
+      "variante": "logistique 11 variables (+ année de validation)",
+      "auc": 0.9440690690690692,
+      "average_precision": 0.781870747335603,
+      "podiums_found": 55,
+      "podiums_total": 72,
+      "log_loss": 0.2087011133613381,
+      "brier": 0.06033909797585687,
+      "probabilities_per_race": 3.1173343615619085
+    },
+    {
+      "saison": 2025,
+      "variante": "logistique 3 variables",
+      "auc": 0.9354695604695604,
+      "average_precision": 0.762300903262641,
+      "podiums_found": 53,
+      "podiums_total": 72,
+      "log_loss": 0.21680878990009145,
+      "brier": 0.06186244950771133,
+      "probabilities_per_race": 3.189996087328801
+    }
+  ],
+  "resume_2021_2024": [
+    {
+      "variante": "grille seule",
+      "auc": 0.9104646018184892,
+      "precision_moyenne": 0.6471907151961215,
+      "podiums": 178,
+      "log_loss": NaN,
+      "brier": NaN,
+      "proba_par_course": NaN
+    },
+    {
+      "variante": "XGBoost",
+      "auc": 0.9360341102130647,
+      "precision_moyenne": 0.6838716225093939,
+      "podiums": 174,
+      "log_loss": 0.22598960995674133,
+      "brier": 0.07118384353816509,
+      "proba_par_course": 3.0617355704307556
+    },
+    {
+      "variante": "XGBoost normalisé par course",
+      "auc": 0.9373925015681048,
+      "precision_moyenne": 0.6886060127324771,
+      "podiums": 174,
+      "log_loss": 0.2324272133409977,
+      "brier": 0.07107601873576641,
+      "proba_par_course": 2.9989718794822693
+    },
+    {
+      "variante": "logistique 11 variables",
+      "auc": 0.9306382836041013,
+      "precision_moyenne": 0.7045431765667378,
+      "podiums": 178,
+      "log_loss": 0.22877752893281367,
+      "brier": 0.07119719074806974,
+      "proba_par_course": 3.0993169796869307
+    },
+    {
+      "variante": "logistique 11 variables (+ année de validation)",
+      "auc": 0.9314084984326271,
+      "precision_moyenne": 0.7026544977408721,
+      "podiums": 176,
+      "log_loss": 0.22761848186534006,
+      "brier": 0.07085009875534581,
+      "proba_par_course": 3.1092441665335695
+    },
+    {
+      "variante": "logistique 3 variables",
+      "auc": 0.9278318083194088,
+      "precision_moyenne": 0.7037776340291656,
+      "podiums": 174,
+      "log_loss": 0.23221999216395484,
+      "brier": 0.07163506464323562,
+      "proba_par_course": 3.025056486454672
+    }
+  ],
+  "ecart_contre_xgboost_2021_2024": {
+    "grille seule": {
+      "auc": [
+        -0.025017442716883317,
+        -0.0391216895220148,
+        -0.012083045247737088
+      ],
+      "precision_moyenne": [
+        -0.04990814439581309,
+        -0.0796242384324229,
+        -0.02048896095873714
+      ]
+    },
+    "XGBoost normalisé par course": {
+      "auc": [
+        0.0017459537457128681,
+        0.0005761276368231733,
+        0.003171974866248898
+      ],
+      "precision_moyenne": [
+        -0.007582764519684952,
+        -0.029733623857589105,
+        0.014856060812154591
+      ]
+    },
+    "logistique 11 variables": {
+      "auc": [
+        -0.005190892431800451,
+        -0.01282714431870891,
+        0.00197229313511836
+      ],
+      "precision_moyenne": [
+        -0.0025096731024422995,
+        -0.03172779145160837,
+        0.026872790377307876
+      ]
+    },
+    "logistique 11 variables (+ année de validation)": {
+      "auc": [
+        -0.0044272987801281015,
+        -0.011322555822294498,
+        0.0021795882132202475
+      ],
+      "precision_moyenne": [
+        0.0014879757553699108,
+        -0.028646918120661884,
+        0.03094113381668642
+      ]
+    },
+    "logistique 3 variables": {
+      "auc": [
+        -0.008053068734199443,
+        -0.016200494249409208,
+        -0.00030930345196503737
+      ],
+      "precision_moyenne": [
+        0.001184622427057865,
+        -0.028686582628694494,
+        0.031072267428537543
+      ]
+    }
+  }
+}

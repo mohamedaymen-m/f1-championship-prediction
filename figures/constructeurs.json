@@ -1,0 +1,119 @@
+{
+  "resume": {
+    "cas": 20,
+    "modele_bon_nom": 14,
+    "naif_bon_nom": 15,
+    "meme_nom_que_le_naif": 19,
+    "brier_modele": 0.22164953896000003,
+    "brier_naif": 0.25,
+    "mae_modele": 52.290170799999984,
+    "mae_naif": 49.334027777777784,
+    "par_moment": {
+      "0": {
+        "cas": 5,
+        "modele_bon_nom": 3,
+        "naif_bon_nom": 3,
+        "meme_nom_que_le_naif": 5,
+        "brier_modele": 0.36914812576,
+        "brier_naif": 0.4,
+        "mae_modele": 94.48704879999998,
+        "mae_naif": 93.17999999999999
+      },
+      "6": {
+        "cas": 5,
+        "modele_bon_nom": 3,
+        "naif_bon_nom": 3,
+        "meme_nom_que_le_naif": 5,
+        "brier_modele": 0.38360841056,
+        "brier_naif": 0.4,
+        "mae_modele": 61.840802399999994,
+        "mae_naif": 58.63666666666667
+      },
+      "12": {
+        "cas": 5,
+        "modele_bon_nom": 4,
+        "naif_bon_nom": 4,
+        "meme_nom_que_le_naif": 5,
+        "brier_modele": 0.06836078176000002,
+        "brier_naif": 0.2,
+        "mae_modele": 38.74562639999999,
+        "mae_naif": 31.981666666666666
+      },
+      "18": {
+        "cas": 5,
+        "modele_bon_nom": 4,
+        "naif_bon_nom": 5,
+        "meme_nom_que_le_naif": 4,
+        "brier_modele": 0.06548083776,
+        "brier_naif": 0.0,
+        "mae_modele": 14.087205600000004,
+        "mae_naif": 13.53777777777778
+      }
+    },
+    "par_saison": {
+      "2021": {
+        "cas": 4,
+        "modele_bon_nom": 2,
+        "naif_bon_nom": 3,
+        "meme_nom_que_le_naif": 3,
+        "brier_modele": 0.26939263319999995,
+        "brier_naif": 0.25,
+        "mae_modele": 47.25148599999999,
+        "mae_naif": 36.63402777777778
+      },
+      "2022": {
+        "cas": 4,
+        "modele_bon_nom": 3,
+        "naif_bon_nom": 3,
+        "meme_nom_que_le_naif": 4,
+        "brier_modele": 0.18510131119999998,
+        "brier_naif": 0.25,
+        "mae_modele": 44.28445499999999,
+        "mae_naif": 38.42916666666667
+      },
+      "2023": {
+        "cas": 4,
+        "modele_bon_nom": 4,
+        "naif_bon_nom": 4,
+        "meme_nom_que_le_naif": 4,
+        "brier_modele": 0.012475590800000012,
+        "brier_naif": 0.0,
+        "mae_modele": 47.157833999999994,
+        "mae_naif": 49.29861111111111
+      },
+      "2024": {
+        "cas": 4,
+        "modele_bon_nom": 1,
+        "naif_bon_nom": 1,
+        "meme_nom_que_le_naif": 4,
+        "brier_modele": 0.5809547192,
+        "brier_naif": 0.75,
+        "mae_modele": 67.33997399999998,
+        "mae_naif": 75.36666666666666
+      },
+      "2025": {
+        "cas": 4,
+        "modele_bon_nom": 4,
+        "naif_bon_nom": 4,
+        "meme_nom_que_le_naif": 4,
+        "brier_modele": 0.0603234404,
+        "brier_naif": 0.0,
+        "mae_modele": 55.41710500000001,
+        "mae_naif": 46.94166666666666
+      }
+    }
+  },
+  "sigma": 1.5,
+  "alpha": 2.0,
+  "champions_officiels": {
+    "2018": "Mercedes",
+    "2019": "Mercedes",
+    "2020": "Mercedes",
+    "2021": "Mercedes",
+    "2022": "Red Bull Racing",
+    "2023": "Red Bull Racing",
+    "2024": "McLaren",
+    "2025": "McLaren",
+    "2026": "Mercedes"
+  }
+}

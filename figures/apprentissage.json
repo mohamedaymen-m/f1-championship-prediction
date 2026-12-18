@@ -1,0 +1,189 @@
+{
+  "variables": [
+    {
+      "cle": "GridPosition",
+      "nom": "Place sur la grille",
+      "shap": 1.109636664390564,
+      "part": 0.4196639955043793,
+      "ecart_type": 0.035916224122047424,
+      "connue": "samedi, apr\u00e8s les qualifications"
+    },
+    {
+      "cle": "points_norm_rk",
+      "nom": "Rang aux points cette saison",
+      "shap": 0.46688157320022583,
+      "part": 0.17657436430454254,
+      "ecart_type": 0.04123226925730705,
+      "connue": "dimanche soir de la course pr\u00e9c\u00e9dente"
+    },
+    {
+      "cle": "elo_team_rk",
+      "nom": "Rang d'ELO de l'\u00e9curie",
+      "shap": 0.32607951760292053,
+      "part": 0.12332309782505035,
+      "ecart_type": 0.01827170141041279,
+      "connue": "dimanche soir de la course pr\u00e9c\u00e9dente"
+    },
+    {
+      "cle": "gap_to_pole_pct",
+      "nom": "\u00c9cart \u00e0 la pole",
+      "shap": 0.3042294383049011,
+      "part": 0.11505941301584244,
+      "ecart_type": 0.03555076941847801,
+      "connue": "samedi, apr\u00e8s les qualifications"
+    },
+    {
+      "cle": "elo_driver_rk",
+      "nom": "Rang d'ELO du pilote",
+      "shap": 0.1701134592294693,
+      "part": 0.06433682143688202,
+      "ecart_type": 0.01605544239282608,
+      "connue": "dimanche soir de la course pr\u00e9c\u00e9dente"
+    },
+    {
+      "cle": "pos_gained_avg",
+      "nom": "Places gagn\u00e9es r\u00e9cemment",
+      "shap": 0.11338780075311661,
+      "part": 0.04288320615887642,
+      "ecart_type": 0.018447306007146835,
+      "connue": "dimanche soir de la course pr\u00e9c\u00e9dente"
+    },
+    {
+      "cle": "n_races_driver",
+      "nom": "Exp\u00e9rience du pilote",
+      "shap": 0.07594867050647736,
+      "part": 0.02872374653816223,
+      "ecart_type": 0.010715627111494541,
+      "connue": "dimanche soir de la course pr\u00e9c\u00e9dente"
+    },
+    {
+      "cle": "overtaking",
+      "nom": "Difficult\u00e9 \u00e0 doubler du circuit",
+      "shap": 0.03304709866642952,
+      "part": 0.012498395517468452,
+      "ecart_type": 0.007350218947976828,
+      "connue": "un an \u00e0 l'avance (calendrier)"
+    },
+    {
+      "cle": "race_number",
+      "nom": "Num\u00e9ro de la course",
+      "shap": 0.02440035715699196,
+      "part": 0.009228202514350414,
+      "ecart_type": 0.002624563407152891,
+      "connue": "un an \u00e0 l'avance (calendrier)"
+    },
+    {
+      "cle": "dnf_rate",
+      "nom": "Taux d'abandon r\u00e9cent",
+      "shap": 0.011831266805529594,
+      "part": 0.004474578890949488,
+      "ecart_type": 0.0013362839818000793,
+      "connue": "dimanche soir de la course pr\u00e9c\u00e9dente"
+    },
+    {
+      "cle": "era_flag",
+      "nom": "\u00c8re 2022+",
+      "shap": 0.008551226928830147,
+      "part": 0.003234069561585784,
+      "ecart_type": 0.0035103377886116505,
+      "connue": "un an \u00e0 l'avance (calendrier)"
+    }
+  ],
+  "apprentissage": [
+    {
+      "saison": 2021,
+      "entrainement": 0.9799175225645815,
+      "validation": 0.9056720265961055,
+      "test": 0.9409578357299537,
+      "ecart": 0.038959686834627805,
+      "arbres": 67.6,
+      "saisons_apprises": 2,
+      "lignes_apprises": 840
+    },
+    {
+      "saison": 2022,
+      "entrainement": 0.975498363666064,
+      "validation": 0.9343732228450726,
+      "test": 0.9306523681858803,
+      "ecart": 0.044845995480183753,
+      "arbres": 84.0,
+      "saisons_apprises": 3,
+      "lignes_apprises": 1180
+    },
+    {
+      "saison": 2023,
+      "entrainement": 0.9730847449516699,
+      "validation": 0.9333658298805751,
+      "test": 0.9359493053863028,
+      "ecart": 0.03713543956536702,
+      "arbres": 96.8,
+      "saisons_apprises": 4,
+      "lignes_apprises": 1619
+    },
+    {
+      "saison": 2024,
+      "entrainement": 0.9717182819216159,
+      "validation": 0.9348362986432692,
+      "test": 0.9354217854217854,
+      "ecart": 0.036296496499830466,
+      "arbres": 108.0,
+      "saisons_apprises": 5,
+      "lignes_apprises": 2058
+    },
+    {
+      "saison": 2025,
+      "entrainement": 0.9651795161797047,
+      "validation": 0.933046683046683,
+      "test": 0.9521567021567021,
+      "ecart": 0.013022814023002538,
+      "arbres": 80.6,
+      "saisons_apprises": 6,
+      "lignes_apprises": 2497
+    }
+  ],
+  "courbe": [
+    {
+      "depuis": 2018,
+      "saisons": 6,
+      "lignes": 2497,
+      "auc_2025": 0.9521567021567021,
+      "ecart_type": 0.001482299725316287
+    },
+    {
+      "depuis": 2019,
+      "saisons": 5,
+      "lignes": 2077,
+      "auc_2025": 0.9534739284739284,
+      "ecart_type": 0.0008443722355563089
+    },
+    {
+      "depuis": 2020,
+      "saisons": 4,
+      "lignes": 1657,
+      "auc_2025": 0.9521703521703522,
+      "ecart_type": 0.001176962483277372
+    },
+    {
+      "depuis": 2021,
+      "saisons": 3,
+      "lignes": 1317,
+      "auc_2025": 0.9512831012831013,
+      "ecart_type": 0.0012546879894947528
+    },
+    {
+      "depuis": 2022,
+      "saisons": 2,
+      "lignes": 878,
+      "auc_2025": 0.9489455364455364,
+      "ecart_type": 0.0006813394434467954
+    },
+    {
+      "depuis": 2023,
+      "saisons": 1,
+      "lignes": 439,
+      "auc_2025": 0.9501126126126126,
+      "ecart_type": 0.0018726654659864837
+    }
+  ],
+  "grille_2025": 0.9303849303849303
+}
