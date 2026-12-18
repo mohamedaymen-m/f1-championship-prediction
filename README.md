@@ -10,9 +10,10 @@ Two models, two questions:
 | **Podium model** | Will this driver finish in the top 3 tomorrow? | Saturday evening, after qualifying | 11 |
 | **Title model** | Who will be world champion in December? | Any time | 8 |
 
-**[Open the dashboard](index.html)** (`index.html`, a single self-contained page, 13 sections,
-no install) for the full set of results, including a race-by-race explorer of all 114 test races.
-It is the site root, so GitHub Pages serves it at the repository's own address.
+**[Open the dashboard](https://mohamedaymen-m.github.io/f1-championship-prediction/)**
+(a single self-contained page, 13 sections, no install) for the full set of results, including
+a race-by-race explorer of all 114 test races. It is `index.html` at the site root, served by
+GitHub Pages. From a local clone, double-click the file.
 
 ---
 
@@ -321,6 +322,9 @@ JavaScript's `JSON.parse` refuses. It had been validated with `json.loads`, whic
 ## Reproduce
 
 ```bash
+git clone https://github.com/mohamedaymen-m/f1-championship-prediction.git
+cd f1-championship-prediction
+
 python -m venv .venv
 .venv/Scripts/activate          # Windows; source .venv/bin/activate elsewhere
 pip install -r requirements.txt
