@@ -100,9 +100,13 @@ def verifie_rendu(chemin):
     if not re.search(r'class="score"', bloc):
         raise SystemExit("ECHEC : le verdict de la course n'est pas calcule.")
 
-    if not re.search(r'id="pied">\S', dom):
-        raise SystemExit("ECHEC : le pied de page est vide, le script s'est arrete avant la fin.")
-    print(f"  pied de page rempli, {dom.count('<section>')} sections rendues")
+    # Le pied de page portait cette preuve jusqu'au 18/12/2026 ; il a ete retire de
+    # l'affichage a la demande de Momo. La derniere ligne du script pose desormais
+    # data-rendu sur <body> : invisible, et toujours verifiable.
+    if not re.search(r'<body[^>]*\sdata-rendu="\d{4}-\d{2}-\d{2}"', dom):
+        raise SystemExit("ECHEC : la marque de fin manque, le script s'est arrete avant la fin.")
+    marque = re.search(r'data-rendu="([^"]+)"', dom).group(1)
+    print(f"  marque de fin : {marque}, {dom.count('<section>')} sections rendues")
     return True
 
 
@@ -206,7 +210,12 @@ def verifie_visible(chemin):
         subprocess.run(
             [nav, "--headless=new", "--disable-gpu", "--no-sandbox",
              "--force-device-scale-factor=1", "--window-size=1280,4200",
-             "--virtual-time-budget=15000", f"--user-data-dir={tmp}/profil",
+             # 60 s de temps virtuel, et non 15. Mesure du 18/12/2026 : a 15 s la
+             # capture partait avant que l'IntersectionObserver ait fait apparaitre
+             # les blocs, et ce controle refusait une page saine 2 fois sur 4.
+             # A 60 s : 8,06 a 8,22 % quatre fois sur quatre, et le temoin force a
+             # opacity:0 reste refuse a 3,00 % trois fois sur trois.
+             "--virtual-time-budget=60000", f"--user-data-dir={tmp}/profil",
              f"--screenshot={photo}", chemin.resolve().as_uri()],
             capture_output=True, text=True, timeout=180,
             encoding="utf-8", errors="replace")
@@ -238,7 +247,7 @@ def main():
     print("\n2. Texte")
     for nom, motif, bon in (("tirets cadratins", "\u2014", 0),
                             ("gabarit non remplace", "__DONNEES__", 0),
-                            ("liste des scripts non remplacee", "__SCRIPTS__", 0)):
+                            ("gabarit de scripts reapparu", "__SCRIPTS__", 0)):
         n = html.count(motif)
         print(f"  {nom} : {n}", "" if n == bon else "  <-- A CORRIGER")
         if n != bon:

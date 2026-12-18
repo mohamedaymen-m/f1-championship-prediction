@@ -39,14 +39,6 @@ cons = lire("constructeurs.json")
 pred = lire("predictions_courses.json", {"saisons": {}, "champs": []})
 lev = lire("leviers.json", {"reglage": [], "confirmation": []})
 var = lire("variantes_modele.json", {})
-# Les scripts dont la page lit la sortie, dans l'ordre d'execution. Le pied de
-# page les citait de memoire et en oubliait cinq : references, constructeurs,
-# predictions_courses, leviers et variantes_modele. Un lecteur qui suivait cette
-# liste regenerait une page incomplete. Elle est desormais ecrite une seule fois.
-SCRIPTS_REQUIS = ["model.py", "plafond.py", "apprentissage.py", "constructeurs.py",
-                  "diagnostic.py", "predictions_courses.py", "experiences.py",
-                  "references.py", "leviers.py", "variantes_modele.py"]
-
 cases = pd.read_csv(OUT / "champion_forecast.csv")
 cons_cases = pd.read_csv(OUT / "constructeurs_forecast.csv")
 COURT = {"Red Bull Racing": "RED BULL", "Haas F1 Team": "HAAS", "Racing Bulls": "RACING BULLS"}
@@ -331,8 +323,6 @@ li{margin-bottom:11px}
   box-shadow:0 10px 34px rgba(0,0,0,.45);opacity:0;transition:opacity .11s;z-index:30;
   max-width:280px;font-variant-numeric:tabular-nums;line-height:1.5}
 .cell{cursor:default}
-footer{padding:36px 0 66px;color:var(--ink2);font-size:13px;border-top:1px solid var(--line);
-  margin-top:50px}
 code{background:var(--raised);border:1px solid var(--line);border-radius:5px;
   padding:1px 6px;font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 
@@ -422,13 +412,7 @@ code{background:var(--raised);border:1px solid var(--line);border-radius:5px;
 </div>
 <div class="flag"></div>
 
-<div class="wrap"><div id="app"></div>
-<footer>
-  <p id="pied"></p>
-  <p>Pour tout régénérer, dans cet ordre : __SCRIPTS__, puis
-  <code>make_dashboard.py</code>. Chaque script écrit dans <code>figures/</code>.</p>
-</footer>
-</div>
+<div class="wrap"><div id="app"></div></div>
 <div class="tip" id="tip"></div>
 
 <script type="application/json" id="donnees">__DONNEES__</script>
@@ -1605,7 +1589,7 @@ document.getElementById("app").innerHTML = `
   <li><b>Il ne bat pas le bon sens sur le titre.</b> ${t.modele} bonnes réponses sur ${t.cas}
     contre ${t.naif}, et ${n1(t.mae_modele)} points d'erreur moyenne sur les points finaux
     contre ${n1(t.mae_naif)} pour une simple extrapolation du rythme actuel.</li>
-  <li><b>Il est le plus mauvais avant la saison</b>, c'est-à-dire au seul moment où il n'a rien
+  <li><b>Il est le moins performant avant la saison</b>, c'est-à-dire au seul moment où il n'a rien
     à lire dans un classement : ${pm0.model_correct} sur ${pm0.cases}, contre
     ${pm0.current_leader_correct} au bon sens.</li>
   <li><b>Il ignore les essais libres et la météo.</b> Depuis octobre 2026, l'archive de
@@ -1643,13 +1627,10 @@ chartCons(document.getElementById("c9"));
 explorateur();
 document.querySelectorAll(".chart.rv").forEach(e => anim(e, 0));
 
-document.getElementById("pied").textContent =
-  `Généré le ${D.genere_le} à partir de ${D.data.rows} lignes couvrant 2018 à 2025, ` +
-  `dont ${D.data.races_2020} courses en 2020, sprints ` +
-  (D.data.sprints_included ? "inclus" : "absents") +
-  `. Simulation du titre : alpha ${String(D.titre.alpha).replace(".", ",")}, ` +
-  `sigma ${String(D.titre.sigma).replace(".", ",")}, réglés sur 2021-2024 uniquement. ` +
-  `Importance des variables : SHAP, moyenne sur cinq graines.`;
+// Marque de fin : invisible pour le lecteur, lisible par tests/verifie_dashboard.py.
+// Le pied de page jouait ce role jusqu'au 18/12/2026 ; il a ete retire de l'affichage,
+// et la preuve que le script est alle jusqu'au bout reste necessaire.
+document.body.dataset.rendu = D.genere_le;
 </script>
 </body>
 </html>
@@ -1673,7 +1654,5 @@ def sans_nan(x):
 
 
 charge = json.dumps(sans_nan(donnees), ensure_ascii=False, allow_nan=False)
-liste = ", ".join(f"<code>{s}</code>" for s in SCRIPTS_REQUIS)
-CIBLE.write_text(GABARIT.replace("__DONNEES__", charge).replace("__SCRIPTS__", liste),
-                 encoding="utf-8")
+CIBLE.write_text(GABARIT.replace("__DONNEES__", charge), encoding="utf-8")
 print(f"Ecrit : {CIBLE.resolve()}  ({CIBLE.stat().st_size // 1024} Ko)")
